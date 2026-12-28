@@ -1,15 +1,18 @@
 # Fil-C Linux kernel lab
 
-[Four-CPU experiment](SMP.md) · [Verified run](results/smp/verification.json) · [Kernel entry and GC](smp/kernel.inc) · [Fil-C workload](smp/work.c)
+[Parallel experiment](PARALLEL.md) · [Three verified runs](results/parallel/verification.json) · [Serial control](SMP.md) · [Kernel entry and GC](smp/kernel.inc) · [Fil-C workload](smp/work.c)
 
-Linux 6.12 boots a freestanding Fil-C runtime at CPL 0 and calls it from ext4 and virtio-net. The SMP experiment runs two four-vCPU QEMU guests. Two Linux kernel threads park at compiler safepoints and a third collects their shared heap while the guests exchange UDP traffic and exercise ext4. The interrupt path has per-CPU state and performs no allocation. Linux continues to own scheduling, devices and most kernel code.
+Linux 6.12 starts a freestanding Fil-C runtime at CPL 0 before `start_kernel`. Two pinned kernel threads allocate into separate parts of a shared heap. A third thread collects their live objects at compiler safepoints. Selected ext4 and virtio-net decisions enter Fil-C on separate, allocation-free paths. Linux owns scheduling, drivers and userspace.
+
+Each of three consecutive QEMU runs passed 64 concurrent ext4 batches and 1,025 UDP round trips between two four-vCPU guests. In the client measurement windows, allocations overlapped in 119, 132 and 93 rounds. The serial control reported zero such rounds.
 
 ```sh
-make smp-audit   # replay the published evidence without a build
-make smp         # build and run both guests
+make smp-parallel-audit  # replay the published evidence and check the C collector
+make smp-parallel        # build the guest, run three pairs, then audit
+make smp                 # same images, serial allocation control
 ```
 
-See [SMP.md](SMP.md) for prerequisites, test design, Nix commands and limits. Git contains source, build recipes and selected evidence. Generated kernels, initramfs files, full TCG logs and build caches stay out of version control. The original experiments below use separate build profiles.
+See [PARALLEL.md](PARALLEL.md) for the trace format, NixOS runner, build instructions and limits. Git contains source, recipes and normalized evidence. Generated kernels, initramfs files, full TCG logs and build caches stay out of version control. The original experiments below use separate build profiles.
 
 ## Single-CPU experiments
 
@@ -68,4 +71,3 @@ The post-switch audit compares QEMU translation-block entry PCs with the linked 
 [Direct call sites in start_kernel](results/start_kernel.direct.tsv) list a static work queue, including tracer instrumentation, conditional branches and repeated calls. Audit the initial boot task and stack sentinel before attempting set_task_stack_end_magic. Supply a checked representation for init_task, isolate privileged operations in assembly, and keep early memory management independent of the Linux scheduler. Re-run the native trace after each kernel change and advance the NX target only once the next ported region passes the same tests. Interrupt, per-CPU, allocator and scheduling semantics must be addressed before a full kernel boot can succeed.
 
 The pinned source tarball is [Linux 6.12](https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.tar.xz). The complete local changes, kernel configuration, initramfs source and build scripts accompany this experiment. See kernel/COPYING, kernel/GPL-2.0, kernel/Linux-syscall-note and boot/PAS-LICENSE.txt for licensing.
-

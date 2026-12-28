@@ -1,6 +1,6 @@
 # Fil-C on the ext4 and virtio-net paths
 
-This page covers the single-CPU control experiment. For the later four-CPU test, see [SMP.md](SMP.md). From a source checkout, run `make drivers-build` before `make drivers-test`.
+This page covers the single-CPU control experiment. See the [four-CPU serial control](SMP.md) and [parallel stress test](PARALLEL.md) for SMP. From a source checkout, run `make drivers-build` before `make drivers-test`.
 
 [Open the offline comparison](results/drivers/report.html) · [Verification JSON](results/drivers/verification.json) · [NixOS evaluation](results/drivers/desktop.json)
 
@@ -64,6 +64,8 @@ nix-build drivers/eval.nix -o result-lab
 ./result-lab/bin/filinux-lab
 ```
 
+To run the parallel pair, also set `programs.filinuxLab.parallel = true;` or build the evaluation fixture with `--arg parallel true`. The [parallel instructions](PARALLEL.md) explain the two Nix paths.
+
 The runner writes raw evidence and verification JSON under `$PWD/filinux-results`. To include the command in an existing NixOS configuration, import the module and set its option.
 
 ```nix
@@ -82,6 +84,8 @@ This kernel is for isolated QEMU research only. It fixes addresses, disables SMP
 A practical next step is to move parsing of larger inputs into a scheduled worker with a bounded queue and explicit buffer ownership. Preserve Linux's interrupt and DMA completion rules. Define how late, invalid and failed results are handled per driver. Measure the interrupt-off time, packet loss and mount latency against the native control. Per-CPU entry stacks, safe exceptions and nested entry, coordination of GC roots across CPUs, and tests for memory pressure, device teardown and suspend must precede an SMP desktop. A strict all-Fil-C kernel would additionally require porting the Linux core and each reachable driver path. Nix packaging alone cannot provide these semantics.
 
 ## Build records
+
+The following Nix logs are historical records of the original single-CPU build. The current build manifest records the six inputs tested by the latest direct run.
 
 [Kernel build log](results/drivers/nix-build.log) · [Test run](results/drivers/nix-verify.log) · [Build manifest](results/drivers/build.txt)
 
