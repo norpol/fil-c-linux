@@ -19,4 +19,3 @@ for key in 64BIT MODULES TTY PRINTK FTRACE TRACING SERIAL_8250_CONSOLE BLK_DEV_I
     grep -qx "CONFIG_$key=y" .config || { echo "missing $key"; exit 1; }
 done
 grep -qx 'CONFIG_TEST_LKM=m' .config
-cp .config "$root/results/kernel.config"

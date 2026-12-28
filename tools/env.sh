@@ -13,8 +13,10 @@ prefix=$work/local/usr
 lib=$prefix/lib/x86_64-linux-gnu
 filcc=$work/filc-0.682-linux-x86_64/build/bin/clang
 export PATH="$prefix/bin:$prefix/sbin:$PATH"
-if test -e "$prefix/bin/bison"; then
+if test -x "$prefix/bin/m4"; then
     export M4="$prefix/bin/m4"
+fi
+if test -x "$prefix/bin/bison"; then
     export BISON_PKGDATADIR="$prefix/share/bison"
 fi
 export LD_LIBRARY_PATH="$lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"

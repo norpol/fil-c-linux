@@ -5,10 +5,10 @@ source "$(dirname "$0")/../tools/env.sh"
 cd "$root"
 mkdir -p "$output"
 bash tools/patch.sh
-if [[ ! -f $root/results/kernel.config || ! -f $work/build/.config || tools/configure.sh -nt $work/build/.config ]]; then
+if [[ ! -f $work/build/.config || tools/configure.sh -nt $work/build/.config ]]; then
     FIL_IO=0 bash tools/configure.sh
 fi
-if [[ ! -f $obj/.config || drivers/config.sh -nt $obj/.config || results/kernel.config -nt $obj/.config ]]; then
+if [[ ! -f $obj/.config || drivers/config.sh -nt $obj/.config || $work/build/.config -nt $obj/.config ]]; then
     bash drivers/config.sh
 fi
 bash tools/payload.sh

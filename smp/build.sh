@@ -3,16 +3,16 @@ set -euo pipefail
 export FIL_SMP=1 FIL_IO=1
 source "$(dirname "$0")/../tools/env.sh"
 cd "$root"
-mkdir -p "$output" "$root/results/drivers"
+mkdir -p "$output"
 bash tools/patch.sh
 if [[ ! -f $work/build/.config || tools/configure.sh -nt $work/build/.config ]]; then
     FIL_SMP=0 FIL_IO=0 bash tools/configure.sh
 fi
-if [[ ! -f results/drivers/kernel.config || drivers/config.sh -nt results/drivers/kernel.config ||
-      results/kernel.config -nt results/drivers/kernel.config ]]; then
+if [[ ! -f $work/io-build/.config || drivers/config.sh -nt $work/io-build/.config ||
+      $work/build/.config -nt $work/io-build/.config ]]; then
     FIL_SMP=0 bash drivers/config.sh
 fi
-if [[ ! -f $obj/.config || smp/config.sh -nt $obj/.config || results/drivers/kernel.config -nt $obj/.config ]]; then
+if [[ ! -f $obj/.config || smp/config.sh -nt $obj/.config || $work/io-build/.config -nt $obj/.config ]]; then
     bash smp/config.sh
 fi
 bash tools/payload.sh
