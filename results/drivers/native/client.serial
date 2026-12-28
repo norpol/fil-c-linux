@@ -65,117 +65,119 @@
 [    0.000000] printk: legacy console [ttyS0] enabled
 [    0.000000] printk: legacy bootconsole [uart0] disabled
 [    0.000000] printk: legacy bootconsole [uart0] disabled
-[    0.004000] APIC: Switch to symmetric I/O mode setup
-[    0.012000] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
-[    0.044000] tsc: Unable to calibrate against PIT
-[    0.044000] tsc: No reference (HPET/PMTIMER) available
-[    0.044000] tsc: Marking TSC unstable due to could not calculate TSC khz
-[    0.048000] Calibrating delay loop... 45.05 BogoMIPS (lpj=90112)
-[    0.108000] Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
-[    0.116000] Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0
-[    0.120000] CPU: AMD QEMU TCG CPU version 2.5+ (family: 0x6, model: 0x6, stepping: 0x3)
-[    0.120000] Speculative Store Bypass: Vulnerable
-[    0.124000] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[    0.008000] APIC: Switch to symmetric I/O mode setup
+[    0.016000] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[    0.048000] tsc: Unable to calibrate against PIT
+[    0.052000] tsc: No reference (HPET/PMTIMER) available
+[    0.052000] tsc: Marking TSC unstable due to could not calculate TSC khz
+[    0.052000] Calibrating delay loop... 31.42 BogoMIPS (lpj=62848)
+[    0.100000] Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
+[    0.112000] Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0
+[    0.112000] CPU: AMD QEMU TCG CPU version 2.5+ (family: 0x6, model: 0x6, stepping: 0x3)
+[    0.116000] Speculative Store Bypass: Vulnerable
+[    0.116000] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
 [    0.128000] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
 [    0.128000] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
 [    0.128000] x86/fpu: Supporting XSAVE feature 0x008: 'MPX bounds registers'
-[    0.128000] x86/fpu: Supporting XSAVE feature 0x010: 'MPX CSR'
+[    0.132000] x86/fpu: Supporting XSAVE feature 0x010: 'MPX CSR'
 [    0.132000] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
 [    0.132000] x86/fpu: xstate_offset[3]:  960, xstate_sizes[3]:   64
 [    0.132000] x86/fpu: xstate_offset[4]: 1024, xstate_sizes[4]:   64
 [    0.132000] x86/fpu: Enabled xstate features 0x1f, context size is 1088 bytes, using 'standard' format.
-[    0.156000] pid_max: default: 32768 minimum: 301
-[    0.164000] Mount-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)
-[    0.164000] Mountpoint-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)
-[    0.224000] Performance Events: PMU not available due to virtualization, using software events only.
-[    0.232000] signal: max sigframe size: 1616
-[    0.472000] Memory: 497732K/523744K available (6144K kernel code, 3405K rwdata, 1424K rodata, 756K init, 1976K bss, 24316K reserved, 0K cma-reserved)
-[    0.480000] devtmpfs: initialized
-[    0.492000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
-[    0.492000] futex hash table entries: 256 (order: 0, 6144 bytes, linear)
-[    0.496000] NET: Registered PF_NETLINK/PF_ROUTE protocol family
-[    0.508000] PCI: Using configuration type 1 for base access
-[    1.172000] PCI: Probing PCI hardware
-[    1.176000] PCI host bridge to bus 0000:00
-[    1.176000] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
-[    1.180000] pci_bus 0000:00: root bus resource [mem 0x00000000-0xffffffffff]
-[    1.180000] pci_bus 0000:00: No busn resource found for root bus, will use [bus 00-ff]
-[    1.180000] pci 0000:00:00.0: [8086:1237] type 00 class 0x060000 conventional PCI endpoint
-[    1.188000] pci 0000:00:01.0: [8086:7000] type 00 class 0x060100 conventional PCI endpoint
-[    1.192000] pci 0000:00:01.1: [8086:7010] type 00 class 0x010180 conventional PCI endpoint
-[    1.196000] pci 0000:00:01.1: BAR 4 [io  0xc120-0xc12f]
-[    1.200000] pci 0000:00:01.1: BAR 0 [io  0x01f0-0x01f7]: legacy IDE quirk
-[    1.200000] pci 0000:00:01.1: BAR 1 [io  0x03f6]: legacy IDE quirk
-[    1.200000] pci 0000:00:01.1: BAR 2 [io  0x0170-0x0177]: legacy IDE quirk
-[    1.200000] pci 0000:00:01.1: BAR 3 [io  0x0376]: legacy IDE quirk
-[    1.204000] pci 0000:00:01.3: [8086:7113] type 00 class 0x068000 conventional PCI endpoint
-[    1.204000] pci 0000:00:01.3: quirk: [io  0x0600-0x063f] claimed by PIIX4 ACPI
-[    1.204000] pci 0000:00:01.3: quirk: [io  0x0700-0x070f] claimed by PIIX4 SMB
-[    1.208000] pci 0000:00:02.0: [1af4:1000] type 00 class 0x020000 conventional PCI endpoint
-[    1.208000] pci 0000:00:02.0: BAR 0 [io  0xc100-0xc11f]
-[    1.212000] pci 0000:00:02.0: BAR 1 [mem 0xfebc0000-0xfebc0fff]
-[    1.220000] pci 0000:00:02.0: BAR 4 [mem 0xfebf4000-0xfebf7fff 64bit pref]
-[    1.220000] pci 0000:00:02.0: ROM [mem 0xfeb80000-0xfebbffff pref]
-[    1.224000] pci 0000:00:03.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
-[    1.224000] pci 0000:00:03.0: BAR 0 [io  0xc000-0xc07f]
-[    1.228000] pci 0000:00:03.0: BAR 1 [mem 0xfebc1000-0xfebc1fff]
-[    1.232000] pci 0000:00:03.0: BAR 4 [mem 0xfebf8000-0xfebfbfff 64bit pref]
-[    1.236000] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
-[    1.236000] pci 0000:00:04.0: BAR 0 [io  0xc080-0xc0ff]
-[    1.240000] pci 0000:00:04.0: BAR 1 [mem 0xfebc2000-0xfebc2fff]
-[    1.244000] pci 0000:00:04.0: BAR 4 [mem 0xfebfc000-0xfebfffff 64bit pref]
-[    1.248000] pci_bus 0000:00: busn_res: [bus 00-ff] end is updated to 00
-[    1.252000] pci 0000:00:01.0: PIIX/ICH IRQ router [8086:7000]
-[    1.372000] vgaarb: loaded
-[    1.372000] clocksource: Switched to clocksource refined-jiffies
-[    1.392001] NET: Registered PF_INET protocol family
-[    1.392001] IP idents hash table entries: 8192 (order: 4, 65536 bytes, linear)
-[    1.400001] tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 4096 bytes, linear)
-[    1.400001] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
-[    1.404002] TCP established hash table entries: 4096 (order: 3, 32768 bytes, linear)
-[    1.404002] TCP bind hash table entries: 4096 (order: 4, 65536 bytes, linear)
-[    1.404002] TCP: Hash tables configured (established 4096 bind 4096)
-[    1.404002] UDP hash table entries: 256 (order: 1, 8192 bytes, linear)
-[    1.404002] UDP-Lite hash table entries: 256 (order: 1, 8192 bytes, linear)
-[    1.412002] NET: Registered PF_UNIX/PF_LOCAL protocol family
-[    1.412002] pci_bus 0000:00: resource 4 [io  0x0000-0xffff]
-[    1.412002] pci_bus 0000:00: resource 5 [mem 0x00000000-0xffffffffff]
-[    1.412002] pci 0000:00:01.0: PIIX3: Enabling Passive Release
-[    1.412002] pci 0000:00:00.0: Limiting direct PCI/PCI transfers
-[    1.416002] PCI: CLS 0 bytes, default 64
-[    1.420003] platform rtc_cmos: registered platform RTC device (no PNP device found)
-[    1.440004] Unpacking initramfs...
-[    1.492007] workingset: timestamp_bits=62 max_order=17 bucket_order=0
-[    1.492007] io scheduler mq-deadline registered
-[    1.496007] io scheduler kyber registered
-[    1.496007] virtio-pci 0000:00:02.0: PCI->APIC IRQ transform: INT A -> IRQ 10
-[    1.504008] virtio-pci 0000:00:03.0: PCI->APIC IRQ transform: INT A -> IRQ 11
-[    1.504008] virtio-pci 0000:00:04.0: PCI->APIC IRQ transform: INT A -> IRQ 11
-[    1.908033] Freeing initrd memory: 296K
-[    2.540073] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
-[    2.548073] serial8250: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
-[    2.568074] virtio_blk virtio1: 1/0/0 default/read/poll queues
-[    2.584075] virtio_blk virtio1: [vda] 65536 512-byte logical blocks (33.6 MB/32.0 MiB)
-[    2.608077] virtio_blk virtio2: 1/0/0 default/read/poll queues
-[    2.612077] virtio_blk virtio2: [vdb] 65536 512-byte logical blocks (33.6 MB/32.0 MiB)
-[    2.644079] NET: Registered PF_PACKET protocol family
-[    2.680081] Unstable clock detected, switching default tracing clock to "global"
-[    2.680081] If you want to keep using the local clock, then add:
-[    2.680081]   "trace_clock=local"
-[    2.680081] on the kernel command line
-[    2.884094] Freeing unused kernel image (initmem) memory: 756K
-[    2.884094] Write protecting the kernel read-only data: 8192k
-[    2.896095] Freeing unused kernel image (rodata/data gap) memory: 624K
-[    2.896095] Run /init as init process
-[    3.012102] EXT4-fs (vdb): mounted filesystem 115ee159-cd21-4a1f-9c98-e8c98608d8b6 r/w with ordered data mode. Quota mode: disabled.
-[    3.020103] EXT4-fs (vdb): unmounting filesystem 115ee159-cd21-4a1f-9c98-e8c98608d8b6.
+[    0.176000] pid_max: default: 32768 minimum: 301
+[    0.196000] Mount-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)
+[    0.196000] Mountpoint-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)
+[    0.264000] Performance Events: PMU not available due to virtualization, using software events only.
+[    0.276000] signal: max sigframe size: 1616
+[    0.512000] APIC timer disabled due to verification failure
+[    0.516000] Memory: 497732K/523744K available (6144K kernel code, 3405K rwdata, 1424K rodata, 756K init, 1976K bss, 24316K reserved, 0K cma-reserved)
+[    0.540000] devtmpfs: initialized
+[    0.560000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.560000] futex hash table entries: 256 (order: 0, 6144 bytes, linear)
+[    0.568000] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.580000] PCI: Using configuration type 1 for base access
+[    1.572000] PCI: Probing PCI hardware
+[    1.576000] PCI host bridge to bus 0000:00
+[    1.580000] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    1.580000] pci_bus 0000:00: root bus resource [mem 0x00000000-0xffffffffff]
+[    1.580000] pci_bus 0000:00: No busn resource found for root bus, will use [bus 00-ff]
+[    1.584000] pci 0000:00:00.0: [8086:1237] type 00 class 0x060000 conventional PCI endpoint
+[    1.592000] pci 0000:00:01.0: [8086:7000] type 00 class 0x060100 conventional PCI endpoint
+[    1.596000] pci 0000:00:01.1: [8086:7010] type 00 class 0x010180 conventional PCI endpoint
+[    1.604000] pci 0000:00:01.1: BAR 4 [io  0xc120-0xc12f]
+[    1.608000] pci 0000:00:01.1: BAR 0 [io  0x01f0-0x01f7]: legacy IDE quirk
+[    1.608000] pci 0000:00:01.1: BAR 1 [io  0x03f6]: legacy IDE quirk
+[    1.608000] pci 0000:00:01.1: BAR 2 [io  0x0170-0x0177]: legacy IDE quirk
+[    1.616000] pci 0000:00:01.1: BAR 3 [io  0x0376]: legacy IDE quirk
+[    1.616000] pci 0000:00:01.3: [8086:7113] type 00 class 0x068000 conventional PCI endpoint
+[    1.620000] pci 0000:00:01.3: quirk: [io  0x0600-0x063f] claimed by PIIX4 ACPI
+[    1.624000] pci 0000:00:01.3: quirk: [io  0x0700-0x070f] claimed by PIIX4 SMB
+[    1.628000] pci 0000:00:01.3: quirk_piix4_acpi+0x0/0x130 took 11718 usecs
+[    1.632000] pci 0000:00:02.0: [1af4:1000] type 00 class 0x020000 conventional PCI endpoint
+[    1.636000] pci 0000:00:02.0: BAR 0 [io  0xc100-0xc11f]
+[    1.636000] pci 0000:00:02.0: BAR 1 [mem 0xfebc0000-0xfebc0fff]
+[    1.648000] pci 0000:00:02.0: BAR 4 [mem 0xfebf4000-0xfebf7fff 64bit pref]
+[    1.648000] pci 0000:00:02.0: ROM [mem 0xfeb80000-0xfebbffff pref]
+[    1.652000] pci 0000:00:03.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+[    1.652000] pci 0000:00:03.0: BAR 0 [io  0xc000-0xc07f]
+[    1.656000] pci 0000:00:03.0: BAR 1 [mem 0xfebc1000-0xfebc1fff]
+[    1.660000] pci 0000:00:03.0: BAR 4 [mem 0xfebf8000-0xfebfbfff 64bit pref]
+[    1.668000] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+[    1.668000] pci 0000:00:04.0: BAR 0 [io  0xc080-0xc0ff]
+[    1.672000] pci 0000:00:04.0: BAR 1 [mem 0xfebc2000-0xfebc2fff]
+[    1.676000] pci 0000:00:04.0: BAR 4 [mem 0xfebfc000-0xfebfffff 64bit pref]
+[    1.680000] pci_bus 0000:00: busn_res: [bus 00-ff] end is updated to 00
+[    1.684000] pci 0000:00:01.0: PIIX/ICH IRQ router [8086:7000]
+[    1.832000] vgaarb: loaded
+[    1.836000] clocksource: Switched to clocksource refined-jiffies
+[    1.880002] NET: Registered PF_INET protocol family
+[    1.884003] IP idents hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    1.896003] tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 4096 bytes, linear)
+[    1.896003] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    1.900004] TCP established hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    1.900004] TCP bind hash table entries: 4096 (order: 4, 65536 bytes, linear)
+[    1.900004] TCP: Hash tables configured (established 4096 bind 4096)
+[    1.904004] UDP hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    1.908004] UDP-Lite hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    1.908004] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    1.912004] pci_bus 0000:00: resource 4 [io  0x0000-0xffff]
+[    1.912004] pci_bus 0000:00: resource 5 [mem 0x00000000-0xffffffffff]
+[    1.912004] pci 0000:00:01.0: PIIX3: Enabling Passive Release
+[    1.912004] pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+[    1.916005] PCI: CLS 0 bytes, default 64
+[    1.920005] platform rtc_cmos: registered platform RTC device (no PNP device found)
+[    1.948007] Unpacking initramfs...
+[    2.020011] workingset: timestamp_bits=62 max_order=17 bucket_order=0
+[    2.024011] io scheduler mq-deadline registered
+[    2.024011] io scheduler kyber registered
+[    2.028012] virtio-pci 0000:00:02.0: PCI->APIC IRQ transform: INT A -> IRQ 10
+[    2.040012] virtio-pci 0000:00:03.0: PCI->APIC IRQ transform: INT A -> IRQ 11
+[    2.044013] virtio-pci 0000:00:04.0: PCI->APIC IRQ transform: INT A -> IRQ 11
+[    2.700054] Freeing initrd memory: 296K
+[    3.420099] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    3.424099] serial8250: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[    3.444100] virtio_blk virtio1: 1/0/0 default/read/poll queues
+[    3.460101] virtio_blk virtio1: [vda] 65536 512-byte logical blocks (33.6 MB/32.0 MiB)
+[    3.484103] virtio_blk virtio2: 1/0/0 default/read/poll queues
+[    3.488103] virtio_blk virtio2: [vdb] 65536 512-byte logical blocks (33.6 MB/32.0 MiB)
+[    3.512104] NET: Registered PF_PACKET protocol family
+[    3.540106] Unstable clock detected, switching default tracing clock to "global"
+[    3.540106] If you want to keep using the local clock, then add:
+[    3.540106]   "trace_clock=local"
+[    3.540106] on the kernel command line
+[    3.744119] Freeing unused kernel image (initmem) memory: 756K
+[    3.744119] Write protecting the kernel read-only data: 8192k
+[    3.764120] Freeing unused kernel image (rodata/data gap) memory: 624K
+[    3.764120] Run /init as init process
+[    3.936131] EXT4-fs (vdb): mounted filesystem ae34e85e-9c49-4be2-ab8b-fe66c0d79f0d r/w with ordered data mode. Quota mode: disabled.
+[    3.948132] EXT4-fs (vdb): unmounting filesystem ae34e85e-9c49-4be2-ab8b-fe66c0d79f0d.
 EXT4 vdb mounted
-[    3.088107] EXT4-fs (vda): mounted filesystem 2ce9e05c-d972-4c26-b032-6990143ec05f r/w with ordered data mode. Quota mode: disabled.
-[    3.144110] EXT4-fs (vda): unmounting filesystem 2ce9e05c-d972-4c26-b032-6990143ec05f.
-[    3.188113] EXT4-fs (vda): orphan cleanup on readonly fs
-[    3.196114] EXT4-fs (vda): mounted filesystem 2ce9e05c-d972-4c26-b032-6990143ec05f ro with ordered data mode. Quota mode: disabled.
-[    3.204114] EXT4-fs (vda): unmounting filesystem 2ce9e05c-d972-4c26-b032-6990143ec05f.
+[    4.008135] EXT4-fs (vda): mounted filesystem d152fb9a-486c-4735-84c9-df44d21fdd79 r/w with ordered data mode. Quota mode: disabled.
+[    4.068139] EXT4-fs (vda): unmounting filesystem d152fb9a-486c-4735-84c9-df44d21fdd79.
+[    4.116142] EXT4-fs (vda): orphan cleanup on readonly fs
+[    4.124143] EXT4-fs (vda): mounted filesystem d152fb9a-486c-4735-84c9-df44d21fdd79 ro with ordered data mode. Quota mode: disabled.
+[    4.136143] EXT4-fs (vda): unmounting filesystem d152fb9a-486c-4735-84c9-df44d21fdd79.
 EXT4 vda write fsync remount read OK
 PASS client received exact file
-[    3.776150] reboot: Restarting system
-[    3.776150] reboot: machine restart
+[    4.724180] reboot: Restarting system
+[    4.724180] reboot: machine restart

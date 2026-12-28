@@ -1,17 +1,19 @@
 {
   "status": "pass",
   "images_sha256": {
-    "bzImage": "0bfb2318aecce87b3836bcfbad9258cd496235c4d585f9bff8e40d3b0e2bffcf",
-    "initramfs.cpio.gz": "502e88d97c6b473ca8bd5b4c2a216d7c3e4823b1c5143661b3eca24398142f77",
+    "bzImage": "fbb44db016fd2667af6364ddc647af85f87bd936d76817b2c46d8e5f2c186d85",
+    "initramfs.cpio.gz": "c33939683c4b51d4b576e4841b249b588188988a86fc25cc1ee8d10852234945",
     "kernel.config": "39f13a0caf40d601be637c7519029f2ebb8d05de6ad404ca3b4a02e08b2e3963",
-    "fil-boot.elf": "60928479abb0adcefd6f81dc436c55f81a43f5f37b1aac96968e2efc42556c85"
+    "fil-boot.elf": "1ce2db29a93cfc72a6fd136a41f185aedf3c473e9f8a9657e44361a66fd86685",
+    "kernel.symbols": "6dc5d8c4c21e16d9eb85ae4d4b1b30de5333b6f762f4eca2659ead8bc2728d88",
+    "fil.symbols": "706c7785040bab31f87351c4bc71f5d01f6e64fa7c027cbb3d80443e5fb3c8ab"
   },
   "qemu": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
   "link": "socketpair AF_UNIX, two single-vCPU TCG guests",
   "ext4": {
     "e2fsck": "clean before and after on both images",
-    "denied_before_sha256": "da1c80fb752026e660571e5fd5d75060a186f396b09e99ea4f41942af75e45fa",
-    "denied_after_sha256": "da1c80fb752026e660571e5fd5d75060a186f396b09e99ea4f41942af75e45fa",
+    "denied_before_sha256": "b8e8a2cac44333bf05c935029514fcf63c22c016d95959ebfe3ba8a7fcaa2e6e",
+    "denied_after_sha256": "b8e8a2cac44333bf05c935029514fcf63c22c016d95959ebfe3ba8a7fcaa2e6e",
     "offline_readback": "Fil-C ext4 to virtio-net via UDP\n"
   },
   "udp_file_bytes": 33,

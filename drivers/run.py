@@ -4,11 +4,13 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import shutil
 import socket
 import subprocess as sp
 import tempfile
 import time
+from contextlib import contextmanager
 from pathlib import Path
 
 from verify import audit, check
@@ -57,14 +59,70 @@ def symbols(images):
     for file in ("fil.symbols", "kernel.symbols"):
         for line in (images / file).read_text().splitlines():
             pc, _, fn = line.split()
+            check(int(pc, 16) not in entries, "duplicate trace address")
             entries[int(pc, 16)] = fn
     return entries
 
 
-def start(role, link, disks, images, out, tmp, entries, enabled, cpus=1):
+ARTIFACTS = ("bzImage", "initramfs.cpio.gz", "kernel.config", "fil-boot.elf",
+             "kernel.symbols", "fil.symbols")
+
+
+def preflight(images, smp):
+    for name in ARTIFACTS:
+        path = images / name
+        check(path.is_file() and path.stat().st_size, f"missing or empty {path}")
+    entries = symbols(images)
+    names = {re.sub(r"^pizlonatedFIP\d+_", "", fn) for fn in entries.values()}
+    required = {"start_kernel", "virtnet_poll", "ext4_fill_super", "fil_ext4_size", "fil_receive"}
+    if smp:
+        required.update(("fil_smp_call", "fil_ipi", "fil_coordinator", "fil_owner_loop",
+                         "fil_publish", "fil_consume", "fil_pause", "fil_heartbeat", "collect"))
+    else:
+        required.update(("fil_early", "fil_io_call", "fil_switch", "fil_borrow",
+                         "fil_service", "service_main"))
+    check(names == required and len(entries) == len(names), f"unexpected symbols {names ^ required}")
+    return entries
+
+
+@contextmanager
+def evidence(images, out, smp=False):
+    """Check inputs before touching old results. Publish the completion marker last."""
+    entries = preflight(images, smp)
+    hashes = {name: digest(images / name) for name in ARTIFACTS}
+    out.parent.mkdir(parents=True, exist_ok=True)
+    stage = Path(tempfile.mkdtemp(prefix=f".{out.name}-", dir=out.parent))
+    work.mkdir(exist_ok=True)
+    config = work / "local/etc/mke2fs.conf"
+    if config.exists():
+        os.environ["MKE2FS_CONFIG"] = str(config)
+    try:
+        yield stage, entries, hashes
+        check(all(digest(images / f) == h for f, h in hashes.items()), "guest inputs changed")
+        (stage / "build.txt").write_text("".join(f"{h}  {f}\n" for f, h in hashes.items()))
+        marker = stage / "verification.json"
+        check(marker.is_file(), "missing verification")
+        out.mkdir(parents=True, exist_ok=True)
+        (out / marker.name).unlink(missing_ok=True)
+        for src in list(stage.rglob("*")):
+            if src.is_file() and src != marker:
+                dst = out / src.relative_to(stage)
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                src.replace(dst)
+        marker.replace(out / marker.name)
+    except BaseException:
+        print(f"Run failed. Inspect {stage}", flush=True)
+        raise
+    else:
+        shutil.rmtree(stage)
+
+
+def start(role, link, disks, images, out, tmp, entries, enabled, cpus=1, parallel=False):
     flag = "fil.io " if enabled else ""
     if cpus > 1:
         flag += "irqaffinity=0 "
+    if parallel:
+        flag += "fil.parallel "
     mac = "01" if role == "client" else "02"
     cmd = [
         "qemu-system-x86_64",
@@ -101,11 +159,11 @@ def start(role, link, disks, images, out, tmp, entries, enabled, cpus=1):
         "-device",
         f"virtio-net-pci,netdev=lan,mac=52:54:00:12:34:{mac}",
         "-d",
-        "exec,nochain",
+        "exec,nochain,tid" if parallel else "exec,nochain",
         "-dfilter",
         ",".join(f"{pc:#x}+1" for pc in entries),
         "-D",
-        tmp / (role + ".tcg"),
+        tmp / (role + ("-%d.tcg" if parallel else ".tcg")),
     ]
     if (prefix / "share/seabios").is_dir():
         cmd.extend(["-L", prefix / "share/qemu", "-bios", prefix / "share/seabios/bios-256k.bin"])
@@ -122,40 +180,48 @@ def start(role, link, disks, images, out, tmp, entries, enabled, cpus=1):
         return sp.Popen(cmd, stdout=serial, stderr=sp.STDOUT, pass_fds=(link.fileno(),))
 
 
-def pair(images, out, tmp, disks, entries, enabled, cpus=1):
+def pair(images, out, tmp, disks, entries, enabled, cpus=1, parallel=False):
     out.mkdir(parents=True, exist_ok=True)
     children = []
     left, right = socket.socketpair()
     with left, right:
         try:
-            server = start("server", left, [], images, out, tmp, entries, enabled, cpus)
+            server = start("server", left, [], images, out, tmp, entries, enabled, cpus, parallel)
             children.append(server)
             left.close()
-            until = time.monotonic() + 75
+            until = time.monotonic() + 120
             while b"SERVER ready" not in (out / "server.serial").read_bytes():
                 check(
                     server.poll() is None and time.monotonic() < until,
                     "server failed to start, see server.serial and server.debug",
                 )
                 time.sleep(0.1)
-            client = start("client", right, disks, images, out, tmp, entries, enabled, cpus)
+            client = start("client", right, disks, images, out, tmp, entries, enabled, cpus, parallel)
             children.append(client)
             right.close()
-            check(client.wait(timeout=100) == 0, "client QEMU exit")
+            check(client.wait(timeout=240) == 0, "client QEMU exit")
             check(
                 b"PASS client" in (out / "client.serial").read_bytes(),
                 "client failure, see client.serial and client.debug",
             )
-            check(server.wait(timeout=10) == 0, "server QEMU exit")
+            check(server.wait(timeout=30) == 0, "server QEMU exit")
         finally:
             for proc in children:
                 if proc.poll() is None:
                     proc.kill()
                     proc.wait()
             for role in ["server", "client"]:
-                tcg = tmp / (role + ".tcg")
-                if tcg.exists():
-                    (out / (role + ".tcg")).write_bytes(tcg.read_bytes())
+                for tcg in tmp.glob(role + ("-*.tcg" if parallel else ".tcg")):
+                    name = tcg.name
+                    if parallel:
+                        if not tcg.stat().st_size:
+                            continue
+                        with tcg.open() as stream:
+                            match = re.match(r"Trace (\d+):", stream.readline())
+                        check(match, f"missing CPU in {tcg}")
+                        name = f"{role}-{match[1]}.tcg"
+                        check(not (out / name).exists(), f"duplicate thread for {name}")
+                    shutil.copyfile(tcg, out / name)
 
 
 def main():
@@ -163,14 +229,12 @@ def main():
     parser.add_argument("--images", type=Path, default=root / "results/drivers")
     parser.add_argument("--out", type=Path, default=root / "results/drivers")
     args = parser.parse_args()
-    images, out = args.images.resolve(), args.out.resolve()
-    out.mkdir(parents=True, exist_ok=True)
-    work.mkdir(exist_ok=True)
-    (out / "verification.json").unlink(missing_ok=True)
-    config = work / "local/etc/mke2fs.conf"
-    if config.exists():
-        os.environ["MKE2FS_CONFIG"] = str(config)
-    entries = symbols(images)
+    images = args.images.resolve()
+    with evidence(images, args.out.resolve()) as (out, entries, hashes):
+        run(images, out, entries, hashes)
+
+
+def run(images, out, entries, hashes):
     with tempfile.TemporaryDirectory(dir=work) as folder, (out / "fsck.log").open("w") as log:
         tmp = Path(folder)
         disks = [disk(tmp, label) for label in ("FIL_OK", "FIL_DENY")]
@@ -200,10 +264,7 @@ def main():
         )
         report = {
             "status": "pass",
-            "images_sha256": {
-                f: digest(images / f)
-                for f in ("bzImage", "initramfs.cpio.gz", "kernel.config", "fil-boot.elf")
-            },
+            "images_sha256": hashes,
             "qemu": sp.check_output(["qemu-system-x86_64", "--version"], text=True).splitlines()[0],
             "link": "socketpair AF_UNIX, two single-vCPU TCG guests",
             "ext4": {
