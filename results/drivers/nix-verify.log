@@ -1,0 +1,15 @@
+bash tools/fetch.sh
+linux-6.12.tar.xz: OK
+filc.tar.xz: OK
+bash drivers/local.sh > .work/nix-out
+cp "$(cat .work/nix-out)"/* results/drivers/
+chmod u+w results/drivers/*
+bash -ec 'source tools/env.sh; python3 drivers/run.py --images "$(cat .work/nix-out)"'
+debugfs 1.47.2 (1-Jan-2025)
+PASS Fil-C boot, ext4 and network
+debugfs 1.47.2 (1-Jan-2025)
+PASS all four TCG traces, mount policy, offline read, unchanged denied disk, UDP drop and echo
+make drivers-report
+make[1]: Entering directory '/workspace/filinux'
+python3 driver_report.py
+make[1]: Leaving directory '/workspace/filinux'

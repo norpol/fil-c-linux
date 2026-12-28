@@ -1,0 +1,25 @@
+Linux 6.12, x86_64 TCG, Debian 13 host-assisted Nix build
+nix (Nix) 2.26.3
+gcc (Debian 14.2.0-19) 14.2.0
+GNU ld (GNU Binutils for Debian) 2.44
+libc6-dev:amd64	2.41-12+deb13u4
+clang version 20.1.8 (Fil-C 0.681 git@github.com:pizlonator/llvm-project-deluge.git c8672d9538df4c504c1aeba815a41c068e256250)
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+mke2fs 1.47.2 (1-Jan-2025)
+	Using EXT2FS Library version 1.47.2
+Guest output
+/workspace/filinux/.work/nix/store/r9yf4y2nbkai31gfg4x9x7wzrvjkvlhi-filinux-lab-6.12
+nixpkgs revision used for evaluation
+b6018f87da91d19d0ab4cf979885689b469cdd41
+NixOS package and runner evaluation only
+/workspace/filinux/.work/nix/store/ps4rsnbs909a3h9ywfmnlvpd0hsjj387-filinux-guest-6.12.drv
+/workspace/filinux/.work/nix/store/3jbyfmr79jl3r7fj0j2p5viqzjvrsvpy-filinux-lab.drv
+b1a2562be56e42afb3f8489d4c2a7ac472ac23098f1ef1c1e40da601f54625eb  .work/linux-6.12.tar.xz
+cfa49af8090053dfa1be69656f0ca521f5e5b4e145652f37a33688b096764292  .work/filc.tar.xz
+1531c127b74b87600c5a623dd40f5061e9aeeb71cbdef8aa69b3a0a6b6a44a54  .work/nixexprs.tar.xz
+ac8f99d5bf757a5f9106d046a3e1e520f7f8503505acb9b2c8c1300d98bf459d  bzImage
+2422e9bd08065c2351abd2e2d6027f1ee424c79c9a8667eb83c9c0d09335ee3b  initramfs.cpio.gz
+1d90bd8828149e524c06f7dd189c82106ffaeeb74b72f7eabe5e8fb06eb69c96  fil-boot.elf
+39f13a0caf40d601be637c7519029f2ebb8d05de6ad404ca3b4a02e08b2e3963  kernel.config
+6dc5d8c4c21e16d9eb85ae4d4b1b30de5333b6f762f4eca2659ead8bc2728d88  kernel.symbols
+74be2bd9198d5947790fd77f63fdd157d80c7c89e16d6922bf16733d32edd54c  fil.symbols

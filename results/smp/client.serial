@@ -1,0 +1,318 @@
+[    0.000000] Linux version 6.12.0 (filinux@tcg) (gcc (Debian 14.2.0-19) 14.2.0, GNU ld (GNU Binutils for Debian) 2.44) #1 SMP 2024-11-17 00:00:00 UTC
+[    0.000000] Command line: console=ttyS0,115200 earlycon=uart,io,0x3f8,115200 panic=-1 fil.probe=filc fil.io irqaffinity=0 -- client
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000001ffd9fff] usable
+[    0.000000] BIOS-e820: [mem 0x000000001ffda000-0x000000001fffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x000000fd00000000-0x000000ffffffffff] reserved
+[    0.000000] earlycon: uart0 at I/O port 0x3f8 (options '115200')
+[    0.000000] printk: legacy bootconsole [uart0] enabled
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] APIC: Static calls initialized
+[    0.000000] tsc: Fast TSC calibration failed
+[    0.000000] last_pfn = 0x1ffda max_arch_pfn = 0x400000000
+[    0.000000] x86/PAT: PAT support disabled because CONFIG_X86_PAT is disabled in the kernel.
+[    0.000000] x86/PAT: Configuration [0-7]: WB  WT  UC- UC  WB  WT  UC- UC  
+[    0.000000] found SMP MP-table at [mem 0x000f5470-0x000f547f]
+[    0.000000] Using GB pages for direct mapping
+[    0.000000] RAMDISK: [mem 0x1ff83000-0x1ffcffff]
+[    0.000000] ACPI: Early table checksum verification disabled
+[    0.000000] ACPI: RSDP 0x00000000000F52A0 000014 (v00 BOCHS )
+[    0.000000] ACPI: RSDT 0x000000001FFE242F 000034 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.000000] ACPI: FACP 0x000000001FFE22CB 000074 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.000000] ACPI: DSDT 0x000000001FFE0040 00228B (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.000000] ACPI: FACS 0x000000001FFE0000 000040
+[    0.000000] ACPI: APIC 0x000000001FFE233F 000090 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.000000] ACPI: HPET 0x000000001FFE23CF 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.000000] ACPI: WAET 0x000000001FFE2407 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.000000] ACPI: Reserving FACP table memory at [mem 0x1ffe22cb-0x1ffe233e]
+[    0.000000] ACPI: Reserving DSDT table memory at [mem 0x1ffe0040-0x1ffe22ca]
+[    0.000000] ACPI: Reserving FACS table memory at [mem 0x1ffe0000-0x1ffe003f]
+[    0.000000] ACPI: Reserving APIC table memory at [mem 0x1ffe233f-0x1ffe23ce]
+[    0.000000] ACPI: Reserving HPET table memory at [mem 0x1ffe23cf-0x1ffe2406]
+[    0.000000] ACPI: Reserving WAET table memory at [mem 0x1ffe2407-0x1ffe242e]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA32    [mem 0x0000000000001000-0x000000001ffd9fff]
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+[    0.000000]   node   0: [mem 0x0000000000100000-0x000000001ffd9fff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000000001000-0x000000001ffd9fff]
+[    0.000000] On node 0, zone DMA32: 1 pages in unavailable ranges
+[    0.000000] On node 0, zone DMA32: 97 pages in unavailable ranges
+[    0.000000] On node 0, zone DMA32: 38 pages in unavailable ranges
+[    0.000000] ACPI: PM-Timer IO Port: 0x608
+[    0.000000] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+[    0.000000] IOAPIC[0]: apic_id 0, version 32, address 0xfec00000, GSI 0-23
+[    0.000000] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[    0.000000] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+[    0.000000] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[    0.000000] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+[    0.000000] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+[    0.000000] ACPI: Using ACPI (MADT) for SMP configuration information
+[    0.000000] ACPI: HPET id: 0x8086a201 base: 0xfed00000
+[    0.000000] CPU topo: Max. logical packages:   1
+[    0.000000] CPU topo: Max. logical dies:       1
+[    0.000000] CPU topo: Max. dies per package:   1
+[    0.000000] CPU topo: Max. threads per core:   1
+[    0.000000] CPU topo: Num. cores per package:     4
+[    0.000000] CPU topo: Num. threads per package:   4
+[    0.000000] CPU topo: Allowing 4 present CPUs plus 0 hotplug CPUs
+[    0.000000] [mem 0x20000000-0xfffbffff] available for PCI devices
+[    0.000000] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+[    0.000000] setup_percpu: NR_CPUS:4 nr_cpumask_bits:4 nr_cpu_ids:4 nr_node_ids:1
+[    0.000000] percpu: Embedded 51 pages/cpu s170840 r8192 d29864 u524288
+[    0.000000] Kernel command line: console=ttyS0,115200 earlycon=uart,io,0x3f8,115200 panic=-1 fil.probe=filc fil.io irqaffinity=0 -- client
+[    0.000000] random: crng init done
+[    0.000000] Dentry cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 130936
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-1, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] ftrace: allocating 22571 entries in 89 pages
+[    0.000000] ftrace: allocated 89 pages with 4 groups
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] RCU Tasks Rude: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.000000] NR_IRQS: 4352, nr_irqs: 72, preallocated irqs: 16
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] printk: legacy console [ttyS0] enabled
+[    0.000000] printk: legacy console [ttyS0] enabled
+[    0.000000] printk: legacy bootconsole [uart0] disabled
+[    0.000000] printk: legacy bootconsole [uart0] disabled
+[    0.000000] ACPI: Core revision 20240827
+[    0.000000] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604467 ns
+[    0.000000] APIC: Switch to symmetric I/O mode setup
+[    0.020000] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[    0.052000] tsc: Unable to calibrate against PIT
+[    0.056000] tsc: using HPET reference calibration
+[    0.056000] tsc: Detected 2596.212 MHz processor
+[    0.000592] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x256c42005bb, max_idle_ns: 440795326410 ns
+[    0.002270] Calibrating delay loop (skipped), value calculated using timer frequency.. 5192.42 BogoMIPS (lpj=10384848)
+[    0.011773] Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
+[    0.026611] Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0
+[    0.029174] Speculative Store Bypass: Vulnerable
+[    0.039210] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[    0.050297] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[    0.050961] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[    0.051449] x86/fpu: Supporting XSAVE feature 0x008: 'MPX bounds registers'
+[    0.052006] x86/fpu: Supporting XSAVE feature 0x010: 'MPX CSR'
+[    0.053222] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[    0.054169] x86/fpu: xstate_offset[3]:  960, xstate_sizes[3]:   64
+[    0.054727] x86/fpu: xstate_offset[4]: 1024, xstate_sizes[4]:   64
+[    0.055733] x86/fpu: Enabled xstate features 0x1f, context size is 1088 bytes, using 'standard' format.
+[    0.113874] Freeing SMP alternatives memory: 16K
+[    0.114645] pid_max: default: 32768 minimum: 301
+[    0.124520] Mount-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)
+[    0.125331] Mountpoint-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)
+[    0.247563] smpboot: CPU0: AMD QEMU TCG CPU version 2.5+ (family: 0x6, model: 0x6, stepping: 0x3)
+[    0.318937] Performance Events: PMU not available due to virtualization, using software events only.
+[    0.321000] signal: max sigframe size: 1616
+[    0.324213] rcu: Hierarchical SRCU implementation.
+[    0.324622] rcu: 	Max phase no-delay instances is 1000.
+[    0.335271] smp: Bringing up secondary CPUs ...
+[    0.366857] smpboot: x86: Booting SMP configuration:
+[    0.369539] .... node  #0, CPUs:      #1 #2 #3
+[    0.000000] calibrate_delay_direct() failed to get a good estimate for loops_per_jiffy.
+[    0.000000] Probably due to long platform interrupts. Consider using "lpj=" boot option.
+[    0.000000] calibrate_delay_direct() dropping max bogoMips estimate 2 = 10714632
+[    0.000000] calibrate_delay_direct() dropping max bogoMips estimate 3 = 8783970
+[    0.754320] smp: Brought up 1 node, 4 CPUs
+[    0.758359] smpboot: Total of 4 processors activated (17439.13 BogoMIPS)
+[    0.780027] Memory: 494124K/523744K available (8192K kernel code, 3292K rwdata, 1652K rodata, 1012K init, 1816K bss, 27148K reserved, 0K cma-reserved)
+[    0.808219] devtmpfs: initialized
+[    0.856841] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.858733] futex hash table entries: 1024 (order: 4, 65536 bytes, linear)
+[    0.875680] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.910864] thermal_sys: Registered thermal governor 'step_wise'
+[    0.911065] thermal_sys: Registered thermal governor 'user_space'
+[    0.916346] cpuidle: using governor ladder
+[    0.931422] PCI: Using configuration type 1 for base access
+[    0.995982] ACPI: Added _OSI(Module Device)
+[    0.996340] ACPI: Added _OSI(Processor Device)
+[    0.996562] ACPI: Added _OSI(3.0 _SCP Extensions)
+[    0.997053] ACPI: Added _OSI(Processor Aggregator Device)
+[    1.180407] ACPI: 1 ACPI AML tables successfully acquired and loaded
+[    1.299757] ACPI: Interpreter enabled
+[    1.301469] ACPI: PM: (supports S0 S5)
+[    1.301884] ACPI: Using IOAPIC for interrupt routing
+[    1.310567] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[    1.311362] PCI: Using E820 reservations for host bridge windows
+[    1.334097] ACPI: Enabled 2 GPEs in block 00 to 0F
+[    1.631924] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+[    1.634739] acpi PNP0A03:00: _OSC: OS supports [ASPM ClockPM Segments HPX-Type3]
+[    1.635225] acpi PNP0A03:00: PCIe port services disabled; not requesting _OSC control
+[    1.636342] acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+[    1.646729] PCI host bridge to bus 0000:00
+[    1.647351] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+[    1.650206] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+[    1.650555] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+[    1.650921] pci_bus 0000:00: root bus resource [mem 0x20000000-0xfebfffff window]
+[    1.651293] pci_bus 0000:00: root bus resource [mem 0x100000000-0x17fffffff window]
+[    1.654592] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    1.658678] pci 0000:00:00.0: [8086:1237] type 00 class 0x060000 conventional PCI endpoint
+[    1.670097] pci 0000:00:01.0: [8086:7000] type 00 class 0x060100 conventional PCI endpoint
+[    1.670097] pci 0000:00:01.1: [8086:7010] type 00 class 0x010180 conventional PCI endpoint
+[    1.682634] pci 0000:00:01.1: BAR 4 [io  0xc120-0xc12f]
+[    1.686347] pci 0000:00:01.1: BAR 0 [io  0x01f0-0x01f7]: legacy IDE quirk
+[    1.687058] pci 0000:00:01.1: BAR 1 [io  0x03f6]: legacy IDE quirk
+[    1.687582] pci 0000:00:01.1: BAR 2 [io  0x0170-0x0177]: legacy IDE quirk
+[    1.688139] pci 0000:00:01.1: BAR 3 [io  0x0376]: legacy IDE quirk
+[    1.695678] pci 0000:00:01.3: [8086:7113] type 00 class 0x068000 conventional PCI endpoint
+[    1.699238] pci 0000:00:01.3: quirk: [io  0x0600-0x063f] claimed by PIIX4 ACPI
+[    1.699965] pci 0000:00:01.3: quirk: [io  0x0700-0x070f] claimed by PIIX4 SMB
+[    1.710938] pci 0000:00:02.0: [1af4:1000] type 00 class 0x020000 conventional PCI endpoint
+[    1.713531] pci 0000:00:02.0: BAR 0 [io  0xc100-0xc11f]
+[    1.714097] pci 0000:00:02.0: BAR 1 [mem 0xfebc0000-0xfebc0fff]
+[    1.723659] pci 0000:00:02.0: BAR 4 [mem 0xfebf4000-0xfebf7fff 64bit pref]
+[    1.731214] pci 0000:00:02.0: ROM [mem 0xfeb80000-0xfebbffff pref]
+[    1.770674] pci 0000:00:03.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+[    1.772608] pci 0000:00:03.0: BAR 0 [io  0xc000-0xc07f]
+[    1.774202] pci 0000:00:03.0: BAR 1 [mem 0xfebc1000-0xfebc1fff]
+[    1.786256] pci 0000:00:03.0: BAR 4 [mem 0xfebf8000-0xfebfbfff 64bit pref]
+[    1.819771] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+[    1.824448] pci 0000:00:04.0: BAR 0 [io  0xc080-0xc0ff]
+[    1.828083] pci 0000:00:04.0: BAR 1 [mem 0xfebc2000-0xfebc2fff]
+[    1.847635] pci 0000:00:04.0: BAR 4 [mem 0xfebfc000-0xfebfffff 64bit pref]
+[    1.906631] ACPI: PCI: Interrupt link LNKA configured for IRQ 10
+[    1.912145] ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+[    1.915988] ACPI: PCI: Interrupt link LNKC configured for IRQ 11
+[    1.919969] ACPI: PCI: Interrupt link LNKD configured for IRQ 11
+[    1.923019] ACPI: PCI: Interrupt link LNKS configured for IRQ 9
+[    1.987960] PCI: Using ACPI for IRQ routing
+[    2.002923] vgaarb: loaded
+[    2.075132] clocksource: Switched to clocksource tsc-early
+[    2.118061] pnp: PnP ACPI init
+[    2.157825] pnp: PnP ACPI: found 5 devices
+[    2.214503] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[    2.222108] NET: Registered PF_INET protocol family
+[    2.230311] IP idents hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    2.256015] tcp_listen_portaddr_hash hash table entries: 256 (order: 0, 4096 bytes, linear)
+[    2.257180] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    2.262572] TCP established hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    2.264210] TCP bind hash table entries: 4096 (order: 5, 131072 bytes, linear)
+[    2.270085] TCP: Hash tables configured (established 4096 bind 4096)
+[    2.278720] UDP hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    2.279710] UDP-Lite hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    2.282236] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    2.305966] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+[    2.309332] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+[    2.309741] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+[    2.310133] pci_bus 0000:00: resource 7 [mem 0x20000000-0xfebfffff window]
+[    2.310495] pci_bus 0000:00: resource 8 [mem 0x100000000-0x17fffffff window]
+[    2.318898] pci 0000:00:01.0: PIIX3: Enabling Passive Release
+[    2.338516] pci 0000:00:00.0: quirk_passive_release+0x0/0x80 took 19225 usecs
+[    2.339448] pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+[    2.341796] PCI: CLS 0 bytes, default 64
+[    2.349556] Unpacking initramfs...
+[    2.357568] workingset: timestamp_bits=62 max_order=17 bucket_order=0
+[    2.371578] io scheduler mq-deadline registered
+[    2.377038] io scheduler kyber registered
+[    2.623678] ACPI: \_SB_.LNKB: Enabled at IRQ 10
+[    2.683395] Freeing initrd memory: 308K
+[    2.736309] ACPI: \_SB_.LNKC: Enabled at IRQ 11
+[    2.917827] ACPI: \_SB_.LNKD: Enabled at IRQ 11
+[    3.367733] tsc: Refined TSC clocksource calibration: 2596.160 MHz
+[    3.368981] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x256c106cd61, max_idle_ns: 440795229744 ns
+[    3.411557] clocksource: Switched to clocksource tsc
+[    3.817174] hrtimer: interrupt took 53774624 ns
+[    4.803883] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    4.822589] 00:03: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[    4.907582] virtio_blk virtio1: 4/0/0 default/read/poll queues
+[    4.969893] virtio_blk virtio1: [vda] 65536 512-byte logical blocks (33.6 MB/32.0 MiB)
+[    5.073813] virtio_blk virtio2: 4/0/0 default/read/poll queues
+[    5.114097] virtio_blk virtio2: [vdb] 65536 512-byte logical blocks (33.6 MB/32.0 MiB)
+[    5.171489] amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+[    5.203922] NET: Registered PF_PACKET protocol family
+[    5.209426] IPI shorthand broadcast: enabled
+[    5.341396] sched_clock: Marking stable (5392106865, -53902153)->(6315364512, -977159800)
+[    6.475368] Freeing unused kernel image (initmem) memory: 1012K
+[    6.475981] Write protecting the kernel read-only data: 10240k
+[    6.520785] Freeing unused kernel image (rodata/data gap) memory: 396K
+[    6.526552] Run /init as init process
+[    6.530039] Fil-C SMP owners=48,49 collector=50 cross-thread roots OK
+[    6.926202] FIL ext4 vdb blocksize=0
+EXT4 vdb denied EACCES
+[    6.967178] FIL ext4 vda blocksize=4096
+[    7.267095] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 r/w with ordered data mode. Quota mode: disabled.
+[    7.508794] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+[    7.569744] FIL ext4 vda blocksize=4096
+[    7.758295] EXT4-fs (vda): orphan cleanup on readonly fs
+[    7.775196] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 ro with ordered data mode. Quota mode: disabled.
+[    7.817607] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+EXT4 vda write fsync remount read OK
+SMP begin online=4 cpumask=7 worker0=48 worker1=49 collector=50 rounds=41 ipi=41 blocked=41 mounts=3 rx=1 drops=0 softirq=1 overlap=0 idle=0 reclaimed=164
+[    8.013319] FIL ext4 vda blocksize=4096
+[    8.209279] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 r/w with ordered data mode. Quota mode: disabled.
+[    8.269163] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+[    8.332885] FIL ext4 vda blocksize=4096
+[    8.446728] EXT4-fs (vda): orphan cleanup on readonly fs
+[    8.457253] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 ro with ordered data mode. Quota mode: disabled.
+[    8.465326] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+EXT4 vda write fsync remount read OK
+[    8.476379] FIL ext4 vda blocksize=4096
+[    8.655623] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 r/w with ordered data mode. Quota mode: disabled.
+[    8.729370] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+[    8.753003] FIL ext4 vda blocksize=4096
+[    8.943183] EXT4-fs (vda): orphan cleanup on readonly fs
+[    8.971626] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 ro with ordered data mode. Quota mode: disabled.
+[    9.012512] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+EXT4 vda write fsync remount read OK
+[    9.123799] FIL ext4 vda blocksize=4096
+[    9.410458] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 r/w with ordered data mode. Quota mode: disabled.
+[    9.453801] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+[    9.486025] FIL ext4 vda blocksize=4096
+[    9.623256] EXT4-fs (vda): orphan cleanup on readonly fs
+[    9.646993] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 ro with ordered data mode. Quota mode: disabled.
+[    9.663762] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+EXT4 vda write fsync remount read OK
+[    9.678779] FIL ext4 vda blocksize=4096
+[    9.908979] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 r/w with ordered data mode. Quota mode: disabled.
+[    9.974697] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+[   10.055647] FIL ext4 vda blocksize=4096
+[   10.173986] EXT4-fs (vda): orphan cleanup on readonly fs
+[   10.206659] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 ro with ordered data mode. Quota mode: disabled.
+[   10.220335] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+EXT4 vda write fsync remount read OK
+[   10.250225] FIL ext4 vda blocksize=4096
+[   10.505849] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 r/w with ordered data mode. Quota mode: disabled.
+[   10.575863] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+[   10.651772] FIL ext4 vda blocksize=4096
+[   10.827697] EXT4-fs (vda): orphan cleanup on readonly fs
+[   10.838320] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 ro with ordered data mode. Quota mode: disabled.
+[   10.846591] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+EXT4 vda write fsync remount read OK
+[   10.857058] FIL ext4 vda blocksize=4096
+[   10.953315] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 r/w with ordered data mode. Quota mode: disabled.
+[   11.015767] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+[   11.063750] FIL ext4 vda blocksize=4096
+[   11.234141] EXT4-fs (vda): orphan cleanup on readonly fs
+[   11.249765] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 ro with ordered data mode. Quota mode: disabled.
+[   11.261851] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+EXT4 vda write fsync remount read OK
+[   11.275104] FIL ext4 vda blocksize=4096
+[   11.436522] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 r/w with ordered data mode. Quota mode: disabled.
+[   11.479405] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+[   11.549376] FIL ext4 vda blocksize=4096
+[   11.726521] EXT4-fs (vda): orphan cleanup on readonly fs
+[   11.754567] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 ro with ordered data mode. Quota mode: disabled.
+[   11.773077] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+EXT4 vda write fsync remount read OK
+[   11.816441] FIL ext4 vda blocksize=4096
+[   11.967146] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 r/w with ordered data mode. Quota mode: disabled.
+[   12.058300] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+[   12.119948] FIL ext4 vda blocksize=4096
+[   12.250887] EXT4-fs (vda): orphan cleanup on readonly fs
+[   12.269892] EXT4-fs (vda): mounted filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3 ro with ordered data mode. Quota mode: disabled.
+[   12.305531] EXT4-fs (vda): unmounting filesystem 73d481ca-42f8-4851-b723-7c2e914a78a3.
+EXT4 vda write fsync remount read OK
+SMP end online=4 cpumask=f worker0=48 worker1=49 collector=50 rounds=196 ipi=197 blocked=197 mounts=19 rx=129 drops=0 softirq=129 overlap=10 idle=0 reclaimed=784
+PASS client UDP=128 disk_batches=8
+[   12.354838] ACPI: PM: Preparing to enter system sleep state S5
+[   12.368885] reboot: Restarting system
+[   12.369381] reboot: machine restart

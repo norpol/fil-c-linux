@@ -1,0 +1,94 @@
+{
+  "events": 363,
+  "levels": [
+    "console",
+    "early",
+    "pure",
+    "core",
+    "postcore",
+    "arch",
+    "subsys",
+    "fs",
+    "device",
+    "late"
+  ],
+  "calls": 167,
+  "by_level": {
+    "console": 1,
+    "early": 23,
+    "pure": 1,
+    "core": 11,
+    "postcore": 8,
+    "arch": 7,
+    "subsys": 16,
+    "fs": 33,
+    "device": 34,
+    "late": 32,
+    "module": 1
+  },
+  "nonzero": {
+    "bts_init": -19,
+    "pt_init": -19,
+    "hpet_late_init": -19,
+    "amd_ibs_init": -19,
+    "umwait_init": -19,
+    "microcode_init": -22
+  },
+  "module": "test_module",
+  "next_native_entry": {
+    "symbol": "start_kernel",
+    "pc": "0xffffffff818fd660",
+    "cs": "0x10",
+    "cr3": "0x192c000"
+  },
+  "direct_call_sites": 91,
+  "first_direct_calls": [
+    "__fentry__",
+    "set_task_stack_end_magic",
+    "smp_setup_processor_id",
+    "boot_cpu_init",
+    "_printk",
+    "setup_arch"
+  ],
+  "experiments": {
+    "strict": {
+      "pid": 0,
+      "cr3": "0x19a5000",
+      "translated_blocks": 11498,
+      "distinct_pcs": 499,
+      "by_object": {
+        "entry.o": 2,
+        "runtime.o": 3597,
+        "workload.o": 1253,
+        "gc.o": 4733,
+        "cmdline.o": 1913
+      }
+    },
+    "bounds": {
+      "pid": 0,
+      "cr3": "0x19a5000",
+      "translated_blocks": 5157,
+      "distinct_pcs": 213,
+      "by_object": {
+        "entry.o": 1,
+        "runtime.o": 2937,
+        "workload.o": 57,
+        "gc.o": 49,
+        "cmdline.o": 2113
+      }
+    },
+    "kthread": {
+      "pid": 10,
+      "cr3": "0x19a5000",
+      "translated_blocks": 11193,
+      "distinct_pcs": 472,
+      "by_object": {
+        "entry.o": 1,
+        "runtime.o": 3293,
+        "workload.o": 1253,
+        "gc.o": 4733,
+        "cmdline.o": 1913
+      }
+    }
+  }
+}

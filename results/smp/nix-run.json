@@ -1,0 +1,179 @@
+{
+  "status": "pass",
+  "qemu": "QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)",
+  "link": "Unix socket pair, four vCPUs per guest, multi-threaded TCG",
+  "images_sha256": {
+    "bzImage": "cc6fe8adbdc25b26c35a50201c01e649caa5aa5ef8ba3b3f7b54fe33f7781b1f",
+    "initramfs.cpio.gz": "c04592c039307b2d18a7ad627bab0da45abf2c5b4883c2ada9f089b6d656e6f1",
+    "kernel.config": "30d36727af6711ee450f9e09568d5c86b51838e9ffc5b34276344fd5ddb43cd4",
+    "fil-boot.elf": "e2f3cd5111becb72a8012e190a9d41f5f146643d853e0fd4414866a0cd31504d"
+  },
+  "ext4": {
+    "e2fsck": "clean before and after",
+    "denied_disk_unchanged_sha256": "99b34fab1aa1c39e3634005efa9d7a57eb4967602f29799f00022610d1db9ddf",
+    "offline_readback": "Fil-C ext4 to virtio-net via UDP\n"
+  },
+  "udp_round_trips": 128,
+  "guests": {
+    "client": {
+      "begin": {
+        "online": 4,
+        "cpumask": 7,
+        "worker0": 48,
+        "worker1": 49,
+        "collector": 50,
+        "rounds": 41,
+        "ipi": 42,
+        "blocked": 42,
+        "mounts": 3,
+        "rx": 1,
+        "drops": 0,
+        "softirq": 1,
+        "overlap": 0,
+        "idle": 0,
+        "reclaimed": 164
+      },
+      "end": {
+        "online": 4,
+        "cpumask": 15,
+        "worker0": 48,
+        "worker1": 49,
+        "collector": 50,
+        "rounds": 162,
+        "ipi": 161,
+        "blocked": 161,
+        "mounts": 19,
+        "rx": 129,
+        "drops": 0,
+        "softirq": 129,
+        "overlap": 13,
+        "idle": 1,
+        "reclaimed": 648
+      },
+      "during_workload": {
+        "rounds": 121,
+        "ipi": 119,
+        "blocked": 119,
+        "reclaimed": 484,
+        "rx": 128,
+        "softirq": 128,
+        "mounts": 16,
+        "overlap": 13
+      },
+      "tcg_entries_by_cpu": {
+        "0": {
+          "collect": 3,
+          "fil_consume": 162,
+          "fil_heartbeat": 81,
+          "fil_ipi": 82,
+          "fil_owner_loop": 1,
+          "fil_pause": 163,
+          "fil_publish": 163,
+          "fil_receive": 129,
+          "fil_smp_call": 697,
+          "start_kernel": 1,
+          "virtnet_poll": 129
+        },
+        "1": {
+          "fil_consume": 162,
+          "fil_heartbeat": 81,
+          "fil_ipi": 81,
+          "fil_owner_loop": 1,
+          "fil_pause": 163,
+          "fil_publish": 163,
+          "fil_smp_call": 568
+        },
+        "2": {
+          "collect": 487,
+          "ext4_fill_super": 3,
+          "fil_coordinator": 1,
+          "fil_ext4_size": 3,
+          "fil_smp_call": 490,
+          "virtnet_poll": 1
+        },
+        "3": {
+          "ext4_fill_super": 16,
+          "fil_ext4_size": 16,
+          "fil_smp_call": 16
+        }
+      }
+    },
+    "server": {
+      "begin": {
+        "online": 4,
+        "cpumask": 7,
+        "worker0": 48,
+        "worker1": 49,
+        "collector": 50,
+        "rounds": 56,
+        "ipi": 55,
+        "blocked": 55,
+        "mounts": 0,
+        "rx": 0,
+        "drops": 0,
+        "softirq": 0,
+        "overlap": 0,
+        "idle": 1,
+        "reclaimed": 224
+      },
+      "end": {
+        "online": 4,
+        "cpumask": 7,
+        "worker0": 48,
+        "worker1": 49,
+        "collector": 50,
+        "rounds": 766,
+        "ipi": 762,
+        "blocked": 762,
+        "mounts": 0,
+        "rx": 130,
+        "drops": 1,
+        "softirq": 130,
+        "overlap": 0,
+        "idle": 5,
+        "reclaimed": 3064
+      },
+      "during_workload": {
+        "rounds": 710,
+        "ipi": 707,
+        "blocked": 707,
+        "reclaimed": 2840,
+        "rx": 130,
+        "softirq": 130,
+        "mounts": 0,
+        "overlap": 0
+      },
+      "tcg_entries_by_cpu": {
+        "0": {
+          "collect": 3,
+          "fil_consume": 812,
+          "fil_heartbeat": 406,
+          "fil_ipi": 406,
+          "fil_owner_loop": 1,
+          "fil_pause": 812,
+          "fil_publish": 812,
+          "fil_receive": 130,
+          "fil_smp_call": 2972,
+          "start_kernel": 1,
+          "virtnet_poll": 130
+        },
+        "1": {
+          "fil_consume": 812,
+          "fil_heartbeat": 401,
+          "fil_ipi": 406,
+          "fil_owner_loop": 1,
+          "fil_pause": 812,
+          "fil_publish": 812,
+          "fil_smp_call": 2837
+        },
+        "2": {
+          "collect": 2436,
+          "fil_coordinator": 1,
+          "fil_smp_call": 2436,
+          "virtnet_poll": 1
+        },
+        "3": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+x86_64_start_reservations
+native start_kernel
+kthread resumed
+handoff
+CPL=0 CR3=0x00000000019a5000 pid=10
+PASS Linux cmdline_find_option last=filc
+PASS raw allocation root, indirect call and cyclic graph
+FUGC cycles=12 polls=4 frame_marks=8 heap_edges=4 reclaimed=9 reused=6 live=0
+PASS kthread collector

@@ -1,0 +1,187 @@
+[    0.000000] Linux version 6.12.0 (filinux@tcg) (gcc (Debian 14.2.0-19) 14.2.0, GNU ld (GNU Binutils for Debian) 2.44) #1 2024-11-17 00:00:00 UTC
+[    0.000000] Command line: console=ttyS0,115200 earlycon=uart,io,0x3f8,115200 panic=-1 fil.probe=filc fil.io -- client
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000001ffd9fff] usable
+[    0.000000] BIOS-e820: [mem 0x000000001ffda000-0x000000001fffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x000000fd00000000-0x000000ffffffffff] reserved
+[    0.000000] earlycon: uart0 at I/O port 0x3f8 (options '115200')
+[    0.000000] printk: legacy bootconsole [uart0] enabled
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] APIC: Static calls initialized
+[    0.000000] tsc: Fast TSC calibration using PIT
+[    0.000000] tsc: Detected 2596.138 MHz processor
+[    0.083675] last_pfn = 0x1ffda max_arch_pfn = 0x400000000
+[    0.084242] x86/PAT: PAT support disabled because CONFIG_X86_PAT is disabled in the kernel.
+[    0.085211] x86/PAT: Configuration [0-7]: WB  WT  UC- UC  WB  WT  UC- UC  
+[    0.183678] found SMP MP-table at [mem 0x000f5470-0x000f547f]
+[    0.186802] Using GB pages for direct mapping
+[    0.226504] RAMDISK: [mem 0x1ff86000-0x1ffcffff]
+[    0.227559] Intel MultiProcessor Specification v1.4
+[    0.228213] MPTABLE: OEM ID: BOCHSCPU
+[    0.228604] MPTABLE: Product ID: 0.1         
+[    0.229115] MPTABLE: APIC at: 0xFEE00000
+[    0.232175] Zone ranges:
+[    0.232537]   DMA32    [mem 0x0000000000001000-0x000000001ffd9fff]
+[    0.233441]   Normal   empty
+[    0.233791] Movable zone start for each node
+[    0.234147] Early memory node ranges
+[    0.234520]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+[    0.235041]   node   0: [mem 0x0000000000100000-0x000000001ffd9fff]
+[    0.235811] Initmem setup node 0 [mem 0x0000000000001000-0x000000001ffd9fff]
+[    0.268976] On node 0, zone DMA32: 1 pages in unavailable ranges
+[    0.397097] On node 0, zone DMA32: 97 pages in unavailable ranges
+[    0.397907] On node 0, zone DMA32: 38 pages in unavailable ranges
+[    0.399394] Intel MultiProcessor Specification v1.4
+[    0.399880] MPTABLE: OEM ID: BOCHSCPU
+[    0.400170] MPTABLE: Product ID: 0.1         
+[    0.400517] MPTABLE: APIC at: 0xFEE00000
+[    0.401252] Processor #0 (Bootup-CPU)
+[    0.402662] IOAPIC[0]: apic_id 0, version 32, address 0xfec00000, GSI 0-23
+[    0.403672] Processors: 1
+[    0.404553] CPU topo: Max. logical packages:   1
+[    0.405100] CPU topo: Max. logical dies:       1
+[    0.405512] CPU topo: Max. dies per package:   1
+[    0.406132] CPU topo: Max. threads per core:   1
+[    0.406883] CPU topo: Num. cores per package:     1
+[    0.407380] CPU topo: Num. threads per package:   1
+[    0.407753] CPU topo: Allowing 1 present CPUs plus 0 hotplug CPUs
+[    0.409824] [mem 0x20000000-0xfffbffff] available for PCI devices
+[    0.410728] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+[    0.415598] Kernel command line: console=ttyS0,115200 earlycon=uart,io,0x3f8,115200 panic=-1 fil.probe=filc fil.io -- client
+[    0.425243] random: crng init done
+[    0.427767] Dentry cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.460944] Inode-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.465118] Built 1 zonelists, mobility grouping on.  Total pages: 130936
+[    0.466089] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.533623] SLUB: HWalign=64, Order=0-1, MinObjects=0, CPUs=1, Nodes=1
+[    0.538452] ftrace: allocating 19260 entries in 76 pages
+[    0.695245] ftrace: allocated 76 pages with 3 groups
+[    0.711814] RCU Tasks Rude: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.
+[    0.789683] NR_IRQS: 4352, nr_irqs: 48, preallocated irqs: 16
+[    0.817782] printk: legacy console [ttyS0] enabled
+[    0.817782] printk: legacy console [ttyS0] enabled
+[    0.818821] printk: legacy bootconsole [uart0] disabled
+[    0.818821] printk: legacy bootconsole [uart0] disabled
+[    0.821643] APIC: Switch to symmetric I/O mode setup
+[    0.832195] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[    0.869897] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x256bfbe9527, max_idle_ns: 440795221458 ns
+[    0.870760] Calibrating delay loop (skipped), value calculated using timer frequency.. 5192.27 BogoMIPS (lpj=10384552)
+[    0.873416] Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
+[    0.880831] Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0
+[    0.882002] CPU: AMD QEMU TCG CPU version 2.5+ (family: 0x6, model: 0x6, stepping: 0x3)
+[    0.883415] Speculative Store Bypass: Vulnerable
+[    0.885016] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[    0.892650] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[    0.892966] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[    0.893228] x86/fpu: Supporting XSAVE feature 0x008: 'MPX bounds registers'
+[    0.893498] x86/fpu: Supporting XSAVE feature 0x010: 'MPX CSR'
+[    0.893987] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[    0.894708] x86/fpu: xstate_offset[3]:  960, xstate_sizes[3]:   64
+[    0.895164] x86/fpu: xstate_offset[4]: 1024, xstate_sizes[4]:   64
+[    0.898663] x86/fpu: Enabled xstate features 0x1f, context size is 1088 bytes, using 'standard' format.
+[    0.948933] pid_max: default: 32768 minimum: 301
+[    0.959184] Mount-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)
+[    0.960032] Mountpoint-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)
+[    1.024464] Performance Events: PMU not available due to virtualization, using software events only.
+[    1.032391] signal: max sigframe size: 1616
+[    1.230663] Memory: 497732K/523744K available (6144K kernel code, 3405K rwdata, 1424K rodata, 756K init, 1976K bss, 24316K reserved, 0K cma-reserved)
+[    1.247000] devtmpfs: initialized
+[    1.272842] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    1.274382] futex hash table entries: 256 (order: 0, 6144 bytes, linear)
+[    1.284207] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    1.303362] PCI: Using configuration type 1 for base access
+[    1.894926] clocksource: timekeeping watchdog on CPU0: Marking clocksource 'tsc-early' as unstable because the skew is too large:
+[    1.895895] clocksource:                       'refined-jiffies' wd_nsec: 512032000 wd_now: fffedc10 wd_last: fffedb90 mask: ffffffff
+[    1.896932] clocksource:                       'tsc-early' cs_nsec: 643910775 cs_now: 2c4a5bfb8 cs_last: 26101ea66 mask: ffffffffffffffff
+[    1.897768] clocksource:                       Clocksource 'tsc-early' skewed 131878775 ns (131 ms) over watchdog 'refined-jiffies' interval of 512032000 ns (512 ms)
+[    1.899512] clocksource:                       No current clocksource.
+[    1.900071] tsc: Marking TSC unstable due to clocksource watchdog
+[    2.183219] PCI: Probing PCI hardware
+[    2.186349] PCI host bridge to bus 0000:00
+[    2.187363] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    2.188645] pci_bus 0000:00: root bus resource [mem 0x00000000-0xffffffffff]
+[    2.189391] pci_bus 0000:00: No busn resource found for root bus, will use [bus 00-ff]
+[    2.192702] pci 0000:00:00.0: [8086:1237] type 00 class 0x060000 conventional PCI endpoint
+[    2.199892] pci 0000:00:01.0: [8086:7000] type 00 class 0x060100 conventional PCI endpoint
+[    2.202905] pci 0000:00:01.1: [8086:7010] type 00 class 0x010180 conventional PCI endpoint
+[    2.207619] pci 0000:00:01.1: BAR 4 [io  0xc120-0xc12f]
+[    2.210239] pci 0000:00:01.1: BAR 0 [io  0x01f0-0x01f7]: legacy IDE quirk
+[    2.211265] pci 0000:00:01.1: BAR 1 [io  0x03f6]: legacy IDE quirk
+[    2.211818] pci 0000:00:01.1: BAR 2 [io  0x0170-0x0177]: legacy IDE quirk
+[    2.212420] pci 0000:00:01.1: BAR 3 [io  0x0376]: legacy IDE quirk
+[    2.215384] pci 0000:00:01.3: [8086:7113] type 00 class 0x068000 conventional PCI endpoint
+[    2.219036] pci 0000:00:01.3: quirk: [io  0x0600-0x063f] claimed by PIIX4 ACPI
+[    2.219951] pci 0000:00:01.3: quirk: [io  0x0700-0x070f] claimed by PIIX4 SMB
+[    2.223981] pci 0000:00:02.0: [1af4:1000] type 00 class 0x020000 conventional PCI endpoint
+[    2.226269] pci 0000:00:02.0: BAR 0 [io  0xc100-0xc11f]
+[    2.228240] pci 0000:00:02.0: BAR 1 [mem 0xfebc0000-0xfebc0fff]
+[    2.234760] pci 0000:00:02.0: BAR 4 [mem 0xfebf4000-0xfebf7fff 64bit pref]
+[    2.237852] pci 0000:00:02.0: ROM [mem 0xfeb80000-0xfebbffff pref]
+[    2.241240] pci 0000:00:03.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+[    2.243519] pci 0000:00:03.0: BAR 0 [io  0xc000-0xc07f]
+[    2.246806] pci 0000:00:03.0: BAR 1 [mem 0xfebc1000-0xfebc1fff]
+[    2.252735] pci 0000:00:03.0: BAR 4 [mem 0xfebf8000-0xfebfbfff 64bit pref]
+[    2.259500] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+[    2.260808] pci 0000:00:04.0: BAR 0 [io  0xc080-0xc0ff]
+[    2.263681] pci 0000:00:04.0: BAR 1 [mem 0xfebc2000-0xfebc2fff]
+[    2.266221] pci 0000:00:04.0: BAR 4 [mem 0xfebfc000-0xfebfffff 64bit pref]
+[    2.269501] pci_bus 0000:00: busn_res: [bus 00-ff] end is updated to 00
+[    2.272066] pci 0000:00:01.0: PIIX/ICH IRQ router [8086:7000]
+[    2.407145] vgaarb: loaded
+[    2.410788] clocksource: Switched to clocksource refined-jiffies
+[    2.447414] NET: Registered PF_INET protocol family
+[    2.449926] IP idents hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    2.460156] tcp_listen_portaddr_hash hash table entries: 512 (order: 0, 4096 bytes, linear)
+[    2.462951] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    2.463494] TCP established hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    2.464314] TCP bind hash table entries: 4096 (order: 4, 65536 bytes, linear)
+[    2.465442] TCP: Hash tables configured (established 4096 bind 4096)
+[    2.468355] UDP hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    2.469167] UDP-Lite hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    2.471245] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    2.472612] pci_bus 0000:00: resource 4 [io  0x0000-0xffff]
+[    2.473060] pci_bus 0000:00: resource 5 [mem 0x00000000-0xffffffffff]
+[    2.473826] pci 0000:00:01.0: PIIX3: Enabling Passive Release
+[    2.474372] pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+[    2.475354] PCI: CLS 0 bytes, default 64
+[    2.479901] platform rtc_cmos: registered platform RTC device (no PNP device found)
+[    2.507251] Unpacking initramfs...
+[    2.573529] workingset: timestamp_bits=62 max_order=17 bucket_order=0
+[    2.576665] io scheduler mq-deadline registered
+[    2.577235] io scheduler kyber registered
+[    2.580533] virtio-pci 0000:00:02.0: PCI->APIC IRQ transform: INT A -> IRQ 10
+[    2.591684] virtio-pci 0000:00:03.0: PCI->APIC IRQ transform: INT A -> IRQ 11
+[    2.593932] virtio-pci 0000:00:04.0: PCI->APIC IRQ transform: INT A -> IRQ 11
+[    3.124546] Freeing initrd memory: 296K
+[    3.853062] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    3.859733] serial8250: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[    3.908659] virtio_blk virtio1: 1/0/0 default/read/poll queues
+[    3.927694] virtio_blk virtio1: [vda] 65536 512-byte logical blocks (33.6 MB/32.0 MiB)
+[    3.966916] virtio_blk virtio2: 1/0/0 default/read/poll queues
+[    3.972348] virtio_blk virtio2: [vdb] 65536 512-byte logical blocks (33.6 MB/32.0 MiB)
+[    4.013545] NET: Registered PF_PACKET protocol family
+[    4.045683] Unstable clock detected, switching default tracing clock to "global"
+[    4.045683] If you want to keep using the local clock, then add:
+[    4.045683]   "trace_clock=local"
+[    4.045683] on the kernel command line
+[    4.264554] Freeing unused kernel image (initmem) memory: 756K
+[    4.265156] Write protecting the kernel read-only data: 8192k
+[    4.279216] Freeing unused kernel image (rodata/data gap) memory: 624K
+[    4.279862] Run /init as init process
+[    4.385659] FIL ext4 vdb blocksize=0
+EXT4 vdb denied EACCES
+[    4.395620] FIL ext4 vda blocksize=4096
+[    4.452327] EXT4-fs (vda): mounted filesystem 2ce9e05c-d972-4c26-b032-6990143ec05f r/w with ordered data mode. Quota mode: disabled.
+[    4.514646] EXT4-fs (vda): unmounting filesystem 2ce9e05c-d972-4c26-b032-6990143ec05f.
+[    4.530440] FIL ext4 vda blocksize=4096
+[    4.556872] EXT4-fs (vda): orphan cleanup on readonly fs
+[    4.562547] EXT4-fs (vda): mounted filesystem 2ce9e05c-d972-4c26-b032-6990143ec05f ro with ordered data mode. Quota mode: disabled.
+[    4.570903] EXT4-fs (vda): unmounting filesystem 2ce9e05c-d972-4c26-b032-6990143ec05f.
+EXT4 vda write fsync remount read OK
+PASS client received exact file
+[    5.132507] reboot: Restarting system
+[    5.133002] reboot: machine restart
