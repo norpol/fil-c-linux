@@ -27,7 +27,7 @@
     "id": 3,
     "task": "<idle>-0",
     "flags": ".N...",
-    "time_s": "0.272000",
+    "time_s": "0.300000",
     "event": "sched_process_fork",
     "detail": "comm=swapper pid=0 child_comm=swapper child_pid=1"
   },
@@ -35,7 +35,7 @@
     "id": 4,
     "task": "<idle>-0",
     "flags": ".N...",
-    "time_s": "0.276000",
+    "time_s": "0.304000",
     "event": "sched_process_fork",
     "detail": "comm=swapper pid=0 child_comm=swapper child_pid=2"
   },
@@ -43,7 +43,7 @@
     "id": 5,
     "task": "kthreadd-2",
     "flags": ".N...",
-    "time_s": "0.312000",
+    "time_s": "0.324000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=pool_workqueue_ child_pid=3"
   },
@@ -51,7 +51,7 @@
     "id": 6,
     "task": "kthreadd-2",
     "flags": ".....",
-    "time_s": "0.324000",
+    "time_s": "0.336000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=kworker/0:0 child_pid=4"
   },
@@ -59,7 +59,7 @@
     "id": 7,
     "task": "kthreadd-2",
     "flags": ".....",
-    "time_s": "0.324000",
+    "time_s": "0.340000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=kworker/0:0H child_pid=5"
   },
@@ -67,7 +67,7 @@
     "id": 8,
     "task": "kthreadd-2",
     "flags": ".....",
-    "time_s": "0.324000",
+    "time_s": "0.340000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=kworker/0:1 child_pid=6"
   },
@@ -75,15 +75,15 @@
     "id": 9,
     "task": "kthreadd-2",
     "flags": ".N...",
-    "time_s": "0.332000",
+    "time_s": "0.344000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=kworker/u4:0 child_pid=7"
   },
   {
     "id": 10,
     "task": "kthreadd-2",
-    "flags": ".....",
-    "time_s": "0.336000",
+    "flags": ".N...",
+    "time_s": "0.352000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=kworker/R-mm_pe child_pid=8"
   },
@@ -91,7 +91,7 @@
     "id": 11,
     "task": "kthreadd-2",
     "flags": ".....",
-    "time_s": "0.340000",
+    "time_s": "0.356000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=rcu_tasks_rude_ child_pid=9"
   },
@@ -99,7 +99,7 @@
     "id": 12,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.340000",
+    "time_s": "0.356000",
     "event": "initcall_level",
     "detail": "level=early"
   },
@@ -107,7 +107,7 @@
     "id": 13,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.340000",
+    "time_s": "0.356000",
     "event": "initcall_start",
     "detail": "func=init_hw_perf_events+0x0/0x650"
   },
@@ -115,7 +115,7 @@
     "id": 14,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.348000",
+    "time_s": "0.368000",
     "event": "initcall_finish",
     "detail": "func=init_hw_perf_events+0x0/0x650 ret=0"
   },
@@ -123,7 +123,7 @@
     "id": 15,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.352000",
+    "time_s": "0.368000",
     "event": "initcall_start",
     "detail": "func=do_init_real_mode+0x0/0x10"
   },
@@ -131,7 +131,7 @@
     "id": 16,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.352000",
+    "time_s": "0.372000",
     "event": "initcall_finish",
     "detail": "func=do_init_real_mode+0x0/0x10 ret=0"
   },
@@ -139,7 +139,7 @@
     "id": 17,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.352000",
+    "time_s": "0.372000",
     "event": "initcall_start",
     "detail": "func=init_sigframe_size+0x0/0x40"
   },
@@ -147,7 +147,7 @@
     "id": 18,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.372000",
     "event": "initcall_finish",
     "detail": "func=init_sigframe_size+0x0/0x40 ret=0"
   },
@@ -155,7 +155,7 @@
     "id": 19,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.372000",
     "event": "initcall_start",
     "detail": "func=trace_init_perf_perm_irq_work_exit+0x0/0x20"
   },
@@ -163,7 +163,7 @@
     "id": 20,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.372000",
     "event": "initcall_finish",
     "detail": "func=trace_init_perf_perm_irq_work_exit+0x0/0x20 ret=0"
   },
@@ -171,7 +171,7 @@
     "id": 21,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.372000",
     "event": "initcall_start",
     "detail": "func=cache_ap_register+0x0/0x40"
   },
@@ -179,7 +179,7 @@
     "id": 22,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.376000",
     "event": "initcall_finish",
     "detail": "func=cache_ap_register+0x0/0x40 ret=0"
   },
@@ -187,7 +187,7 @@
     "id": 23,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.376000",
     "event": "initcall_start",
     "detail": "func=bp_init_aperfmperf+0x0/0x20"
   },
@@ -195,7 +195,7 @@
     "id": 24,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.376000",
     "event": "initcall_finish",
     "detail": "func=bp_init_aperfmperf+0x0/0x20 ret=0"
   },
@@ -203,7 +203,7 @@
     "id": 25,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.376000",
     "event": "initcall_start",
     "detail": "func=save_builtin_microcode+0x0/0xa0"
   },
@@ -211,7 +211,7 @@
     "id": 26,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.376000",
     "event": "initcall_finish",
     "detail": "func=save_builtin_microcode+0x0/0xa0 ret=0"
   },
@@ -219,7 +219,7 @@
     "id": 27,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.376000",
     "event": "initcall_start",
     "detail": "func=save_microcode_in_initrd+0x0/0x2f0"
   },
@@ -227,7 +227,7 @@
     "id": 28,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.376000",
     "event": "initcall_finish",
     "detail": "func=save_microcode_in_initrd+0x0/0x2f0 ret=0"
   },
@@ -235,7 +235,7 @@
     "id": 29,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.376000",
     "event": "initcall_start",
     "detail": "func=register_nmi_cpu_backtrace_handler+0x0/0x20"
   },
@@ -243,7 +243,7 @@
     "id": 30,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.376000",
     "event": "initcall_finish",
     "detail": "func=register_nmi_cpu_backtrace_handler+0x0/0x20 ret=0"
   },
@@ -251,7 +251,7 @@
     "id": 31,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.356000",
+    "time_s": "0.376000",
     "event": "initcall_start",
     "detail": "func=fil_late+0x0/0x60"
   },
@@ -259,7 +259,7 @@
     "id": 32,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.364000",
+    "time_s": "0.376000",
     "event": "initcall_finish",
     "detail": "func=fil_late+0x0/0x60 ret=0"
   },
@@ -267,7 +267,7 @@
     "id": 33,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.372000",
+    "time_s": "0.388000",
     "event": "initcall_start",
     "detail": "func=spawn_ksoftirqd+0x0/0x40"
   },
@@ -275,7 +275,7 @@
     "id": 34,
     "task": "kthreadd-2",
     "flags": ".N...",
-    "time_s": "0.384000",
+    "time_s": "0.404000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=ksoftirqd/0 child_pid=10"
   },
@@ -283,7 +283,7 @@
     "id": 35,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.388000",
+    "time_s": "0.404000",
     "event": "initcall_finish",
     "detail": "func=spawn_ksoftirqd+0x0/0x40 ret=0"
   },
@@ -291,7 +291,7 @@
     "id": 36,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.388000",
+    "time_s": "0.404000",
     "event": "initcall_start",
     "detail": "func=init_signal_sysctls+0x0/0x30"
   },
@@ -299,7 +299,7 @@
     "id": 37,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.392000",
+    "time_s": "0.408000",
     "event": "initcall_finish",
     "detail": "func=init_signal_sysctls+0x0/0x30 ret=0"
   },
@@ -307,7 +307,7 @@
     "id": 38,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.392000",
+    "time_s": "0.408000",
     "event": "initcall_start",
     "detail": "func=init_umh_sysctls+0x0/0x30"
   },
@@ -315,7 +315,7 @@
     "id": 39,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.392000",
+    "time_s": "0.408000",
     "event": "initcall_finish",
     "detail": "func=init_umh_sysctls+0x0/0x30 ret=0"
   },
@@ -323,7 +323,7 @@
     "id": 40,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.396000",
+    "time_s": "0.408000",
     "event": "initcall_start",
     "detail": "func=printk_set_kthreads_ready+0x0/0x30"
   },
@@ -331,7 +331,7 @@
     "id": 41,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.396000",
+    "time_s": "0.408000",
     "event": "initcall_finish",
     "detail": "func=printk_set_kthreads_ready+0x0/0x30 ret=0"
   },
@@ -339,7 +339,7 @@
     "id": 42,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.396000",
+    "time_s": "0.412000",
     "event": "initcall_start",
     "detail": "func=trace_init_flags_sys_enter+0x0/0x10"
   },
@@ -347,7 +347,7 @@
     "id": 43,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.396000",
+    "time_s": "0.412000",
     "event": "initcall_finish",
     "detail": "func=trace_init_flags_sys_enter+0x0/0x10 ret=0"
   },
@@ -355,7 +355,7 @@
     "id": 44,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.396000",
+    "time_s": "0.412000",
     "event": "initcall_start",
     "detail": "func=trace_init_flags_sys_exit+0x0/0x10"
   },
@@ -363,7 +363,7 @@
     "id": 45,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.396000",
+    "time_s": "0.412000",
     "event": "initcall_finish",
     "detail": "func=trace_init_flags_sys_exit+0x0/0x10 ret=0"
   },
@@ -371,7 +371,7 @@
     "id": 46,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.396000",
+    "time_s": "0.412000",
     "event": "initcall_start",
     "detail": "func=init_trace_printk+0x0/0x10"
   },
@@ -379,7 +379,7 @@
     "id": 47,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.396000",
+    "time_s": "0.412000",
     "event": "initcall_finish",
     "detail": "func=init_trace_printk+0x0/0x10 ret=0"
   },
@@ -387,7 +387,7 @@
     "id": 48,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.396000",
+    "time_s": "0.412000",
     "event": "initcall_start",
     "detail": "func=event_trace_enable_again+0x0/0x30"
   },
@@ -395,7 +395,7 @@
     "id": 49,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.416000",
+    "time_s": "0.424000",
     "event": "initcall_finish",
     "detail": "func=event_trace_enable_again+0x0/0x30 ret=0"
   },
@@ -403,7 +403,7 @@
     "id": 50,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.416000",
+    "time_s": "0.424000",
     "event": "initcall_start",
     "detail": "func=irq_work_init_threads+0x0/0x10"
   },
@@ -411,7 +411,7 @@
     "id": 51,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.416000",
+    "time_s": "0.424000",
     "event": "initcall_finish",
     "detail": "func=irq_work_init_threads+0x0/0x10 ret=0"
   },
@@ -419,7 +419,7 @@
     "id": 52,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.416000",
+    "time_s": "0.424000",
     "event": "initcall_start",
     "detail": "func=static_call_init+0x0/0x80"
   },
@@ -427,7 +427,7 @@
     "id": 53,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.416000",
+    "time_s": "0.424000",
     "event": "initcall_finish",
     "detail": "func=static_call_init+0x0/0x80 ret=0"
   },
@@ -435,7 +435,7 @@
     "id": 54,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.416000",
+    "time_s": "0.424000",
     "event": "initcall_start",
     "detail": "func=init_zero_pfn+0x0/0x70"
   },
@@ -443,7 +443,7 @@
     "id": 55,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.416000",
+    "time_s": "0.424000",
     "event": "initcall_finish",
     "detail": "func=init_zero_pfn+0x0/0x70 ret=0"
   },
@@ -451,7 +451,7 @@
     "id": 56,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.416000",
+    "time_s": "0.424000",
     "event": "initcall_start",
     "detail": "func=init_fs_inode_sysctls+0x0/0x30"
   },
@@ -459,7 +459,7 @@
     "id": 57,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.416000",
+    "time_s": "0.424000",
     "event": "initcall_finish",
     "detail": "func=init_fs_inode_sysctls+0x0/0x30 ret=0"
   },
@@ -467,7 +467,7 @@
     "id": 58,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.416000",
+    "time_s": "0.424000",
     "event": "initcall_start",
     "detail": "func=init_fs_sysctls+0x0/0x30"
   },
@@ -475,7 +475,7 @@
     "id": 59,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.416000",
+    "time_s": "0.424000",
     "event": "initcall_finish",
     "detail": "func=init_fs_sysctls+0x0/0x30 ret=0"
   },
@@ -483,7 +483,7 @@
     "id": 60,
     "task": "kthreadd-2",
     "flags": ".N...",
-    "time_s": "0.708000",
+    "time_s": "0.712000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=kdevtmpfs child_pid=11"
   },
@@ -491,7 +491,7 @@
     "id": 61,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.744000",
+    "time_s": "0.748000",
     "event": "initcall_level",
     "detail": "level=pure"
   },
@@ -515,7 +515,7 @@
     "id": 64,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.748000",
+    "time_s": "0.752000",
     "event": "initcall_level",
     "detail": "level=core"
   },
@@ -523,7 +523,7 @@
     "id": 65,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.748000",
+    "time_s": "0.752000",
     "event": "initcall_start",
     "detail": "func=reboot_init+0x0/0x10"
   },
@@ -531,7 +531,7 @@
     "id": 66,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.748000",
+    "time_s": "0.752000",
     "event": "initcall_finish",
     "detail": "func=reboot_init+0x0/0x10 ret=0"
   },
@@ -539,7 +539,7 @@
     "id": 67,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.748000",
+    "time_s": "0.752000",
     "event": "initcall_start",
     "detail": "func=wq_sysfs_init+0x0/0x20"
   },
@@ -547,7 +547,7 @@
     "id": 68,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.748000",
+    "time_s": "0.752000",
     "event": "initcall_finish",
     "detail": "func=wq_sysfs_init+0x0/0x20 ret=0"
   },
@@ -555,7 +555,7 @@
     "id": 69,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.748000",
+    "time_s": "0.752000",
     "event": "initcall_start",
     "detail": "func=ksysfs_init+0x0/0xa0"
   },
@@ -563,7 +563,7 @@
     "id": 70,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.748000",
+    "time_s": "0.752000",
     "event": "initcall_finish",
     "detail": "func=ksysfs_init+0x0/0xa0 ret=0"
   },
@@ -571,7 +571,7 @@
     "id": 71,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.748000",
+    "time_s": "0.752000",
     "event": "initcall_start",
     "detail": "func=init_jiffies_clocksource+0x0/0x20"
   },
@@ -579,7 +579,7 @@
     "id": 72,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.748000",
+    "time_s": "0.752000",
     "event": "initcall_finish",
     "detail": "func=init_jiffies_clocksource+0x0/0x20 ret=0"
   },
@@ -587,7 +587,7 @@
     "id": 73,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.752000",
+    "time_s": "0.760000",
     "event": "initcall_start",
     "detail": "func=ftrace_mod_cmd_init+0x0/0x10"
   },
@@ -595,7 +595,7 @@
     "id": 74,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.752000",
+    "time_s": "0.760000",
     "event": "initcall_finish",
     "detail": "func=ftrace_mod_cmd_init+0x0/0x10 ret=0"
   },
@@ -603,7 +603,7 @@
     "id": 75,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.752000",
+    "time_s": "0.760000",
     "event": "initcall_start",
     "detail": "func=init_graph_trace+0x0/0x50"
   },
@@ -611,7 +611,7 @@
     "id": 76,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.752000",
+    "time_s": "0.760000",
     "event": "initcall_finish",
     "detail": "func=init_graph_trace+0x0/0x50 ret=0"
   },
@@ -619,7 +619,7 @@
     "id": 77,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.752000",
+    "time_s": "0.760000",
     "event": "initcall_start",
     "detail": "func=trace_events_eprobe_init_early+0x0/0x30"
   },
@@ -627,7 +627,7 @@
     "id": 78,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.752000",
+    "time_s": "0.760000",
     "event": "initcall_finish",
     "detail": "func=trace_events_eprobe_init_early+0x0/0x30 ret=0"
   },
@@ -635,7 +635,7 @@
     "id": 79,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.752000",
+    "time_s": "0.760000",
     "event": "initcall_start",
     "detail": "func=init_elf_binfmt+0x0/0x20"
   },
@@ -643,7 +643,7 @@
     "id": 80,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.756000",
+    "time_s": "0.764000",
     "event": "initcall_finish",
     "detail": "func=init_elf_binfmt+0x0/0x20 ret=0"
   },
@@ -651,7 +651,7 @@
     "id": 81,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.756000",
+    "time_s": "0.764000",
     "event": "initcall_start",
     "detail": "func=debugfs_init+0x0/0x60"
   },
@@ -659,7 +659,7 @@
     "id": 82,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.756000",
+    "time_s": "0.764000",
     "event": "initcall_finish",
     "detail": "func=debugfs_init+0x0/0x60 ret=0"
   },
@@ -667,7 +667,7 @@
     "id": 83,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.756000",
+    "time_s": "0.764000",
     "event": "initcall_start",
     "detail": "func=tracefs_init+0x0/0x90"
   },
@@ -675,7 +675,7 @@
     "id": 84,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.756000",
+    "time_s": "0.764000",
     "event": "initcall_finish",
     "detail": "func=tracefs_init+0x0/0x90 ret=0"
   },
@@ -683,7 +683,7 @@
     "id": 85,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.756000",
+    "time_s": "0.764000",
     "event": "initcall_start",
     "detail": "func=component_debug_init+0x0/0x20"
   },
@@ -691,7 +691,7 @@
     "id": 86,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.760000",
+    "time_s": "0.764000",
     "event": "initcall_finish",
     "detail": "func=component_debug_init+0x0/0x20 ret=0"
   },
@@ -699,7 +699,7 @@
     "id": 87,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.760000",
+    "time_s": "0.764000",
     "event": "initcall_level",
     "detail": "level=postcore"
   },
@@ -707,7 +707,7 @@
     "id": 88,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.760000",
+    "time_s": "0.764000",
     "event": "initcall_start",
     "detail": "func=irq_sysfs_init+0x0/0x70"
   },
@@ -715,7 +715,7 @@
     "id": 89,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.760000",
+    "time_s": "0.768000",
     "event": "initcall_finish",
     "detail": "func=irq_sysfs_init+0x0/0x70 ret=0"
   },
@@ -723,7 +723,7 @@
     "id": 90,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.760000",
+    "time_s": "0.772000",
     "event": "initcall_start",
     "detail": "func=release_early_probes+0x0/0x40"
   },
@@ -731,7 +731,7 @@
     "id": 91,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.760000",
+    "time_s": "0.772000",
     "event": "initcall_finish",
     "detail": "func=release_early_probes+0x0/0x40 ret=0"
   },
@@ -739,7 +739,7 @@
     "id": 92,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.760000",
+    "time_s": "0.772000",
     "event": "initcall_start",
     "detail": "func=bdi_class_init+0x0/0x40"
   },
@@ -747,7 +747,7 @@
     "id": 93,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.764000",
+    "time_s": "0.772000",
     "event": "initcall_finish",
     "detail": "func=bdi_class_init+0x0/0x40 ret=0"
   },
@@ -755,7 +755,7 @@
     "id": 94,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.764000",
+    "time_s": "0.772000",
     "event": "initcall_start",
     "detail": "func=mm_sysfs_init+0x0/0x30"
   },
@@ -763,7 +763,7 @@
     "id": 95,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.764000",
+    "time_s": "0.772000",
     "event": "initcall_finish",
     "detail": "func=mm_sysfs_init+0x0/0x30 ret=0"
   },
@@ -771,7 +771,7 @@
     "id": 96,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.764000",
+    "time_s": "0.772000",
     "event": "initcall_start",
     "detail": "func=init_per_zone_wmark_min+0x0/0x20"
   },
@@ -779,7 +779,7 @@
     "id": 97,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.764000",
+    "time_s": "0.772000",
     "event": "initcall_finish",
     "detail": "func=init_per_zone_wmark_min+0x0/0x20 ret=0"
   },
@@ -787,7 +787,7 @@
     "id": 98,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.764000",
+    "time_s": "0.772000",
     "event": "initcall_start",
     "detail": "func=tty_class_init+0x0/0x20"
   },
@@ -795,7 +795,7 @@
     "id": 99,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.764000",
+    "time_s": "0.776000",
     "event": "initcall_finish",
     "detail": "func=tty_class_init+0x0/0x20 ret=0"
   },
@@ -803,7 +803,7 @@
     "id": 100,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.764000",
+    "time_s": "0.776000",
     "event": "initcall_start",
     "detail": "func=devlink_class_init+0x0/0x40"
   },
@@ -811,7 +811,7 @@
     "id": 101,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.764000",
+    "time_s": "0.776000",
     "event": "initcall_finish",
     "detail": "func=devlink_class_init+0x0/0x40 ret=0"
   },
@@ -819,7 +819,7 @@
     "id": 102,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.764000",
+    "time_s": "0.776000",
     "event": "initcall_start",
     "detail": "func=software_node_init+0x0/0x30"
   },
@@ -827,7 +827,7 @@
     "id": 103,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.776000",
     "event": "initcall_finish",
     "detail": "func=software_node_init+0x0/0x30 ret=0"
   },
@@ -835,7 +835,7 @@
     "id": 104,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.776000",
     "event": "initcall_level",
     "detail": "level=arch"
   },
@@ -843,7 +843,7 @@
     "id": 105,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.776000",
     "event": "initcall_start",
     "detail": "func=bts_init+0x0/0xc0"
   },
@@ -851,7 +851,7 @@
     "id": 106,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.776000",
     "event": "initcall_finish",
     "detail": "func=bts_init+0x0/0xc0 ret=-19"
   },
@@ -859,7 +859,7 @@
     "id": 107,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.776000",
     "event": "initcall_start",
     "detail": "func=pt_init+0x0/0x2e0"
   },
@@ -867,7 +867,7 @@
     "id": 108,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.776000",
     "event": "initcall_finish",
     "detail": "func=pt_init+0x0/0x2e0 ret=-19"
   },
@@ -875,7 +875,7 @@
     "id": 109,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.776000",
     "event": "initcall_start",
     "detail": "func=boot_params_ksysfs_init+0x0/0x2c0"
   },
@@ -883,7 +883,7 @@
     "id": 110,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.776000",
     "event": "initcall_finish",
     "detail": "func=boot_params_ksysfs_init+0x0/0x2c0 ret=0"
   },
@@ -891,7 +891,7 @@
     "id": 111,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.776000",
     "event": "initcall_start",
     "detail": "func=sbf_init+0x0/0xb0"
   },
@@ -899,7 +899,7 @@
     "id": 112,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.776000",
     "event": "initcall_finish",
     "detail": "func=sbf_init+0x0/0xb0 ret=0"
   },
@@ -907,7 +907,7 @@
     "id": 113,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.776000",
     "event": "initcall_start",
     "detail": "func=arch_kdebugfs_init+0x0/0x20"
   },
@@ -915,7 +915,7 @@
     "id": 114,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.780000",
     "event": "initcall_finish",
     "detail": "func=arch_kdebugfs_init+0x0/0x20 ret=0"
   },
@@ -923,7 +923,7 @@
     "id": 115,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.780000",
     "event": "initcall_start",
     "detail": "func=xfd_update_static_branch+0x0/0x30"
   },
@@ -931,7 +931,7 @@
     "id": 116,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.780000",
     "event": "initcall_finish",
     "detail": "func=xfd_update_static_branch+0x0/0x30 ret=0"
   },
@@ -939,7 +939,7 @@
     "id": 117,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.768000",
+    "time_s": "0.780000",
     "event": "initcall_start",
     "detail": "func=serial_base_init+0x0/0x60"
   },
@@ -947,7 +947,7 @@
     "id": 118,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.772000",
+    "time_s": "0.780000",
     "event": "initcall_finish",
     "detail": "func=serial_base_init+0x0/0x60 ret=0"
   },
@@ -955,7 +955,7 @@
     "id": 119,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.772000",
+    "time_s": "0.780000",
     "event": "initcall_level",
     "detail": "level=subsys"
   },
@@ -963,7 +963,7 @@
     "id": 120,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.772000",
+    "time_s": "0.780000",
     "event": "initcall_start",
     "detail": "func=init_vdso_image_64+0x0/0x20"
   },
@@ -971,7 +971,7 @@
     "id": 121,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.776000",
+    "time_s": "0.788000",
     "event": "initcall_finish",
     "detail": "func=init_vdso_image_64+0x0/0x20 ret=0"
   },
@@ -979,7 +979,7 @@
     "id": 122,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.776000",
+    "time_s": "0.788000",
     "event": "initcall_start",
     "detail": "func=fixup_ht_bug+0x0/0x50"
   },
@@ -987,7 +987,7 @@
     "id": 123,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.776000",
+    "time_s": "0.788000",
     "event": "initcall_finish",
     "detail": "func=fixup_ht_bug+0x0/0x50 ret=0"
   },
@@ -995,7 +995,7 @@
     "id": 124,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.776000",
+    "time_s": "0.788000",
     "event": "initcall_start",
     "detail": "func=uid_cache_init+0x0/0xa0"
   },
@@ -1003,7 +1003,7 @@
     "id": 125,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.780000",
+    "time_s": "0.788000",
     "event": "initcall_finish",
     "detail": "func=uid_cache_init+0x0/0xa0 ret=0"
   },
@@ -1011,7 +1011,7 @@
     "id": 126,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.780000",
+    "time_s": "0.788000",
     "event": "initcall_start",
     "detail": "func=param_sysfs_init+0x0/0x50"
   },
@@ -1019,7 +1019,7 @@
     "id": 127,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.780000",
+    "time_s": "0.788000",
     "event": "initcall_finish",
     "detail": "func=param_sysfs_init+0x0/0x50 ret=0"
   },
@@ -1027,7 +1027,7 @@
     "id": 128,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.780000",
+    "time_s": "0.788000",
     "event": "initcall_start",
     "detail": "func=user_namespace_sysctl_init+0x0/0xa0"
   },
@@ -1035,7 +1035,7 @@
     "id": 129,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.780000",
+    "time_s": "0.792000",
     "event": "initcall_finish",
     "detail": "func=user_namespace_sysctl_init+0x0/0xa0 ret=0"
   },
@@ -1043,7 +1043,7 @@
     "id": 130,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.780000",
+    "time_s": "0.792000",
     "event": "initcall_start",
     "detail": "func=ftrace_check_for_weak_functions+0x0/0x70"
   },
@@ -1051,7 +1051,7 @@
     "id": 131,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.784000",
+    "time_s": "0.796000",
     "event": "initcall_finish",
     "detail": "func=ftrace_check_for_weak_functions+0x0/0x70 ret=0"
   },
@@ -1059,7 +1059,7 @@
     "id": 132,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.784000",
+    "time_s": "0.796000",
     "event": "initcall_start",
     "detail": "func=trace_eval_init+0x0/0x90"
   },
@@ -1067,7 +1067,7 @@
     "id": 133,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.784000",
+    "time_s": "0.796000",
     "event": "initcall_finish",
     "detail": "func=trace_eval_init+0x0/0x90 ret=0"
   },
@@ -1075,7 +1075,7 @@
     "id": 134,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.784000",
+    "time_s": "0.796000",
     "event": "initcall_start",
     "detail": "func=oom_init+0x0/0x50"
   },
@@ -1083,15 +1083,15 @@
     "id": 135,
     "task": "kthreadd-2",
     "flags": ".....",
-    "time_s": "0.788000",
+    "time_s": "0.796000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=oom_reaper child_pid=12"
   },
   {
     "id": 136,
     "task": "kthreadd-2",
-    "flags": ".....",
-    "time_s": "0.788000",
+    "flags": ".N...",
+    "time_s": "0.800000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=kworker/u4:1 child_pid=13"
   },
@@ -1099,7 +1099,7 @@
     "id": 137,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.856000",
+    "time_s": "0.868000",
     "event": "initcall_finish",
     "detail": "func=oom_init+0x0/0x50 ret=0"
   },
@@ -1107,7 +1107,7 @@
     "id": 138,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.856000",
+    "time_s": "0.868000",
     "event": "initcall_start",
     "detail": "func=init_user_buckets+0x0/0x20"
   },
@@ -1115,7 +1115,7 @@
     "id": 139,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.856000",
+    "time_s": "0.868000",
     "event": "initcall_finish",
     "detail": "func=init_user_buckets+0x0/0x20 ret=0"
   },
@@ -1123,7 +1123,7 @@
     "id": 140,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.856000",
+    "time_s": "0.868000",
     "event": "initcall_start",
     "detail": "func=default_bdi_init+0x0/0x30"
   },
@@ -1131,15 +1131,15 @@
     "id": 141,
     "task": "kthreadd-2",
     "flags": ".....",
-    "time_s": "0.856000",
+    "time_s": "0.868000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=kworker/u4:2 child_pid=14"
   },
   {
     "id": 142,
     "task": "kthreadd-2",
-    "flags": ".N...",
-    "time_s": "0.860000",
+    "flags": ".....",
+    "time_s": "0.868000",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=kworker/R-write child_pid=15"
   },
@@ -1147,7 +1147,7 @@
     "id": 143,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.864000",
+    "time_s": "0.876000",
     "event": "initcall_finish",
     "detail": "func=default_bdi_init+0x0/0x30 ret=0"
   },
@@ -1155,7 +1155,7 @@
     "id": 144,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.864000",
+    "time_s": "0.876000",
     "event": "initcall_start",
     "detail": "func=percpu_enable_async+0x0/0x10"
   },
@@ -1163,7 +1163,7 @@
     "id": 145,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.864000",
+    "time_s": "0.876000",
     "event": "initcall_finish",
     "detail": "func=percpu_enable_async+0x0/0x10 ret=0"
   },
@@ -1171,7 +1171,7 @@
     "id": 146,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.864000",
+    "time_s": "0.876000",
     "event": "initcall_start",
     "detail": "func=init_user_reserve+0x0/0x30"
   },
@@ -1179,7 +1179,7 @@
     "id": 147,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.864000",
+    "time_s": "0.876000",
     "event": "initcall_finish",
     "detail": "func=init_user_reserve+0x0/0x30 ret=0"
   },
@@ -1187,7 +1187,7 @@
     "id": 148,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.864000",
+    "time_s": "0.876000",
     "event": "initcall_start",
     "detail": "func=init_admin_reserve+0x0/0x30"
   },
@@ -1195,7 +1195,7 @@
     "id": 149,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.864000",
+    "time_s": "0.876000",
     "event": "initcall_finish",
     "detail": "func=init_admin_reserve+0x0/0x30 ret=0"
   },
@@ -1203,7 +1203,7 @@
     "id": 150,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.864000",
+    "time_s": "0.876000",
     "event": "initcall_start",
     "detail": "func=init_reserve_notifier+0x0/0x10"
   },
@@ -1211,7 +1211,7 @@
     "id": 151,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.864000",
+    "time_s": "0.876000",
     "event": "initcall_finish",
     "detail": "func=init_reserve_notifier+0x0/0x10 ret=0"
   },
@@ -1219,7 +1219,7 @@
     "id": 152,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.864000",
+    "time_s": "0.876000",
     "event": "initcall_start",
     "detail": "func=misc_init+0x0/0xa0"
   },
@@ -1227,7 +1227,7 @@
     "id": 153,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.868000",
+    "time_s": "0.880000",
     "event": "initcall_finish",
     "detail": "func=misc_init+0x0/0xa0 ret=0"
   },
@@ -1235,7 +1235,7 @@
     "id": 154,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.868000",
+    "time_s": "0.880000",
     "event": "initcall_start",
     "detail": "func=vsprintf_init_hashval+0x0/0x10"
   },
@@ -1243,7 +1243,7 @@
     "id": 155,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.868000",
+    "time_s": "0.880000",
     "event": "initcall_finish",
     "detail": "func=vsprintf_init_hashval+0x0/0x10 ret=0"
   },
@@ -1251,7 +1251,7 @@
     "id": 156,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.868000",
+    "time_s": "0.880000",
     "event": "initcall_level",
     "detail": "level=fs"
   },
@@ -1259,7 +1259,7 @@
     "id": 157,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.868000",
+    "time_s": "0.880000",
     "event": "initcall_start",
     "detail": "func=nmi_warning_debugfs+0x0/0x30"
   },
@@ -1267,7 +1267,7 @@
     "id": 158,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.868000",
+    "time_s": "0.880000",
     "event": "initcall_finish",
     "detail": "func=nmi_warning_debugfs+0x0/0x30 ret=0"
   },
@@ -1275,7 +1275,7 @@
     "id": 159,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.872000",
+    "time_s": "0.880000",
     "event": "initcall_start",
     "detail": "func=hpet_late_init+0x0/0xc0"
   },
@@ -1283,7 +1283,7 @@
     "id": 160,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.872000",
+    "time_s": "0.880000",
     "event": "initcall_finish",
     "detail": "func=hpet_late_init+0x0/0xc0 ret=-19"
   },
@@ -1291,7 +1291,7 @@
     "id": 161,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.872000",
+    "time_s": "0.880000",
     "event": "initcall_start",
     "detail": "func=iomem_init_inode+0x0/0x90"
   },
@@ -1299,7 +1299,7 @@
     "id": 162,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.872000",
+    "time_s": "0.884000",
     "event": "initcall_finish",
     "detail": "func=iomem_init_inode+0x0/0x90 ret=0"
   },
@@ -1307,7 +1307,7 @@
     "id": 163,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.872000",
+    "time_s": "0.884000",
     "event": "initcall_start",
     "detail": "func=clocksource_done_booting+0x0/0x50"
   },
@@ -1315,7 +1315,7 @@
     "id": 164,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.872000",
+    "time_s": "0.884000",
     "event": "initcall_finish",
     "detail": "func=clocksource_done_booting+0x0/0x50 ret=0"
   },
@@ -1323,7 +1323,7 @@
     "id": 165,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.872000",
+    "time_s": "0.884000",
     "event": "initcall_start",
     "detail": "func=tracer_init_tracefs+0x0/0x70"
   },
@@ -1331,7 +1331,7 @@
     "id": 166,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.872000",
+    "time_s": "0.884000",
     "event": "initcall_finish",
     "detail": "func=tracer_init_tracefs+0x0/0x70 ret=0"
   },
@@ -1339,7 +1339,7 @@
     "id": 167,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.876000",
+    "time_s": "0.884000",
     "event": "initcall_start",
     "detail": "func=init_trace_printk_function_export+0x0/0x30"
   },
@@ -1347,7 +1347,7 @@
     "id": 168,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.876000",
+    "time_s": "0.888000",
     "event": "initcall_finish",
     "detail": "func=init_trace_printk_function_export+0x0/0x30 ret=0"
   },
@@ -1355,7 +1355,7 @@
     "id": 169,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.876000",
+    "time_s": "0.888000",
     "event": "initcall_start",
     "detail": "func=init_graph_tracefs+0x0/0x30"
   },
@@ -1363,7 +1363,7 @@
     "id": 170,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.876000",
+    "time_s": "0.888000",
     "event": "initcall_finish",
     "detail": "func=init_graph_tracefs+0x0/0x30 ret=0"
   },
@@ -1371,7 +1371,7 @@
     "id": 171,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.876000",
+    "time_s": "0.888000",
     "event": "initcall_start",
     "detail": "func=init_dynamic_event+0x0/0x30"
   },
@@ -1379,7 +1379,7 @@
     "id": 172,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.876000",
+    "time_s": "0.888000",
     "event": "initcall_finish",
     "detail": "func=init_dynamic_event+0x0/0x30 ret=0"
   },
@@ -1387,7 +1387,7 @@
     "id": 173,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.876000",
+    "time_s": "0.888000",
     "event": "initcall_start",
     "detail": "func=init_uprobe_trace+0x0/0x60"
   },
@@ -1395,7 +1395,7 @@
     "id": 174,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.876000",
+    "time_s": "0.888000",
     "event": "initcall_finish",
     "detail": "func=init_uprobe_trace+0x0/0x60 ret=0"
   },
@@ -1403,7 +1403,7 @@
     "id": 175,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.876000",
+    "time_s": "0.888000",
     "event": "initcall_start",
     "detail": "func=init_fs_stat_sysctls+0x0/0x30"
   },
@@ -1411,7 +1411,7 @@
     "id": 176,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.876000",
+    "time_s": "0.888000",
     "event": "initcall_finish",
     "detail": "func=init_fs_stat_sysctls+0x0/0x30 ret=0"
   },
@@ -1419,7 +1419,7 @@
     "id": 177,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.888000",
     "event": "initcall_start",
     "detail": "func=init_fs_exec_sysctls+0x0/0x30"
   },
@@ -1427,7 +1427,7 @@
     "id": 178,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.888000",
     "event": "initcall_finish",
     "detail": "func=init_fs_exec_sysctls+0x0/0x30 ret=0"
   },
@@ -1435,7 +1435,7 @@
     "id": 179,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.888000",
     "event": "initcall_start",
     "detail": "func=init_pipe_fs+0x0/0x70"
   },
@@ -1443,7 +1443,7 @@
     "id": 180,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.888000",
     "event": "initcall_finish",
     "detail": "func=init_pipe_fs+0x0/0x70 ret=0"
   },
@@ -1451,7 +1451,7 @@
     "id": 181,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.892001",
     "event": "initcall_start",
     "detail": "func=init_fs_namei_sysctls+0x0/0x30"
   },
@@ -1459,7 +1459,7 @@
     "id": 182,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.892001",
     "event": "initcall_finish",
     "detail": "func=init_fs_namei_sysctls+0x0/0x30 ret=0"
   },
@@ -1467,7 +1467,7 @@
     "id": 183,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.892001",
     "event": "initcall_start",
     "detail": "func=init_fs_dcache_sysctls+0x0/0x30"
   },
@@ -1475,7 +1475,7 @@
     "id": 184,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.892001",
     "event": "initcall_finish",
     "detail": "func=init_fs_dcache_sysctls+0x0/0x30 ret=0"
   },
@@ -1483,7 +1483,7 @@
     "id": 185,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.892001",
     "event": "initcall_start",
     "detail": "func=init_fs_namespace_sysctls+0x0/0x30"
   },
@@ -1491,7 +1491,7 @@
     "id": 186,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.892001",
     "event": "initcall_finish",
     "detail": "func=init_fs_namespace_sysctls+0x0/0x30 ret=0"
   },
@@ -1499,7 +1499,7 @@
     "id": 187,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.892001",
     "event": "initcall_start",
     "detail": "func=anon_inode_init+0x0/0x60"
   },
@@ -1507,7 +1507,7 @@
     "id": 188,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.892001",
     "event": "initcall_finish",
     "detail": "func=anon_inode_init+0x0/0x60 ret=0"
   },
@@ -1515,7 +1515,7 @@
     "id": 189,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.892001",
     "event": "initcall_start",
     "detail": "func=proc_cmdline_init+0x0/0x40"
   },
@@ -1523,7 +1523,7 @@
     "id": 190,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.892001",
     "event": "initcall_finish",
     "detail": "func=proc_cmdline_init+0x0/0x40 ret=0"
   },
@@ -1531,7 +1531,7 @@
     "id": 191,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.880001",
+    "time_s": "0.892001",
     "event": "initcall_start",
     "detail": "func=proc_consoles_init+0x0/0x30"
   },
@@ -1539,7 +1539,7 @@
     "id": 192,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.892001",
     "event": "initcall_finish",
     "detail": "func=proc_consoles_init+0x0/0x30 ret=0"
   },
@@ -1547,7 +1547,7 @@
     "id": 193,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.892001",
     "event": "initcall_start",
     "detail": "func=proc_cpuinfo_init+0x0/0x20"
   },
@@ -1555,7 +1555,7 @@
     "id": 194,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.892001",
     "event": "initcall_finish",
     "detail": "func=proc_cpuinfo_init+0x0/0x20 ret=0"
   },
@@ -1563,7 +1563,7 @@
     "id": 195,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_start",
     "detail": "func=proc_devices_init+0x0/0x30"
   },
@@ -1571,7 +1571,7 @@
     "id": 196,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_finish",
     "detail": "func=proc_devices_init+0x0/0x30 ret=0"
   },
@@ -1579,7 +1579,7 @@
     "id": 197,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_start",
     "detail": "func=proc_interrupts_init+0x0/0x30"
   },
@@ -1587,7 +1587,7 @@
     "id": 198,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_finish",
     "detail": "func=proc_interrupts_init+0x0/0x30 ret=0"
   },
@@ -1595,7 +1595,7 @@
     "id": 199,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_start",
     "detail": "func=proc_loadavg_init+0x0/0x30"
   },
@@ -1603,7 +1603,7 @@
     "id": 200,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_finish",
     "detail": "func=proc_loadavg_init+0x0/0x30 ret=0"
   },
@@ -1611,7 +1611,7 @@
     "id": 201,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_start",
     "detail": "func=proc_meminfo_init+0x0/0x30"
   },
@@ -1619,7 +1619,7 @@
     "id": 202,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_finish",
     "detail": "func=proc_meminfo_init+0x0/0x30 ret=0"
   },
@@ -1627,7 +1627,7 @@
     "id": 203,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_start",
     "detail": "func=proc_stat_init+0x0/0x20"
   },
@@ -1635,7 +1635,7 @@
     "id": 204,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_finish",
     "detail": "func=proc_stat_init+0x0/0x20 ret=0"
   },
@@ -1643,7 +1643,7 @@
     "id": 205,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_start",
     "detail": "func=proc_uptime_init+0x0/0x30"
   },
@@ -1651,7 +1651,7 @@
     "id": 206,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_finish",
     "detail": "func=proc_uptime_init+0x0/0x30 ret=0"
   },
@@ -1659,7 +1659,7 @@
     "id": 207,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_start",
     "detail": "func=proc_version_init+0x0/0x30"
   },
@@ -1667,7 +1667,7 @@
     "id": 208,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.884001",
+    "time_s": "0.896001",
     "event": "initcall_finish",
     "detail": "func=proc_version_init+0x0/0x30 ret=0"
   },
@@ -1675,7 +1675,7 @@
     "id": 209,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.888001",
+    "time_s": "0.896001",
     "event": "initcall_start",
     "detail": "func=proc_softirqs_init+0x0/0x30"
   },
@@ -1683,7 +1683,7 @@
     "id": 210,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.888001",
+    "time_s": "0.900001",
     "event": "initcall_finish",
     "detail": "func=proc_softirqs_init+0x0/0x30 ret=0"
   },
@@ -1691,7 +1691,7 @@
     "id": 211,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.888001",
+    "time_s": "0.900001",
     "event": "initcall_start",
     "detail": "func=proc_kmsg_init+0x0/0x30"
   },
@@ -1699,7 +1699,7 @@
     "id": 212,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.888001",
+    "time_s": "0.900001",
     "event": "initcall_finish",
     "detail": "func=proc_kmsg_init+0x0/0x30 ret=0"
   },
@@ -1707,7 +1707,7 @@
     "id": 213,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.888001",
+    "time_s": "0.900001",
     "event": "initcall_start",
     "detail": "func=proc_page_init+0x0/0x40"
   },
@@ -1715,7 +1715,7 @@
     "id": 214,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.888001",
+    "time_s": "0.900001",
     "event": "initcall_finish",
     "detail": "func=proc_page_init+0x0/0x40 ret=0"
   },
@@ -1723,7 +1723,7 @@
     "id": 215,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.888001",
+    "time_s": "0.900001",
     "event": "initcall_start",
     "detail": "func=init_ramfs_fs+0x0/0x20"
   },
@@ -1731,7 +1731,7 @@
     "id": 216,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.888001",
+    "time_s": "0.900001",
     "event": "initcall_finish",
     "detail": "func=init_ramfs_fs+0x0/0x20 ret=0"
   },
@@ -1739,7 +1739,7 @@
     "id": 217,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.888001",
+    "time_s": "0.900001",
     "event": "initcall_start",
     "detail": "func=chr_dev_init+0x0/0x90"
   },
@@ -1747,7 +1747,7 @@
     "id": 218,
     "task": "kthreadd-2",
     "flags": ".....",
-    "time_s": "0.900002",
+    "time_s": "0.908002",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=kworker/u4:3 child_pid=16"
   },
@@ -1755,7 +1755,7 @@
     "id": 219,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.928004",
+    "time_s": "0.924003",
     "event": "initcall_finish",
     "detail": "func=chr_dev_init+0x0/0x90 ret=0"
   },
@@ -1763,7 +1763,7 @@
     "id": 220,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "0.928004",
+    "time_s": "0.924003",
     "event": "initcall_start",
     "detail": "func=populate_rootfs+0x0/0x40"
   },
@@ -1771,7 +1771,7 @@
     "id": 221,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.924003",
     "event": "initcall_finish",
     "detail": "func=populate_rootfs+0x0/0x40 ret=0"
   },
@@ -1779,7 +1779,7 @@
     "id": 222,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.924003",
     "event": "initcall_start",
     "detail": "func=pci_iommu_init+0x0/0x30"
   },
@@ -1787,7 +1787,7 @@
     "id": 223,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.924003",
     "event": "initcall_finish",
     "detail": "func=pci_iommu_init+0x0/0x30 ret=0"
   },
@@ -1795,7 +1795,7 @@
     "id": 224,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.924003",
     "event": "initcall_level",
     "detail": "level=device"
   },
@@ -1803,7 +1803,7 @@
     "id": 225,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.924003",
     "event": "initcall_start",
     "detail": "func=amd_ibs_init+0x0/0x290"
   },
@@ -1811,7 +1811,7 @@
     "id": 226,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.924003",
     "event": "initcall_finish",
     "detail": "func=amd_ibs_init+0x0/0x290 ret=-19"
   },
@@ -1819,7 +1819,7 @@
     "id": 227,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.924003",
     "event": "initcall_start",
     "detail": "func=msr_init+0x0/0x60"
   },
@@ -1827,7 +1827,7 @@
     "id": 228,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.928003",
     "event": "initcall_finish",
     "detail": "func=msr_init+0x0/0x60 ret=0"
   },
@@ -1835,7 +1835,7 @@
     "id": 229,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.928003",
     "event": "initcall_start",
     "detail": "func=register_kernel_offset_dumper+0x0/0x20"
   },
@@ -1843,7 +1843,7 @@
     "id": 230,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.928003",
     "event": "initcall_finish",
     "detail": "func=register_kernel_offset_dumper+0x0/0x20 ret=0"
   },
@@ -1851,7 +1851,7 @@
     "id": 231,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.928003",
     "event": "initcall_start",
     "detail": "func=i8259A_init_ops+0x0/0x30"
   },
@@ -1859,7 +1859,7 @@
     "id": 232,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.928003",
     "event": "initcall_finish",
     "detail": "func=i8259A_init_ops+0x0/0x30 ret=0"
   },
@@ -1867,7 +1867,7 @@
     "id": 233,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.932004",
+    "time_s": "0.928003",
     "event": "initcall_start",
     "detail": "func=init_tsc_clocksource+0x0/0xc0"
   },
@@ -1875,7 +1875,7 @@
     "id": 234,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.936004",
+    "time_s": "0.928003",
     "event": "initcall_finish",
     "detail": "func=init_tsc_clocksource+0x0/0xc0 ret=0"
   },
@@ -1883,7 +1883,7 @@
     "id": 235,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.936004",
+    "time_s": "0.928003",
     "event": "initcall_start",
     "detail": "func=add_rtc_cmos+0x0/0x40"
   },
@@ -1891,7 +1891,7 @@
     "id": 236,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.936004",
+    "time_s": "0.932003",
     "event": "initcall_finish",
     "detail": "func=add_rtc_cmos+0x0/0x40 ret=0"
   },
@@ -1899,7 +1899,7 @@
     "id": 237,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.936004",
+    "time_s": "0.932003",
     "event": "initcall_start",
     "detail": "func=umwait_init+0x0/0xc0"
   },
@@ -1907,7 +1907,7 @@
     "id": 238,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.936004",
+    "time_s": "0.932003",
     "event": "initcall_finish",
     "detail": "func=umwait_init+0x0/0xc0 ret=-19"
   },
@@ -1915,7 +1915,7 @@
     "id": 239,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.936004",
+    "time_s": "0.932003",
     "event": "initcall_start",
     "detail": "func=ioapic_init_ops+0x0/0x20"
   },
@@ -1923,7 +1923,7 @@
     "id": 240,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.936004",
+    "time_s": "0.932003",
     "event": "initcall_finish",
     "detail": "func=ioapic_init_ops+0x0/0x20 ret=0"
   },
@@ -1931,7 +1931,7 @@
     "id": 241,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.936004",
+    "time_s": "0.932003",
     "event": "initcall_start",
     "detail": "func=proc_execdomains_init+0x0/0x30"
   },
@@ -1939,7 +1939,7 @@
     "id": 242,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.936004",
+    "time_s": "0.932003",
     "event": "initcall_finish",
     "detail": "func=proc_execdomains_init+0x0/0x30 ret=0"
   },
@@ -1947,7 +1947,7 @@
     "id": 243,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.936004",
+    "time_s": "0.932003",
     "event": "initcall_start",
     "detail": "func=ioresources_init+0x0/0x50"
   },
@@ -1955,7 +1955,7 @@
     "id": 244,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.940004",
+    "time_s": "0.932003",
     "event": "initcall_finish",
     "detail": "func=ioresources_init+0x0/0x50 ret=0"
   },
@@ -1963,7 +1963,7 @@
     "id": 245,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.940004",
+    "time_s": "0.932003",
     "event": "initcall_start",
     "detail": "func=proc_modules_init+0x0/0x20"
   },
@@ -1971,7 +1971,7 @@
     "id": 246,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.940004",
+    "time_s": "0.932003",
     "event": "initcall_finish",
     "detail": "func=proc_modules_init+0x0/0x20 ret=0"
   },
@@ -1979,7 +1979,7 @@
     "id": 247,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.940004",
+    "time_s": "0.932003",
     "event": "initcall_start",
     "detail": "func=timekeeping_init_ops+0x0/0x20"
   },
@@ -1987,7 +1987,7 @@
     "id": 248,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.940004",
+    "time_s": "0.936003",
     "event": "initcall_finish",
     "detail": "func=timekeeping_init_ops+0x0/0x20 ret=0"
   },
@@ -1995,7 +1995,7 @@
     "id": 249,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.940004",
+    "time_s": "0.936003",
     "event": "initcall_start",
     "detail": "func=init_clocksource_sysfs+0x0/0x30"
   },
@@ -2003,7 +2003,7 @@
     "id": 250,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.940004",
+    "time_s": "0.936003",
     "event": "initcall_finish",
     "detail": "func=init_clocksource_sysfs+0x0/0x30 ret=0"
   },
@@ -2011,7 +2011,7 @@
     "id": 251,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.940004",
+    "time_s": "0.936003",
     "event": "initcall_start",
     "detail": "func=init_timer_list_procfs+0x0/0x40"
   },
@@ -2019,7 +2019,7 @@
     "id": 252,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.940004",
+    "time_s": "0.936003",
     "event": "initcall_finish",
     "detail": "func=init_timer_list_procfs+0x0/0x40 ret=0"
   },
@@ -2027,7 +2027,7 @@
     "id": 253,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.940004",
+    "time_s": "0.936003",
     "event": "initcall_start",
     "detail": "func=alarmtimer_init+0x0/0x70"
   },
@@ -2035,7 +2035,7 @@
     "id": 254,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.940004",
+    "time_s": "0.936003",
     "event": "initcall_finish",
     "detail": "func=alarmtimer_init+0x0/0x70 ret=0"
   },
@@ -2043,7 +2043,7 @@
     "id": 255,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.940004",
+    "time_s": "0.936003",
     "event": "initcall_start",
     "detail": "func=clockevents_init_sysfs+0x0/0x90"
   },
@@ -2051,7 +2051,7 @@
     "id": 256,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.944005",
+    "time_s": "0.936003",
     "event": "initcall_finish",
     "detail": "func=clockevents_init_sysfs+0x0/0x90 ret=0"
   },
@@ -2059,7 +2059,7 @@
     "id": 257,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.944005",
+    "time_s": "0.936003",
     "event": "initcall_start",
     "detail": "func=kallsyms_init+0x0/0x30"
   },
@@ -2067,7 +2067,7 @@
     "id": 258,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.944005",
+    "time_s": "0.936003",
     "event": "initcall_finish",
     "detail": "func=kallsyms_init+0x0/0x30 ret=0"
   },
@@ -2075,7 +2075,7 @@
     "id": 259,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.944005",
+    "time_s": "0.936003",
     "event": "initcall_start",
     "detail": "func=utsname_sysctl_init+0x0/0x20"
   },
@@ -2083,7 +2083,7 @@
     "id": 260,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.944005",
+    "time_s": "0.936003",
     "event": "initcall_finish",
     "detail": "func=utsname_sysctl_init+0x0/0x20 ret=0"
   },
@@ -2091,7 +2091,7 @@
     "id": 261,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.944005",
+    "time_s": "0.936003",
     "event": "initcall_start",
     "detail": "func=init_tracepoints+0x0/0x30"
   },
@@ -2099,7 +2099,7 @@
     "id": 262,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.944005",
+    "time_s": "0.936003",
     "event": "initcall_finish",
     "detail": "func=init_tracepoints+0x0/0x30 ret=0"
   },
@@ -2107,7 +2107,7 @@
     "id": 263,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.944005",
+    "time_s": "0.936003",
     "event": "initcall_start",
     "detail": "func=perf_event_sysfs_init+0x0/0x70"
   },
@@ -2115,7 +2115,7 @@
     "id": 264,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.948005",
+    "time_s": "0.940004",
     "event": "initcall_finish",
     "detail": "func=perf_event_sysfs_init+0x0/0x70 ret=0"
   },
@@ -2123,7 +2123,7 @@
     "id": 265,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.948005",
+    "time_s": "0.940004",
     "event": "initcall_start",
     "detail": "func=kswapd_init+0x0/0x20"
   },
@@ -2131,63 +2131,63 @@
     "id": 266,
     "task": "kthreadd-2",
     "flags": ".....",
-    "time_s": "0.956005",
+    "time_s": "0.944004",
     "event": "sched_process_fork",
     "detail": "comm=kthreadd pid=2 child_comm=kswapd0 child_pid=17"
   },
   {
     "id": 267,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "0.972006",
+    "flags": ".....",
+    "time_s": "0.976006",
     "event": "initcall_finish",
     "detail": "func=kswapd_init+0x0/0x20 ret=0"
   },
   {
     "id": 268,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "0.972006",
+    "flags": ".....",
+    "time_s": "0.976006",
     "event": "initcall_start",
     "detail": "func=workingset_init+0x0/0xb0"
   },
   {
     "id": 269,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "0.972006",
+    "flags": ".....",
+    "time_s": "0.976006",
     "event": "initcall_finish",
     "detail": "func=workingset_init+0x0/0xb0 ret=0"
   },
   {
     "id": 270,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "0.972006",
+    "flags": ".....",
+    "time_s": "0.976006",
     "event": "initcall_start",
     "detail": "func=proc_vmalloc_init+0x0/0x30"
   },
   {
     "id": 271,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "0.972006",
+    "flags": ".....",
+    "time_s": "0.976006",
     "event": "initcall_finish",
     "detail": "func=proc_vmalloc_init+0x0/0x30 ret=0"
   },
   {
     "id": 272,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "0.972006",
+    "flags": ".....",
+    "time_s": "0.976006",
     "event": "initcall_start",
     "detail": "func=fcntl_init+0x0/0x50"
   },
   {
     "id": 273,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "0.972006",
+    "flags": ".....",
+    "time_s": "0.976006",
     "event": "initcall_finish",
     "detail": "func=fcntl_init+0x0/0x50 ret=0"
   },
@@ -2195,7 +2195,7 @@
     "id": 274,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.972006",
+    "time_s": "0.980006",
     "event": "initcall_start",
     "detail": "func=proc_filesystems_init+0x0/0x30"
   },
@@ -2203,7 +2203,7 @@
     "id": 275,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.972006",
+    "time_s": "0.980006",
     "event": "initcall_finish",
     "detail": "func=proc_filesystems_init+0x0/0x30 ret=0"
   },
@@ -2211,7 +2211,7 @@
     "id": 276,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.972006",
+    "time_s": "0.980006",
     "event": "initcall_start",
     "detail": "func=start_dirtytime_writeback+0x0/0x30"
   },
@@ -2219,7 +2219,7 @@
     "id": 277,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.972006",
+    "time_s": "0.980006",
     "event": "initcall_finish",
     "detail": "func=start_dirtytime_writeback+0x0/0x30 ret=0"
   },
@@ -2227,7 +2227,7 @@
     "id": 278,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.972006",
+    "time_s": "0.980006",
     "event": "initcall_start",
     "detail": "func=init_devpts_fs+0x0/0x40"
   },
@@ -2235,7 +2235,7 @@
     "id": 279,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.976007",
+    "time_s": "0.980006",
     "event": "initcall_finish",
     "detail": "func=init_devpts_fs+0x0/0x40 ret=0"
   },
@@ -2243,7 +2243,7 @@
     "id": 280,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.976007",
+    "time_s": "0.980006",
     "event": "initcall_start",
     "detail": "func=blake2s_mod_init+0x0/0x20"
   },
@@ -2251,7 +2251,7 @@
     "id": 281,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.980007",
+    "time_s": "0.988007",
     "event": "initcall_finish",
     "detail": "func=blake2s_mod_init+0x0/0x20 ret=0"
   },
@@ -2259,7 +2259,7 @@
     "id": 282,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.980007",
+    "time_s": "0.988007",
     "event": "initcall_start",
     "detail": "func=n_null_init+0x0/0x20"
   },
@@ -2267,7 +2267,7 @@
     "id": 283,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.980007",
+    "time_s": "0.992007",
     "event": "initcall_finish",
     "detail": "func=n_null_init+0x0/0x20 ret=0"
   },
@@ -2275,7 +2275,7 @@
     "id": 284,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "0.980007",
+    "time_s": "0.992007",
     "event": "initcall_start",
     "detail": "func=pty_init+0x0/0x300"
   },
@@ -2283,7 +2283,7 @@
     "id": 285,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.072013",
+    "time_s": "1.092013",
     "event": "initcall_finish",
     "detail": "func=pty_init+0x0/0x300 ret=0"
   },
@@ -2291,7 +2291,7 @@
     "id": 286,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.072013",
+    "time_s": "1.092013",
     "event": "initcall_start",
     "detail": "func=serial8250_init+0x0/0xf0"
   },
@@ -2299,7 +2299,7 @@
     "id": 287,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.084013",
+    "time_s": "1.104014",
     "event": "initcall_finish",
     "detail": "func=serial8250_init+0x0/0xf0 ret=0"
   },
@@ -2307,7 +2307,7 @@
     "id": 288,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.084013",
+    "time_s": "1.104014",
     "event": "initcall_start",
     "detail": "func=random_sysctls_init+0x0/0x30"
   },
@@ -2315,7 +2315,7 @@
     "id": 289,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.084013",
+    "time_s": "1.104014",
     "event": "initcall_finish",
     "detail": "func=random_sysctls_init+0x0/0x30 ret=0"
   },
@@ -2323,7 +2323,7 @@
     "id": 290,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.084013",
+    "time_s": "1.104014",
     "event": "initcall_start",
     "detail": "func=topology_sysfs_init+0x0/0x30"
   },
@@ -2331,7 +2331,7 @@
     "id": 291,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.084013",
+    "time_s": "1.104014",
     "event": "initcall_finish",
     "detail": "func=topology_sysfs_init+0x0/0x30 ret=0"
   },
@@ -2339,239 +2339,239 @@
     "id": 292,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.084013",
+    "time_s": "1.104014",
     "event": "initcall_start",
     "detail": "func=cacheinfo_sysfs_init+0x0/0x30"
   },
   {
     "id": 293,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_finish",
     "detail": "func=cacheinfo_sysfs_init+0x0/0x30 ret=0"
   },
   {
     "id": 294,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_level",
     "detail": "level=late"
   },
   {
     "id": 295,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_start",
     "detail": "func=kernel_do_mounts_initrd_sysctls_init+0x0/0x30"
   },
   {
     "id": 296,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_finish",
     "detail": "func=kernel_do_mounts_initrd_sysctls_init+0x0/0x30 ret=0"
   },
   {
     "id": 297,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_start",
     "detail": "func=sld_mitigate_sysctl_init+0x0/0x30"
   },
   {
     "id": 298,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_finish",
     "detail": "func=sld_mitigate_sysctl_init+0x0/0x30 ret=0"
   },
   {
     "id": 299,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_start",
     "detail": "func=microcode_init+0x0/0x190"
   },
   {
     "id": 300,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_finish",
     "detail": "func=microcode_init+0x0/0x190 ret=-22"
   },
   {
     "id": 301,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_start",
     "detail": "func=cpu_init_debugfs+0x0/0x90"
   },
   {
     "id": 302,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_finish",
     "detail": "func=cpu_init_debugfs+0x0/0x90 ret=0"
   },
   {
     "id": 303,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_start",
     "detail": "func=start_sync_check_timer+0x0/0x50"
   },
   {
     "id": 304,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_finish",
     "detail": "func=start_sync_check_timer+0x0/0x50 ret=0"
   },
   {
     "id": 305,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_start",
     "detail": "func=update_mp_table+0x0/0x4b0"
   },
   {
     "id": 306,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.088014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_finish",
     "detail": "func=update_mp_table+0x0/0x4b0 ret=0"
   },
   {
     "id": 307,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_start",
     "detail": "func=lapic_insert_resource+0x0/0x40"
   },
   {
     "id": 308,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_finish",
     "detail": "func=lapic_insert_resource+0x0/0x40 ret=0"
   },
   {
     "id": 309,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_start",
     "detail": "func=print_ICs+0x0/0xa0"
   },
   {
     "id": 310,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_finish",
     "detail": "func=print_ICs+0x0/0xa0 ret=0"
   },
   {
     "id": 311,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_start",
     "detail": "func=create_tlb_single_page_flush_ceiling+0x0/0x30"
   },
   {
     "id": 312,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_finish",
     "detail": "func=create_tlb_single_page_flush_ceiling+0x0/0x30 ret=0"
   },
   {
     "id": 313,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.112014",
     "event": "initcall_start",
     "detail": "func=kernel_panic_sysctls_init+0x0/0x30"
   },
   {
     "id": 314,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.116015",
     "event": "initcall_finish",
     "detail": "func=kernel_panic_sysctls_init+0x0/0x30 ret=0"
   },
   {
     "id": 315,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.116015",
     "event": "initcall_start",
     "detail": "func=kernel_panic_sysfs_init+0x0/0x20"
   },
   {
     "id": 316,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.116015",
     "event": "initcall_finish",
     "detail": "func=kernel_panic_sysfs_init+0x0/0x20 ret=0"
   },
   {
     "id": 317,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.116015",
     "event": "initcall_start",
     "detail": "func=kernel_exit_sysctls_init+0x0/0x30"
   },
   {
     "id": 318,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.116015",
     "event": "initcall_finish",
     "detail": "func=kernel_exit_sysctls_init+0x0/0x30 ret=0"
   },
   {
     "id": 319,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.116015",
     "event": "initcall_start",
     "detail": "func=kernel_exit_sysfs_init+0x0/0x20"
   },
   {
     "id": 320,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.116015",
     "event": "initcall_finish",
     "detail": "func=kernel_exit_sysfs_init+0x0/0x20 ret=0"
   },
   {
     "id": 321,
     "task": "init-1",
-    "flags": ".N...",
-    "time_s": "1.092014",
+    "flags": ".....",
+    "time_s": "1.116015",
     "event": "initcall_start",
     "detail": "func=param_sysfs_builtin_init+0x0/0x150"
   },
@@ -2579,7 +2579,7 @@
     "id": 322,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.096014",
+    "time_s": "1.120015",
     "event": "initcall_finish",
     "detail": "func=param_sysfs_builtin_init+0x0/0x150 ret=0"
   },
@@ -2587,7 +2587,7 @@
     "id": 323,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.096014",
+    "time_s": "1.120015",
     "event": "initcall_start",
     "detail": "func=reboot_ksysfs_init+0x0/0x70"
   },
@@ -2595,7 +2595,7 @@
     "id": 324,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.096014",
+    "time_s": "1.120015",
     "event": "initcall_finish",
     "detail": "func=reboot_ksysfs_init+0x0/0x70 ret=0"
   },
@@ -2603,7 +2603,7 @@
     "id": 325,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.096014",
+    "time_s": "1.120015",
     "event": "initcall_start",
     "detail": "func=sched_core_sysctl_init+0x0/0x30"
   },
@@ -2611,7 +2611,7 @@
     "id": 326,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.096014",
+    "time_s": "1.120015",
     "event": "initcall_finish",
     "detail": "func=sched_core_sysctl_init+0x0/0x30 ret=0"
   },
@@ -2619,7 +2619,7 @@
     "id": 327,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.096014",
+    "time_s": "1.120015",
     "event": "initcall_start",
     "detail": "func=sched_fair_sysctl_init+0x0/0x30"
   },
@@ -2627,7 +2627,7 @@
     "id": 328,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.096014",
+    "time_s": "1.120015",
     "event": "initcall_finish",
     "detail": "func=sched_fair_sysctl_init+0x0/0x30 ret=0"
   },
@@ -2635,7 +2635,7 @@
     "id": 329,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.096014",
+    "time_s": "1.120015",
     "event": "initcall_start",
     "detail": "func=sched_rt_sysctl_init+0x0/0x30"
   },
@@ -2643,7 +2643,7 @@
     "id": 330,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.096014",
+    "time_s": "1.120015",
     "event": "initcall_finish",
     "detail": "func=sched_rt_sysctl_init+0x0/0x30 ret=0"
   },
@@ -2651,7 +2651,7 @@
     "id": 331,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.096014",
+    "time_s": "1.124015",
     "event": "initcall_start",
     "detail": "func=sched_dl_sysctl_init+0x0/0x30"
   },
@@ -2659,7 +2659,7 @@
     "id": 332,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_finish",
     "detail": "func=sched_dl_sysctl_init+0x0/0x30 ret=0"
   },
@@ -2667,7 +2667,7 @@
     "id": 333,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_start",
     "detail": "func=sched_clock_init_late+0x0/0x80"
   },
@@ -2675,7 +2675,7 @@
     "id": 334,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_finish",
     "detail": "func=sched_clock_init_late+0x0/0x80 ret=0"
   },
@@ -2683,7 +2683,7 @@
     "id": 335,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_start",
     "detail": "func=sched_init_debug+0x0/0x170"
   },
@@ -2691,7 +2691,7 @@
     "id": 336,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_finish",
     "detail": "func=sched_init_debug+0x0/0x170 ret=0"
   },
@@ -2699,7 +2699,7 @@
     "id": 337,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_start",
     "detail": "func=printk_late_init+0x0/0x130"
   },
@@ -2707,7 +2707,7 @@
     "id": 338,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_finish",
     "detail": "func=printk_late_init+0x0/0x130 ret=0"
   },
@@ -2715,7 +2715,7 @@
     "id": 339,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_start",
     "detail": "func=swiotlb_create_default_debugfs+0x0/0xa0"
   },
@@ -2723,7 +2723,7 @@
     "id": 340,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_finish",
     "detail": "func=swiotlb_create_default_debugfs+0x0/0xa0 ret=0"
   },
@@ -2731,7 +2731,7 @@
     "id": 341,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_start",
     "detail": "func=tk_debug_sleep_time_init+0x0/0x30"
   },
@@ -2739,7 +2739,7 @@
     "id": 342,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_finish",
     "detail": "func=tk_debug_sleep_time_init+0x0/0x30 ret=0"
   },
@@ -2747,7 +2747,7 @@
     "id": 343,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_start",
     "detail": "func=ftrace_sysctl_init+0x0/0x30"
   },
@@ -2755,7 +2755,7 @@
     "id": 344,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_finish",
     "detail": "func=ftrace_sysctl_init+0x0/0x30 ret=0"
   },
@@ -2763,7 +2763,7 @@
     "id": 345,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_start",
     "detail": "func=fault_around_debugfs+0x0/0x30"
   },
@@ -2771,7 +2771,7 @@
     "id": 346,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_finish",
     "detail": "func=fault_around_debugfs+0x0/0x30 ret=0"
   },
@@ -2779,7 +2779,7 @@
     "id": 347,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_start",
     "detail": "func=check_early_ioremap_leak+0x0/0x30"
   },
@@ -2787,7 +2787,7 @@
     "id": 348,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_finish",
     "detail": "func=check_early_ioremap_leak+0x0/0x30 ret=0"
   },
@@ -2795,7 +2795,7 @@
     "id": 349,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_start",
     "detail": "func=sync_state_resume_initcall+0x0/0x10"
   },
@@ -2803,7 +2803,7 @@
     "id": 350,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_finish",
     "detail": "func=sync_state_resume_initcall+0x0/0x10 ret=0"
   },
@@ -2811,7 +2811,7 @@
     "id": 351,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.100014",
+    "time_s": "1.124015",
     "event": "initcall_start",
     "detail": "func=deferred_probe_initcall+0x0/0x80"
   },
@@ -2819,7 +2819,7 @@
     "id": 352,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.104015",
+    "time_s": "1.128015",
     "event": "initcall_finish",
     "detail": "func=deferred_probe_initcall+0x0/0x80 ret=0"
   },
@@ -2827,7 +2827,7 @@
     "id": 353,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.104015",
+    "time_s": "1.128015",
     "event": "initcall_start",
     "detail": "func=ftrace_check_sync+0x0/0x20"
   },
@@ -2835,7 +2835,7 @@
     "id": 354,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.104015",
+    "time_s": "1.128015",
     "event": "initcall_finish",
     "detail": "func=ftrace_check_sync+0x0/0x20 ret=0"
   },
@@ -2843,7 +2843,7 @@
     "id": 355,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.104015",
+    "time_s": "1.128015",
     "event": "initcall_start",
     "detail": "func=trace_eval_sync+0x0/0x20"
   },
@@ -2851,7 +2851,7 @@
     "id": 356,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.104015",
+    "time_s": "1.128015",
     "event": "initcall_finish",
     "detail": "func=trace_eval_sync+0x0/0x20 ret=0"
   },
@@ -2859,7 +2859,7 @@
     "id": 357,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.104015",
+    "time_s": "1.128015",
     "event": "initcall_start",
     "detail": "func=late_trace_init+0x0/0x90"
   },
@@ -2867,7 +2867,7 @@
     "id": 358,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.104015",
+    "time_s": "1.128015",
     "event": "initcall_finish",
     "detail": "func=late_trace_init+0x0/0x90 ret=0"
   },
@@ -2875,7 +2875,7 @@
     "id": 359,
     "task": "init-1",
     "flags": ".N...",
-    "time_s": "1.244023",
+    "time_s": "1.268024",
     "event": "sched_process_exec",
     "detail": "filename=/init pid=1 old_pid=1"
   },
@@ -2883,7 +2883,7 @@
     "id": 360,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.312028",
+    "time_s": "1.328028",
     "event": "module_load",
     "detail": "test_module "
   },
@@ -2891,7 +2891,7 @@
     "id": 361,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.328029",
+    "time_s": "1.340029",
     "event": "initcall_start",
     "detail": "func=0xffffffffa0004000"
   },
@@ -2899,7 +2899,7 @@
     "id": 362,
     "task": "init-1",
     "flags": ".....",
-    "time_s": "1.328029",
+    "time_s": "1.344029",
     "event": "initcall_finish",
     "detail": "func=0xffffffffa0004000 ret=0"
   }

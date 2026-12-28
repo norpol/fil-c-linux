@@ -13,363 +13,363 @@
           <idle>-0       [000] .....     0.000000: initcall_level: level=console
           <idle>-0       [000] .....     0.000000: initcall_start: func=univ8250_console_init+0x0/0x30
           <idle>-0       [000] .....     0.000000: initcall_finish: func=univ8250_console_init+0x0/0x30 ret=0
-          <idle>-0       [000] .N...     0.272000: sched_process_fork: comm=swapper pid=0 child_comm=swapper child_pid=1
-          <idle>-0       [000] .N...     0.276000: sched_process_fork: comm=swapper pid=0 child_comm=swapper child_pid=2
-        kthreadd-2       [000] .N...     0.312000: sched_process_fork: comm=kthreadd pid=2 child_comm=pool_workqueue_ child_pid=3
-        kthreadd-2       [000] .....     0.324000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/0:0 child_pid=4
-        kthreadd-2       [000] .....     0.324000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/0:0H child_pid=5
-        kthreadd-2       [000] .....     0.324000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/0:1 child_pid=6
-        kthreadd-2       [000] .N...     0.332000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/u4:0 child_pid=7
-        kthreadd-2       [000] .....     0.336000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/R-mm_pe child_pid=8
-        kthreadd-2       [000] .....     0.340000: sched_process_fork: comm=kthreadd pid=2 child_comm=rcu_tasks_rude_ child_pid=9
-            init-1       [000] .N...     0.340000: initcall_level: level=early
-            init-1       [000] .N...     0.340000: initcall_start: func=init_hw_perf_events+0x0/0x650
-            init-1       [000] .N...     0.348000: initcall_finish: func=init_hw_perf_events+0x0/0x650 ret=0
-            init-1       [000] .N...     0.352000: initcall_start: func=do_init_real_mode+0x0/0x10
-            init-1       [000] .N...     0.352000: initcall_finish: func=do_init_real_mode+0x0/0x10 ret=0
-            init-1       [000] .N...     0.352000: initcall_start: func=init_sigframe_size+0x0/0x40
-            init-1       [000] .N...     0.356000: initcall_finish: func=init_sigframe_size+0x0/0x40 ret=0
-            init-1       [000] .N...     0.356000: initcall_start: func=trace_init_perf_perm_irq_work_exit+0x0/0x20
-            init-1       [000] .N...     0.356000: initcall_finish: func=trace_init_perf_perm_irq_work_exit+0x0/0x20 ret=0
-            init-1       [000] .N...     0.356000: initcall_start: func=cache_ap_register+0x0/0x40
-            init-1       [000] .N...     0.356000: initcall_finish: func=cache_ap_register+0x0/0x40 ret=0
-            init-1       [000] .N...     0.356000: initcall_start: func=bp_init_aperfmperf+0x0/0x20
-            init-1       [000] .N...     0.356000: initcall_finish: func=bp_init_aperfmperf+0x0/0x20 ret=0
-            init-1       [000] .N...     0.356000: initcall_start: func=save_builtin_microcode+0x0/0xa0
-            init-1       [000] .N...     0.356000: initcall_finish: func=save_builtin_microcode+0x0/0xa0 ret=0
-            init-1       [000] .N...     0.356000: initcall_start: func=save_microcode_in_initrd+0x0/0x2f0
-            init-1       [000] .N...     0.356000: initcall_finish: func=save_microcode_in_initrd+0x0/0x2f0 ret=0
-            init-1       [000] .N...     0.356000: initcall_start: func=register_nmi_cpu_backtrace_handler+0x0/0x20
-            init-1       [000] .N...     0.356000: initcall_finish: func=register_nmi_cpu_backtrace_handler+0x0/0x20 ret=0
-            init-1       [000] .N...     0.356000: initcall_start: func=fil_late+0x0/0x60
-            init-1       [000] .N...     0.364000: initcall_finish: func=fil_late+0x0/0x60 ret=0
-            init-1       [000] .N...     0.372000: initcall_start: func=spawn_ksoftirqd+0x0/0x40
-        kthreadd-2       [000] .N...     0.384000: sched_process_fork: comm=kthreadd pid=2 child_comm=ksoftirqd/0 child_pid=10
-            init-1       [000] .N...     0.388000: initcall_finish: func=spawn_ksoftirqd+0x0/0x40 ret=0
-            init-1       [000] .N...     0.388000: initcall_start: func=init_signal_sysctls+0x0/0x30
-            init-1       [000] .N...     0.392000: initcall_finish: func=init_signal_sysctls+0x0/0x30 ret=0
-            init-1       [000] .N...     0.392000: initcall_start: func=init_umh_sysctls+0x0/0x30
-            init-1       [000] .N...     0.392000: initcall_finish: func=init_umh_sysctls+0x0/0x30 ret=0
-            init-1       [000] .N...     0.396000: initcall_start: func=printk_set_kthreads_ready+0x0/0x30
-            init-1       [000] .N...     0.396000: initcall_finish: func=printk_set_kthreads_ready+0x0/0x30 ret=0
-            init-1       [000] .N...     0.396000: initcall_start: func=trace_init_flags_sys_enter+0x0/0x10
-            init-1       [000] .N...     0.396000: initcall_finish: func=trace_init_flags_sys_enter+0x0/0x10 ret=0
-            init-1       [000] .N...     0.396000: initcall_start: func=trace_init_flags_sys_exit+0x0/0x10
-            init-1       [000] .N...     0.396000: initcall_finish: func=trace_init_flags_sys_exit+0x0/0x10 ret=0
-            init-1       [000] .N...     0.396000: initcall_start: func=init_trace_printk+0x0/0x10
-            init-1       [000] .N...     0.396000: initcall_finish: func=init_trace_printk+0x0/0x10 ret=0
-            init-1       [000] .N...     0.396000: initcall_start: func=event_trace_enable_again+0x0/0x30
-            init-1       [000] .....     0.416000: initcall_finish: func=event_trace_enable_again+0x0/0x30 ret=0
-            init-1       [000] .....     0.416000: initcall_start: func=irq_work_init_threads+0x0/0x10
-            init-1       [000] .....     0.416000: initcall_finish: func=irq_work_init_threads+0x0/0x10 ret=0
-            init-1       [000] .....     0.416000: initcall_start: func=static_call_init+0x0/0x80
-            init-1       [000] .....     0.416000: initcall_finish: func=static_call_init+0x0/0x80 ret=0
-            init-1       [000] .....     0.416000: initcall_start: func=init_zero_pfn+0x0/0x70
-            init-1       [000] .....     0.416000: initcall_finish: func=init_zero_pfn+0x0/0x70 ret=0
-            init-1       [000] .....     0.416000: initcall_start: func=init_fs_inode_sysctls+0x0/0x30
-            init-1       [000] .....     0.416000: initcall_finish: func=init_fs_inode_sysctls+0x0/0x30 ret=0
-            init-1       [000] .....     0.416000: initcall_start: func=init_fs_sysctls+0x0/0x30
-            init-1       [000] .....     0.416000: initcall_finish: func=init_fs_sysctls+0x0/0x30 ret=0
-        kthreadd-2       [000] .N...     0.708000: sched_process_fork: comm=kthreadd pid=2 child_comm=kdevtmpfs child_pid=11
-            init-1       [000] .N...     0.744000: initcall_level: level=pure
+          <idle>-0       [000] .N...     0.300000: sched_process_fork: comm=swapper pid=0 child_comm=swapper child_pid=1
+          <idle>-0       [000] .N...     0.304000: sched_process_fork: comm=swapper pid=0 child_comm=swapper child_pid=2
+        kthreadd-2       [000] .N...     0.324000: sched_process_fork: comm=kthreadd pid=2 child_comm=pool_workqueue_ child_pid=3
+        kthreadd-2       [000] .....     0.336000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/0:0 child_pid=4
+        kthreadd-2       [000] .....     0.340000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/0:0H child_pid=5
+        kthreadd-2       [000] .....     0.340000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/0:1 child_pid=6
+        kthreadd-2       [000] .N...     0.344000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/u4:0 child_pid=7
+        kthreadd-2       [000] .N...     0.352000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/R-mm_pe child_pid=8
+        kthreadd-2       [000] .....     0.356000: sched_process_fork: comm=kthreadd pid=2 child_comm=rcu_tasks_rude_ child_pid=9
+            init-1       [000] .N...     0.356000: initcall_level: level=early
+            init-1       [000] .N...     0.356000: initcall_start: func=init_hw_perf_events+0x0/0x650
+            init-1       [000] .N...     0.368000: initcall_finish: func=init_hw_perf_events+0x0/0x650 ret=0
+            init-1       [000] .N...     0.368000: initcall_start: func=do_init_real_mode+0x0/0x10
+            init-1       [000] .N...     0.372000: initcall_finish: func=do_init_real_mode+0x0/0x10 ret=0
+            init-1       [000] .N...     0.372000: initcall_start: func=init_sigframe_size+0x0/0x40
+            init-1       [000] .N...     0.372000: initcall_finish: func=init_sigframe_size+0x0/0x40 ret=0
+            init-1       [000] .N...     0.372000: initcall_start: func=trace_init_perf_perm_irq_work_exit+0x0/0x20
+            init-1       [000] .N...     0.372000: initcall_finish: func=trace_init_perf_perm_irq_work_exit+0x0/0x20 ret=0
+            init-1       [000] .N...     0.372000: initcall_start: func=cache_ap_register+0x0/0x40
+            init-1       [000] .N...     0.376000: initcall_finish: func=cache_ap_register+0x0/0x40 ret=0
+            init-1       [000] .N...     0.376000: initcall_start: func=bp_init_aperfmperf+0x0/0x20
+            init-1       [000] .N...     0.376000: initcall_finish: func=bp_init_aperfmperf+0x0/0x20 ret=0
+            init-1       [000] .N...     0.376000: initcall_start: func=save_builtin_microcode+0x0/0xa0
+            init-1       [000] .N...     0.376000: initcall_finish: func=save_builtin_microcode+0x0/0xa0 ret=0
+            init-1       [000] .N...     0.376000: initcall_start: func=save_microcode_in_initrd+0x0/0x2f0
+            init-1       [000] .N...     0.376000: initcall_finish: func=save_microcode_in_initrd+0x0/0x2f0 ret=0
+            init-1       [000] .N...     0.376000: initcall_start: func=register_nmi_cpu_backtrace_handler+0x0/0x20
+            init-1       [000] .N...     0.376000: initcall_finish: func=register_nmi_cpu_backtrace_handler+0x0/0x20 ret=0
+            init-1       [000] .N...     0.376000: initcall_start: func=fil_late+0x0/0x60
+            init-1       [000] .N...     0.376000: initcall_finish: func=fil_late+0x0/0x60 ret=0
+            init-1       [000] .N...     0.388000: initcall_start: func=spawn_ksoftirqd+0x0/0x40
+        kthreadd-2       [000] .N...     0.404000: sched_process_fork: comm=kthreadd pid=2 child_comm=ksoftirqd/0 child_pid=10
+            init-1       [000] .N...     0.404000: initcall_finish: func=spawn_ksoftirqd+0x0/0x40 ret=0
+            init-1       [000] .N...     0.404000: initcall_start: func=init_signal_sysctls+0x0/0x30
+            init-1       [000] .N...     0.408000: initcall_finish: func=init_signal_sysctls+0x0/0x30 ret=0
+            init-1       [000] .N...     0.408000: initcall_start: func=init_umh_sysctls+0x0/0x30
+            init-1       [000] .N...     0.408000: initcall_finish: func=init_umh_sysctls+0x0/0x30 ret=0
+            init-1       [000] .N...     0.408000: initcall_start: func=printk_set_kthreads_ready+0x0/0x30
+            init-1       [000] .N...     0.408000: initcall_finish: func=printk_set_kthreads_ready+0x0/0x30 ret=0
+            init-1       [000] .N...     0.412000: initcall_start: func=trace_init_flags_sys_enter+0x0/0x10
+            init-1       [000] .N...     0.412000: initcall_finish: func=trace_init_flags_sys_enter+0x0/0x10 ret=0
+            init-1       [000] .N...     0.412000: initcall_start: func=trace_init_flags_sys_exit+0x0/0x10
+            init-1       [000] .N...     0.412000: initcall_finish: func=trace_init_flags_sys_exit+0x0/0x10 ret=0
+            init-1       [000] .N...     0.412000: initcall_start: func=init_trace_printk+0x0/0x10
+            init-1       [000] .N...     0.412000: initcall_finish: func=init_trace_printk+0x0/0x10 ret=0
+            init-1       [000] .N...     0.412000: initcall_start: func=event_trace_enable_again+0x0/0x30
+            init-1       [000] .....     0.424000: initcall_finish: func=event_trace_enable_again+0x0/0x30 ret=0
+            init-1       [000] .....     0.424000: initcall_start: func=irq_work_init_threads+0x0/0x10
+            init-1       [000] .....     0.424000: initcall_finish: func=irq_work_init_threads+0x0/0x10 ret=0
+            init-1       [000] .....     0.424000: initcall_start: func=static_call_init+0x0/0x80
+            init-1       [000] .....     0.424000: initcall_finish: func=static_call_init+0x0/0x80 ret=0
+            init-1       [000] .....     0.424000: initcall_start: func=init_zero_pfn+0x0/0x70
+            init-1       [000] .....     0.424000: initcall_finish: func=init_zero_pfn+0x0/0x70 ret=0
+            init-1       [000] .....     0.424000: initcall_start: func=init_fs_inode_sysctls+0x0/0x30
+            init-1       [000] .....     0.424000: initcall_finish: func=init_fs_inode_sysctls+0x0/0x30 ret=0
+            init-1       [000] .....     0.424000: initcall_start: func=init_fs_sysctls+0x0/0x30
+            init-1       [000] .....     0.424000: initcall_finish: func=init_fs_sysctls+0x0/0x30 ret=0
+        kthreadd-2       [000] .N...     0.712000: sched_process_fork: comm=kthreadd pid=2 child_comm=kdevtmpfs child_pid=11
+            init-1       [000] .N...     0.748000: initcall_level: level=pure
             init-1       [000] .N...     0.748000: initcall_start: func=init_mmap_min_addr+0x0/0x20
             init-1       [000] .N...     0.748000: initcall_finish: func=init_mmap_min_addr+0x0/0x20 ret=0
-            init-1       [000] .N...     0.748000: initcall_level: level=core
-            init-1       [000] .N...     0.748000: initcall_start: func=reboot_init+0x0/0x10
-            init-1       [000] .N...     0.748000: initcall_finish: func=reboot_init+0x0/0x10 ret=0
-            init-1       [000] .N...     0.748000: initcall_start: func=wq_sysfs_init+0x0/0x20
-            init-1       [000] .N...     0.748000: initcall_finish: func=wq_sysfs_init+0x0/0x20 ret=0
-            init-1       [000] .N...     0.748000: initcall_start: func=ksysfs_init+0x0/0xa0
-            init-1       [000] .N...     0.748000: initcall_finish: func=ksysfs_init+0x0/0xa0 ret=0
-            init-1       [000] .N...     0.748000: initcall_start: func=init_jiffies_clocksource+0x0/0x20
-            init-1       [000] .N...     0.748000: initcall_finish: func=init_jiffies_clocksource+0x0/0x20 ret=0
-            init-1       [000] .N...     0.752000: initcall_start: func=ftrace_mod_cmd_init+0x0/0x10
-            init-1       [000] .N...     0.752000: initcall_finish: func=ftrace_mod_cmd_init+0x0/0x10 ret=0
-            init-1       [000] .N...     0.752000: initcall_start: func=init_graph_trace+0x0/0x50
-            init-1       [000] .N...     0.752000: initcall_finish: func=init_graph_trace+0x0/0x50 ret=0
-            init-1       [000] .N...     0.752000: initcall_start: func=trace_events_eprobe_init_early+0x0/0x30
-            init-1       [000] .N...     0.752000: initcall_finish: func=trace_events_eprobe_init_early+0x0/0x30 ret=0
-            init-1       [000] .N...     0.752000: initcall_start: func=init_elf_binfmt+0x0/0x20
-            init-1       [000] .N...     0.756000: initcall_finish: func=init_elf_binfmt+0x0/0x20 ret=0
-            init-1       [000] .N...     0.756000: initcall_start: func=debugfs_init+0x0/0x60
-            init-1       [000] .N...     0.756000: initcall_finish: func=debugfs_init+0x0/0x60 ret=0
-            init-1       [000] .N...     0.756000: initcall_start: func=tracefs_init+0x0/0x90
-            init-1       [000] .N...     0.756000: initcall_finish: func=tracefs_init+0x0/0x90 ret=0
-            init-1       [000] .N...     0.756000: initcall_start: func=component_debug_init+0x0/0x20
-            init-1       [000] .N...     0.760000: initcall_finish: func=component_debug_init+0x0/0x20 ret=0
-            init-1       [000] .N...     0.760000: initcall_level: level=postcore
-            init-1       [000] .N...     0.760000: initcall_start: func=irq_sysfs_init+0x0/0x70
-            init-1       [000] .N...     0.760000: initcall_finish: func=irq_sysfs_init+0x0/0x70 ret=0
-            init-1       [000] .N...     0.760000: initcall_start: func=release_early_probes+0x0/0x40
-            init-1       [000] .N...     0.760000: initcall_finish: func=release_early_probes+0x0/0x40 ret=0
-            init-1       [000] .N...     0.760000: initcall_start: func=bdi_class_init+0x0/0x40
-            init-1       [000] .N...     0.764000: initcall_finish: func=bdi_class_init+0x0/0x40 ret=0
-            init-1       [000] .N...     0.764000: initcall_start: func=mm_sysfs_init+0x0/0x30
-            init-1       [000] .N...     0.764000: initcall_finish: func=mm_sysfs_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.764000: initcall_start: func=init_per_zone_wmark_min+0x0/0x20
-            init-1       [000] .N...     0.764000: initcall_finish: func=init_per_zone_wmark_min+0x0/0x20 ret=0
-            init-1       [000] .N...     0.764000: initcall_start: func=tty_class_init+0x0/0x20
-            init-1       [000] .N...     0.764000: initcall_finish: func=tty_class_init+0x0/0x20 ret=0
-            init-1       [000] .N...     0.764000: initcall_start: func=devlink_class_init+0x0/0x40
-            init-1       [000] .N...     0.764000: initcall_finish: func=devlink_class_init+0x0/0x40 ret=0
-            init-1       [000] .N...     0.764000: initcall_start: func=software_node_init+0x0/0x30
-            init-1       [000] .N...     0.768000: initcall_finish: func=software_node_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.768000: initcall_level: level=arch
-            init-1       [000] .N...     0.768000: initcall_start: func=bts_init+0x0/0xc0
-            init-1       [000] .N...     0.768000: initcall_finish: func=bts_init+0x0/0xc0 ret=-19
-            init-1       [000] .N...     0.768000: initcall_start: func=pt_init+0x0/0x2e0
-            init-1       [000] .N...     0.768000: initcall_finish: func=pt_init+0x0/0x2e0 ret=-19
-            init-1       [000] .N...     0.768000: initcall_start: func=boot_params_ksysfs_init+0x0/0x2c0
-            init-1       [000] .N...     0.768000: initcall_finish: func=boot_params_ksysfs_init+0x0/0x2c0 ret=0
-            init-1       [000] .N...     0.768000: initcall_start: func=sbf_init+0x0/0xb0
-            init-1       [000] .N...     0.768000: initcall_finish: func=sbf_init+0x0/0xb0 ret=0
-            init-1       [000] .N...     0.768000: initcall_start: func=arch_kdebugfs_init+0x0/0x20
-            init-1       [000] .N...     0.768000: initcall_finish: func=arch_kdebugfs_init+0x0/0x20 ret=0
-            init-1       [000] .N...     0.768000: initcall_start: func=xfd_update_static_branch+0x0/0x30
-            init-1       [000] .N...     0.768000: initcall_finish: func=xfd_update_static_branch+0x0/0x30 ret=0
-            init-1       [000] .N...     0.768000: initcall_start: func=serial_base_init+0x0/0x60
-            init-1       [000] .N...     0.772000: initcall_finish: func=serial_base_init+0x0/0x60 ret=0
-            init-1       [000] .N...     0.772000: initcall_level: level=subsys
-            init-1       [000] .N...     0.772000: initcall_start: func=init_vdso_image_64+0x0/0x20
-            init-1       [000] .N...     0.776000: initcall_finish: func=init_vdso_image_64+0x0/0x20 ret=0
-            init-1       [000] .N...     0.776000: initcall_start: func=fixup_ht_bug+0x0/0x50
-            init-1       [000] .N...     0.776000: initcall_finish: func=fixup_ht_bug+0x0/0x50 ret=0
-            init-1       [000] .N...     0.776000: initcall_start: func=uid_cache_init+0x0/0xa0
-            init-1       [000] .N...     0.780000: initcall_finish: func=uid_cache_init+0x0/0xa0 ret=0
-            init-1       [000] .N...     0.780000: initcall_start: func=param_sysfs_init+0x0/0x50
-            init-1       [000] .N...     0.780000: initcall_finish: func=param_sysfs_init+0x0/0x50 ret=0
-            init-1       [000] .N...     0.780000: initcall_start: func=user_namespace_sysctl_init+0x0/0xa0
-            init-1       [000] .N...     0.780000: initcall_finish: func=user_namespace_sysctl_init+0x0/0xa0 ret=0
-            init-1       [000] .N...     0.780000: initcall_start: func=ftrace_check_for_weak_functions+0x0/0x70
-            init-1       [000] .N...     0.784000: initcall_finish: func=ftrace_check_for_weak_functions+0x0/0x70 ret=0
-            init-1       [000] .N...     0.784000: initcall_start: func=trace_eval_init+0x0/0x90
-            init-1       [000] .N...     0.784000: initcall_finish: func=trace_eval_init+0x0/0x90 ret=0
-            init-1       [000] .N...     0.784000: initcall_start: func=oom_init+0x0/0x50
-        kthreadd-2       [000] .....     0.788000: sched_process_fork: comm=kthreadd pid=2 child_comm=oom_reaper child_pid=12
-        kthreadd-2       [000] .....     0.788000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/u4:1 child_pid=13
-            init-1       [000] .....     0.856000: initcall_finish: func=oom_init+0x0/0x50 ret=0
-            init-1       [000] .....     0.856000: initcall_start: func=init_user_buckets+0x0/0x20
-            init-1       [000] .....     0.856000: initcall_finish: func=init_user_buckets+0x0/0x20 ret=0
-            init-1       [000] .....     0.856000: initcall_start: func=default_bdi_init+0x0/0x30
-        kthreadd-2       [000] .....     0.856000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/u4:2 child_pid=14
-        kthreadd-2       [000] .N...     0.860000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/R-write child_pid=15
-            init-1       [000] .....     0.864000: initcall_finish: func=default_bdi_init+0x0/0x30 ret=0
-            init-1       [000] .....     0.864000: initcall_start: func=percpu_enable_async+0x0/0x10
-            init-1       [000] .....     0.864000: initcall_finish: func=percpu_enable_async+0x0/0x10 ret=0
-            init-1       [000] .....     0.864000: initcall_start: func=init_user_reserve+0x0/0x30
-            init-1       [000] .....     0.864000: initcall_finish: func=init_user_reserve+0x0/0x30 ret=0
-            init-1       [000] .....     0.864000: initcall_start: func=init_admin_reserve+0x0/0x30
-            init-1       [000] .....     0.864000: initcall_finish: func=init_admin_reserve+0x0/0x30 ret=0
-            init-1       [000] .....     0.864000: initcall_start: func=init_reserve_notifier+0x0/0x10
-            init-1       [000] .....     0.864000: initcall_finish: func=init_reserve_notifier+0x0/0x10 ret=0
-            init-1       [000] .....     0.864000: initcall_start: func=misc_init+0x0/0xa0
-            init-1       [000] .N...     0.868000: initcall_finish: func=misc_init+0x0/0xa0 ret=0
-            init-1       [000] .N...     0.868000: initcall_start: func=vsprintf_init_hashval+0x0/0x10
-            init-1       [000] .N...     0.868000: initcall_finish: func=vsprintf_init_hashval+0x0/0x10 ret=0
-            init-1       [000] .N...     0.868000: initcall_level: level=fs
-            init-1       [000] .N...     0.868000: initcall_start: func=nmi_warning_debugfs+0x0/0x30
-            init-1       [000] .N...     0.868000: initcall_finish: func=nmi_warning_debugfs+0x0/0x30 ret=0
-            init-1       [000] .N...     0.872000: initcall_start: func=hpet_late_init+0x0/0xc0
-            init-1       [000] .N...     0.872000: initcall_finish: func=hpet_late_init+0x0/0xc0 ret=-19
-            init-1       [000] .N...     0.872000: initcall_start: func=iomem_init_inode+0x0/0x90
-            init-1       [000] .N...     0.872000: initcall_finish: func=iomem_init_inode+0x0/0x90 ret=0
-            init-1       [000] .N...     0.872000: initcall_start: func=clocksource_done_booting+0x0/0x50
-            init-1       [000] .N...     0.872000: initcall_finish: func=clocksource_done_booting+0x0/0x50 ret=0
-            init-1       [000] .N...     0.872000: initcall_start: func=tracer_init_tracefs+0x0/0x70
-            init-1       [000] .N...     0.872000: initcall_finish: func=tracer_init_tracefs+0x0/0x70 ret=0
-            init-1       [000] .N...     0.876000: initcall_start: func=init_trace_printk_function_export+0x0/0x30
-            init-1       [000] .N...     0.876000: initcall_finish: func=init_trace_printk_function_export+0x0/0x30 ret=0
-            init-1       [000] .N...     0.876000: initcall_start: func=init_graph_tracefs+0x0/0x30
-            init-1       [000] .N...     0.876000: initcall_finish: func=init_graph_tracefs+0x0/0x30 ret=0
-            init-1       [000] .N...     0.876000: initcall_start: func=init_dynamic_event+0x0/0x30
-            init-1       [000] .N...     0.876000: initcall_finish: func=init_dynamic_event+0x0/0x30 ret=0
-            init-1       [000] .N...     0.876000: initcall_start: func=init_uprobe_trace+0x0/0x60
-            init-1       [000] .N...     0.876000: initcall_finish: func=init_uprobe_trace+0x0/0x60 ret=0
-            init-1       [000] .N...     0.876000: initcall_start: func=init_fs_stat_sysctls+0x0/0x30
-            init-1       [000] .N...     0.876000: initcall_finish: func=init_fs_stat_sysctls+0x0/0x30 ret=0
-            init-1       [000] .N...     0.880001: initcall_start: func=init_fs_exec_sysctls+0x0/0x30
-            init-1       [000] .N...     0.880001: initcall_finish: func=init_fs_exec_sysctls+0x0/0x30 ret=0
-            init-1       [000] .N...     0.880001: initcall_start: func=init_pipe_fs+0x0/0x70
-            init-1       [000] .N...     0.880001: initcall_finish: func=init_pipe_fs+0x0/0x70 ret=0
-            init-1       [000] .N...     0.880001: initcall_start: func=init_fs_namei_sysctls+0x0/0x30
-            init-1       [000] .N...     0.880001: initcall_finish: func=init_fs_namei_sysctls+0x0/0x30 ret=0
-            init-1       [000] .N...     0.880001: initcall_start: func=init_fs_dcache_sysctls+0x0/0x30
-            init-1       [000] .N...     0.880001: initcall_finish: func=init_fs_dcache_sysctls+0x0/0x30 ret=0
-            init-1       [000] .N...     0.880001: initcall_start: func=init_fs_namespace_sysctls+0x0/0x30
-            init-1       [000] .N...     0.880001: initcall_finish: func=init_fs_namespace_sysctls+0x0/0x30 ret=0
-            init-1       [000] .N...     0.880001: initcall_start: func=anon_inode_init+0x0/0x60
-            init-1       [000] .N...     0.880001: initcall_finish: func=anon_inode_init+0x0/0x60 ret=0
-            init-1       [000] .N...     0.880001: initcall_start: func=proc_cmdline_init+0x0/0x40
-            init-1       [000] .N...     0.880001: initcall_finish: func=proc_cmdline_init+0x0/0x40 ret=0
-            init-1       [000] .N...     0.880001: initcall_start: func=proc_consoles_init+0x0/0x30
-            init-1       [000] .N...     0.884001: initcall_finish: func=proc_consoles_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.884001: initcall_start: func=proc_cpuinfo_init+0x0/0x20
-            init-1       [000] .N...     0.884001: initcall_finish: func=proc_cpuinfo_init+0x0/0x20 ret=0
-            init-1       [000] .N...     0.884001: initcall_start: func=proc_devices_init+0x0/0x30
-            init-1       [000] .N...     0.884001: initcall_finish: func=proc_devices_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.884001: initcall_start: func=proc_interrupts_init+0x0/0x30
-            init-1       [000] .N...     0.884001: initcall_finish: func=proc_interrupts_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.884001: initcall_start: func=proc_loadavg_init+0x0/0x30
-            init-1       [000] .N...     0.884001: initcall_finish: func=proc_loadavg_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.884001: initcall_start: func=proc_meminfo_init+0x0/0x30
-            init-1       [000] .N...     0.884001: initcall_finish: func=proc_meminfo_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.884001: initcall_start: func=proc_stat_init+0x0/0x20
-            init-1       [000] .N...     0.884001: initcall_finish: func=proc_stat_init+0x0/0x20 ret=0
-            init-1       [000] .N...     0.884001: initcall_start: func=proc_uptime_init+0x0/0x30
-            init-1       [000] .N...     0.884001: initcall_finish: func=proc_uptime_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.884001: initcall_start: func=proc_version_init+0x0/0x30
-            init-1       [000] .N...     0.884001: initcall_finish: func=proc_version_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.888001: initcall_start: func=proc_softirqs_init+0x0/0x30
-            init-1       [000] .N...     0.888001: initcall_finish: func=proc_softirqs_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.888001: initcall_start: func=proc_kmsg_init+0x0/0x30
-            init-1       [000] .N...     0.888001: initcall_finish: func=proc_kmsg_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.888001: initcall_start: func=proc_page_init+0x0/0x40
-            init-1       [000] .N...     0.888001: initcall_finish: func=proc_page_init+0x0/0x40 ret=0
-            init-1       [000] .N...     0.888001: initcall_start: func=init_ramfs_fs+0x0/0x20
-            init-1       [000] .N...     0.888001: initcall_finish: func=init_ramfs_fs+0x0/0x20 ret=0
-            init-1       [000] .N...     0.888001: initcall_start: func=chr_dev_init+0x0/0x90
-        kthreadd-2       [000] .....     0.900002: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/u4:3 child_pid=16
-            init-1       [000] .....     0.928004: initcall_finish: func=chr_dev_init+0x0/0x90 ret=0
-            init-1       [000] .....     0.928004: initcall_start: func=populate_rootfs+0x0/0x40
-            init-1       [000] .N...     0.932004: initcall_finish: func=populate_rootfs+0x0/0x40 ret=0
-            init-1       [000] .N...     0.932004: initcall_start: func=pci_iommu_init+0x0/0x30
-            init-1       [000] .N...     0.932004: initcall_finish: func=pci_iommu_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.932004: initcall_level: level=device
-            init-1       [000] .N...     0.932004: initcall_start: func=amd_ibs_init+0x0/0x290
-            init-1       [000] .N...     0.932004: initcall_finish: func=amd_ibs_init+0x0/0x290 ret=-19
-            init-1       [000] .N...     0.932004: initcall_start: func=msr_init+0x0/0x60
-            init-1       [000] .N...     0.932004: initcall_finish: func=msr_init+0x0/0x60 ret=0
-            init-1       [000] .N...     0.932004: initcall_start: func=register_kernel_offset_dumper+0x0/0x20
-            init-1       [000] .N...     0.932004: initcall_finish: func=register_kernel_offset_dumper+0x0/0x20 ret=0
-            init-1       [000] .N...     0.932004: initcall_start: func=i8259A_init_ops+0x0/0x30
-            init-1       [000] .N...     0.932004: initcall_finish: func=i8259A_init_ops+0x0/0x30 ret=0
-            init-1       [000] .N...     0.932004: initcall_start: func=init_tsc_clocksource+0x0/0xc0
-            init-1       [000] .N...     0.936004: initcall_finish: func=init_tsc_clocksource+0x0/0xc0 ret=0
-            init-1       [000] .N...     0.936004: initcall_start: func=add_rtc_cmos+0x0/0x40
-            init-1       [000] .N...     0.936004: initcall_finish: func=add_rtc_cmos+0x0/0x40 ret=0
-            init-1       [000] .N...     0.936004: initcall_start: func=umwait_init+0x0/0xc0
-            init-1       [000] .N...     0.936004: initcall_finish: func=umwait_init+0x0/0xc0 ret=-19
-            init-1       [000] .N...     0.936004: initcall_start: func=ioapic_init_ops+0x0/0x20
-            init-1       [000] .N...     0.936004: initcall_finish: func=ioapic_init_ops+0x0/0x20 ret=0
-            init-1       [000] .N...     0.936004: initcall_start: func=proc_execdomains_init+0x0/0x30
-            init-1       [000] .N...     0.936004: initcall_finish: func=proc_execdomains_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.936004: initcall_start: func=ioresources_init+0x0/0x50
-            init-1       [000] .N...     0.940004: initcall_finish: func=ioresources_init+0x0/0x50 ret=0
-            init-1       [000] .N...     0.940004: initcall_start: func=proc_modules_init+0x0/0x20
-            init-1       [000] .N...     0.940004: initcall_finish: func=proc_modules_init+0x0/0x20 ret=0
-            init-1       [000] .N...     0.940004: initcall_start: func=timekeeping_init_ops+0x0/0x20
-            init-1       [000] .N...     0.940004: initcall_finish: func=timekeeping_init_ops+0x0/0x20 ret=0
-            init-1       [000] .N...     0.940004: initcall_start: func=init_clocksource_sysfs+0x0/0x30
-            init-1       [000] .N...     0.940004: initcall_finish: func=init_clocksource_sysfs+0x0/0x30 ret=0
-            init-1       [000] .N...     0.940004: initcall_start: func=init_timer_list_procfs+0x0/0x40
-            init-1       [000] .N...     0.940004: initcall_finish: func=init_timer_list_procfs+0x0/0x40 ret=0
-            init-1       [000] .N...     0.940004: initcall_start: func=alarmtimer_init+0x0/0x70
-            init-1       [000] .N...     0.940004: initcall_finish: func=alarmtimer_init+0x0/0x70 ret=0
-            init-1       [000] .N...     0.940004: initcall_start: func=clockevents_init_sysfs+0x0/0x90
-            init-1       [000] .N...     0.944005: initcall_finish: func=clockevents_init_sysfs+0x0/0x90 ret=0
-            init-1       [000] .N...     0.944005: initcall_start: func=kallsyms_init+0x0/0x30
-            init-1       [000] .N...     0.944005: initcall_finish: func=kallsyms_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.944005: initcall_start: func=utsname_sysctl_init+0x0/0x20
-            init-1       [000] .N...     0.944005: initcall_finish: func=utsname_sysctl_init+0x0/0x20 ret=0
-            init-1       [000] .N...     0.944005: initcall_start: func=init_tracepoints+0x0/0x30
-            init-1       [000] .N...     0.944005: initcall_finish: func=init_tracepoints+0x0/0x30 ret=0
-            init-1       [000] .N...     0.944005: initcall_start: func=perf_event_sysfs_init+0x0/0x70
-            init-1       [000] .N...     0.948005: initcall_finish: func=perf_event_sysfs_init+0x0/0x70 ret=0
-            init-1       [000] .N...     0.948005: initcall_start: func=kswapd_init+0x0/0x20
-        kthreadd-2       [000] .....     0.956005: sched_process_fork: comm=kthreadd pid=2 child_comm=kswapd0 child_pid=17
-            init-1       [000] .N...     0.972006: initcall_finish: func=kswapd_init+0x0/0x20 ret=0
-            init-1       [000] .N...     0.972006: initcall_start: func=workingset_init+0x0/0xb0
-            init-1       [000] .N...     0.972006: initcall_finish: func=workingset_init+0x0/0xb0 ret=0
-            init-1       [000] .N...     0.972006: initcall_start: func=proc_vmalloc_init+0x0/0x30
-            init-1       [000] .N...     0.972006: initcall_finish: func=proc_vmalloc_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.972006: initcall_start: func=fcntl_init+0x0/0x50
-            init-1       [000] .N...     0.972006: initcall_finish: func=fcntl_init+0x0/0x50 ret=0
-            init-1       [000] .N...     0.972006: initcall_start: func=proc_filesystems_init+0x0/0x30
-            init-1       [000] .N...     0.972006: initcall_finish: func=proc_filesystems_init+0x0/0x30 ret=0
-            init-1       [000] .N...     0.972006: initcall_start: func=start_dirtytime_writeback+0x0/0x30
-            init-1       [000] .N...     0.972006: initcall_finish: func=start_dirtytime_writeback+0x0/0x30 ret=0
-            init-1       [000] .N...     0.972006: initcall_start: func=init_devpts_fs+0x0/0x40
-            init-1       [000] .N...     0.976007: initcall_finish: func=init_devpts_fs+0x0/0x40 ret=0
-            init-1       [000] .N...     0.976007: initcall_start: func=blake2s_mod_init+0x0/0x20
-            init-1       [000] .N...     0.980007: initcall_finish: func=blake2s_mod_init+0x0/0x20 ret=0
-            init-1       [000] .N...     0.980007: initcall_start: func=n_null_init+0x0/0x20
-            init-1       [000] .N...     0.980007: initcall_finish: func=n_null_init+0x0/0x20 ret=0
-            init-1       [000] .N...     0.980007: initcall_start: func=pty_init+0x0/0x300
-            init-1       [000] .....     1.072013: initcall_finish: func=pty_init+0x0/0x300 ret=0
-            init-1       [000] .....     1.072013: initcall_start: func=serial8250_init+0x0/0xf0
-            init-1       [000] .....     1.084013: initcall_finish: func=serial8250_init+0x0/0xf0 ret=0
-            init-1       [000] .....     1.084013: initcall_start: func=random_sysctls_init+0x0/0x30
-            init-1       [000] .....     1.084013: initcall_finish: func=random_sysctls_init+0x0/0x30 ret=0
-            init-1       [000] .....     1.084013: initcall_start: func=topology_sysfs_init+0x0/0x30
-            init-1       [000] .....     1.084013: initcall_finish: func=topology_sysfs_init+0x0/0x30 ret=0
-            init-1       [000] .....     1.084013: initcall_start: func=cacheinfo_sysfs_init+0x0/0x30
-            init-1       [000] .N...     1.088014: initcall_finish: func=cacheinfo_sysfs_init+0x0/0x30 ret=0
-            init-1       [000] .N...     1.088014: initcall_level: level=late
-            init-1       [000] .N...     1.088014: initcall_start: func=kernel_do_mounts_initrd_sysctls_init+0x0/0x30
-            init-1       [000] .N...     1.088014: initcall_finish: func=kernel_do_mounts_initrd_sysctls_init+0x0/0x30 ret=0
-            init-1       [000] .N...     1.088014: initcall_start: func=sld_mitigate_sysctl_init+0x0/0x30
-            init-1       [000] .N...     1.088014: initcall_finish: func=sld_mitigate_sysctl_init+0x0/0x30 ret=0
-            init-1       [000] .N...     1.088014: initcall_start: func=microcode_init+0x0/0x190
-            init-1       [000] .N...     1.088014: initcall_finish: func=microcode_init+0x0/0x190 ret=-22
-            init-1       [000] .N...     1.088014: initcall_start: func=cpu_init_debugfs+0x0/0x90
-            init-1       [000] .N...     1.088014: initcall_finish: func=cpu_init_debugfs+0x0/0x90 ret=0
-            init-1       [000] .N...     1.088014: initcall_start: func=start_sync_check_timer+0x0/0x50
-            init-1       [000] .N...     1.088014: initcall_finish: func=start_sync_check_timer+0x0/0x50 ret=0
-            init-1       [000] .N...     1.088014: initcall_start: func=update_mp_table+0x0/0x4b0
-            init-1       [000] .N...     1.088014: initcall_finish: func=update_mp_table+0x0/0x4b0 ret=0
-            init-1       [000] .N...     1.092014: initcall_start: func=lapic_insert_resource+0x0/0x40
-            init-1       [000] .N...     1.092014: initcall_finish: func=lapic_insert_resource+0x0/0x40 ret=0
-            init-1       [000] .N...     1.092014: initcall_start: func=print_ICs+0x0/0xa0
-            init-1       [000] .N...     1.092014: initcall_finish: func=print_ICs+0x0/0xa0 ret=0
-            init-1       [000] .N...     1.092014: initcall_start: func=create_tlb_single_page_flush_ceiling+0x0/0x30
-            init-1       [000] .N...     1.092014: initcall_finish: func=create_tlb_single_page_flush_ceiling+0x0/0x30 ret=0
-            init-1       [000] .N...     1.092014: initcall_start: func=kernel_panic_sysctls_init+0x0/0x30
-            init-1       [000] .N...     1.092014: initcall_finish: func=kernel_panic_sysctls_init+0x0/0x30 ret=0
-            init-1       [000] .N...     1.092014: initcall_start: func=kernel_panic_sysfs_init+0x0/0x20
-            init-1       [000] .N...     1.092014: initcall_finish: func=kernel_panic_sysfs_init+0x0/0x20 ret=0
-            init-1       [000] .N...     1.092014: initcall_start: func=kernel_exit_sysctls_init+0x0/0x30
-            init-1       [000] .N...     1.092014: initcall_finish: func=kernel_exit_sysctls_init+0x0/0x30 ret=0
-            init-1       [000] .N...     1.092014: initcall_start: func=kernel_exit_sysfs_init+0x0/0x20
-            init-1       [000] .N...     1.092014: initcall_finish: func=kernel_exit_sysfs_init+0x0/0x20 ret=0
-            init-1       [000] .N...     1.092014: initcall_start: func=param_sysfs_builtin_init+0x0/0x150
-            init-1       [000] .N...     1.096014: initcall_finish: func=param_sysfs_builtin_init+0x0/0x150 ret=0
-            init-1       [000] .N...     1.096014: initcall_start: func=reboot_ksysfs_init+0x0/0x70
-            init-1       [000] .N...     1.096014: initcall_finish: func=reboot_ksysfs_init+0x0/0x70 ret=0
-            init-1       [000] .N...     1.096014: initcall_start: func=sched_core_sysctl_init+0x0/0x30
-            init-1       [000] .N...     1.096014: initcall_finish: func=sched_core_sysctl_init+0x0/0x30 ret=0
-            init-1       [000] .N...     1.096014: initcall_start: func=sched_fair_sysctl_init+0x0/0x30
-            init-1       [000] .N...     1.096014: initcall_finish: func=sched_fair_sysctl_init+0x0/0x30 ret=0
-            init-1       [000] .N...     1.096014: initcall_start: func=sched_rt_sysctl_init+0x0/0x30
-            init-1       [000] .N...     1.096014: initcall_finish: func=sched_rt_sysctl_init+0x0/0x30 ret=0
-            init-1       [000] .N...     1.096014: initcall_start: func=sched_dl_sysctl_init+0x0/0x30
-            init-1       [000] .N...     1.100014: initcall_finish: func=sched_dl_sysctl_init+0x0/0x30 ret=0
-            init-1       [000] .N...     1.100014: initcall_start: func=sched_clock_init_late+0x0/0x80
-            init-1       [000] .N...     1.100014: initcall_finish: func=sched_clock_init_late+0x0/0x80 ret=0
-            init-1       [000] .N...     1.100014: initcall_start: func=sched_init_debug+0x0/0x170
-            init-1       [000] .N...     1.100014: initcall_finish: func=sched_init_debug+0x0/0x170 ret=0
-            init-1       [000] .N...     1.100014: initcall_start: func=printk_late_init+0x0/0x130
-            init-1       [000] .N...     1.100014: initcall_finish: func=printk_late_init+0x0/0x130 ret=0
-            init-1       [000] .N...     1.100014: initcall_start: func=swiotlb_create_default_debugfs+0x0/0xa0
-            init-1       [000] .N...     1.100014: initcall_finish: func=swiotlb_create_default_debugfs+0x0/0xa0 ret=0
-            init-1       [000] .N...     1.100014: initcall_start: func=tk_debug_sleep_time_init+0x0/0x30
-            init-1       [000] .N...     1.100014: initcall_finish: func=tk_debug_sleep_time_init+0x0/0x30 ret=0
-            init-1       [000] .N...     1.100014: initcall_start: func=ftrace_sysctl_init+0x0/0x30
-            init-1       [000] .N...     1.100014: initcall_finish: func=ftrace_sysctl_init+0x0/0x30 ret=0
-            init-1       [000] .N...     1.100014: initcall_start: func=fault_around_debugfs+0x0/0x30
-            init-1       [000] .N...     1.100014: initcall_finish: func=fault_around_debugfs+0x0/0x30 ret=0
-            init-1       [000] .N...     1.100014: initcall_start: func=check_early_ioremap_leak+0x0/0x30
-            init-1       [000] .N...     1.100014: initcall_finish: func=check_early_ioremap_leak+0x0/0x30 ret=0
-            init-1       [000] .N...     1.100014: initcall_start: func=sync_state_resume_initcall+0x0/0x10
-            init-1       [000] .N...     1.100014: initcall_finish: func=sync_state_resume_initcall+0x0/0x10 ret=0
-            init-1       [000] .N...     1.100014: initcall_start: func=deferred_probe_initcall+0x0/0x80
-            init-1       [000] .....     1.104015: initcall_finish: func=deferred_probe_initcall+0x0/0x80 ret=0
-            init-1       [000] .....     1.104015: initcall_start: func=ftrace_check_sync+0x0/0x20
-            init-1       [000] .N...     1.104015: initcall_finish: func=ftrace_check_sync+0x0/0x20 ret=0
-            init-1       [000] .N...     1.104015: initcall_start: func=trace_eval_sync+0x0/0x20
-            init-1       [000] .N...     1.104015: initcall_finish: func=trace_eval_sync+0x0/0x20 ret=0
-            init-1       [000] .N...     1.104015: initcall_start: func=late_trace_init+0x0/0x90
-            init-1       [000] .N...     1.104015: initcall_finish: func=late_trace_init+0x0/0x90 ret=0
-            init-1       [000] .N...     1.244023: sched_process_exec: filename=/init pid=1 old_pid=1
-            init-1       [000] .....     1.312028: module_load: test_module 
-            init-1       [000] .....     1.328029: initcall_start: func=0xffffffffa0004000
-            init-1       [000] .....     1.328029: initcall_finish: func=0xffffffffa0004000 ret=0
+            init-1       [000] .N...     0.752000: initcall_level: level=core
+            init-1       [000] .N...     0.752000: initcall_start: func=reboot_init+0x0/0x10
+            init-1       [000] .N...     0.752000: initcall_finish: func=reboot_init+0x0/0x10 ret=0
+            init-1       [000] .N...     0.752000: initcall_start: func=wq_sysfs_init+0x0/0x20
+            init-1       [000] .N...     0.752000: initcall_finish: func=wq_sysfs_init+0x0/0x20 ret=0
+            init-1       [000] .N...     0.752000: initcall_start: func=ksysfs_init+0x0/0xa0
+            init-1       [000] .N...     0.752000: initcall_finish: func=ksysfs_init+0x0/0xa0 ret=0
+            init-1       [000] .N...     0.752000: initcall_start: func=init_jiffies_clocksource+0x0/0x20
+            init-1       [000] .N...     0.752000: initcall_finish: func=init_jiffies_clocksource+0x0/0x20 ret=0
+            init-1       [000] .N...     0.760000: initcall_start: func=ftrace_mod_cmd_init+0x0/0x10
+            init-1       [000] .N...     0.760000: initcall_finish: func=ftrace_mod_cmd_init+0x0/0x10 ret=0
+            init-1       [000] .N...     0.760000: initcall_start: func=init_graph_trace+0x0/0x50
+            init-1       [000] .N...     0.760000: initcall_finish: func=init_graph_trace+0x0/0x50 ret=0
+            init-1       [000] .N...     0.760000: initcall_start: func=trace_events_eprobe_init_early+0x0/0x30
+            init-1       [000] .N...     0.760000: initcall_finish: func=trace_events_eprobe_init_early+0x0/0x30 ret=0
+            init-1       [000] .N...     0.760000: initcall_start: func=init_elf_binfmt+0x0/0x20
+            init-1       [000] .N...     0.764000: initcall_finish: func=init_elf_binfmt+0x0/0x20 ret=0
+            init-1       [000] .N...     0.764000: initcall_start: func=debugfs_init+0x0/0x60
+            init-1       [000] .N...     0.764000: initcall_finish: func=debugfs_init+0x0/0x60 ret=0
+            init-1       [000] .N...     0.764000: initcall_start: func=tracefs_init+0x0/0x90
+            init-1       [000] .N...     0.764000: initcall_finish: func=tracefs_init+0x0/0x90 ret=0
+            init-1       [000] .N...     0.764000: initcall_start: func=component_debug_init+0x0/0x20
+            init-1       [000] .N...     0.764000: initcall_finish: func=component_debug_init+0x0/0x20 ret=0
+            init-1       [000] .N...     0.764000: initcall_level: level=postcore
+            init-1       [000] .N...     0.764000: initcall_start: func=irq_sysfs_init+0x0/0x70
+            init-1       [000] .N...     0.768000: initcall_finish: func=irq_sysfs_init+0x0/0x70 ret=0
+            init-1       [000] .N...     0.772000: initcall_start: func=release_early_probes+0x0/0x40
+            init-1       [000] .N...     0.772000: initcall_finish: func=release_early_probes+0x0/0x40 ret=0
+            init-1       [000] .N...     0.772000: initcall_start: func=bdi_class_init+0x0/0x40
+            init-1       [000] .N...     0.772000: initcall_finish: func=bdi_class_init+0x0/0x40 ret=0
+            init-1       [000] .N...     0.772000: initcall_start: func=mm_sysfs_init+0x0/0x30
+            init-1       [000] .N...     0.772000: initcall_finish: func=mm_sysfs_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.772000: initcall_start: func=init_per_zone_wmark_min+0x0/0x20
+            init-1       [000] .N...     0.772000: initcall_finish: func=init_per_zone_wmark_min+0x0/0x20 ret=0
+            init-1       [000] .N...     0.772000: initcall_start: func=tty_class_init+0x0/0x20
+            init-1       [000] .N...     0.776000: initcall_finish: func=tty_class_init+0x0/0x20 ret=0
+            init-1       [000] .N...     0.776000: initcall_start: func=devlink_class_init+0x0/0x40
+            init-1       [000] .N...     0.776000: initcall_finish: func=devlink_class_init+0x0/0x40 ret=0
+            init-1       [000] .N...     0.776000: initcall_start: func=software_node_init+0x0/0x30
+            init-1       [000] .N...     0.776000: initcall_finish: func=software_node_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.776000: initcall_level: level=arch
+            init-1       [000] .N...     0.776000: initcall_start: func=bts_init+0x0/0xc0
+            init-1       [000] .N...     0.776000: initcall_finish: func=bts_init+0x0/0xc0 ret=-19
+            init-1       [000] .N...     0.776000: initcall_start: func=pt_init+0x0/0x2e0
+            init-1       [000] .N...     0.776000: initcall_finish: func=pt_init+0x0/0x2e0 ret=-19
+            init-1       [000] .N...     0.776000: initcall_start: func=boot_params_ksysfs_init+0x0/0x2c0
+            init-1       [000] .N...     0.776000: initcall_finish: func=boot_params_ksysfs_init+0x0/0x2c0 ret=0
+            init-1       [000] .N...     0.776000: initcall_start: func=sbf_init+0x0/0xb0
+            init-1       [000] .N...     0.776000: initcall_finish: func=sbf_init+0x0/0xb0 ret=0
+            init-1       [000] .N...     0.776000: initcall_start: func=arch_kdebugfs_init+0x0/0x20
+            init-1       [000] .N...     0.780000: initcall_finish: func=arch_kdebugfs_init+0x0/0x20 ret=0
+            init-1       [000] .N...     0.780000: initcall_start: func=xfd_update_static_branch+0x0/0x30
+            init-1       [000] .N...     0.780000: initcall_finish: func=xfd_update_static_branch+0x0/0x30 ret=0
+            init-1       [000] .N...     0.780000: initcall_start: func=serial_base_init+0x0/0x60
+            init-1       [000] .N...     0.780000: initcall_finish: func=serial_base_init+0x0/0x60 ret=0
+            init-1       [000] .N...     0.780000: initcall_level: level=subsys
+            init-1       [000] .N...     0.780000: initcall_start: func=init_vdso_image_64+0x0/0x20
+            init-1       [000] .N...     0.788000: initcall_finish: func=init_vdso_image_64+0x0/0x20 ret=0
+            init-1       [000] .N...     0.788000: initcall_start: func=fixup_ht_bug+0x0/0x50
+            init-1       [000] .N...     0.788000: initcall_finish: func=fixup_ht_bug+0x0/0x50 ret=0
+            init-1       [000] .N...     0.788000: initcall_start: func=uid_cache_init+0x0/0xa0
+            init-1       [000] .N...     0.788000: initcall_finish: func=uid_cache_init+0x0/0xa0 ret=0
+            init-1       [000] .N...     0.788000: initcall_start: func=param_sysfs_init+0x0/0x50
+            init-1       [000] .N...     0.788000: initcall_finish: func=param_sysfs_init+0x0/0x50 ret=0
+            init-1       [000] .N...     0.788000: initcall_start: func=user_namespace_sysctl_init+0x0/0xa0
+            init-1       [000] .N...     0.792000: initcall_finish: func=user_namespace_sysctl_init+0x0/0xa0 ret=0
+            init-1       [000] .N...     0.792000: initcall_start: func=ftrace_check_for_weak_functions+0x0/0x70
+            init-1       [000] .N...     0.796000: initcall_finish: func=ftrace_check_for_weak_functions+0x0/0x70 ret=0
+            init-1       [000] .N...     0.796000: initcall_start: func=trace_eval_init+0x0/0x90
+            init-1       [000] .N...     0.796000: initcall_finish: func=trace_eval_init+0x0/0x90 ret=0
+            init-1       [000] .N...     0.796000: initcall_start: func=oom_init+0x0/0x50
+        kthreadd-2       [000] .....     0.796000: sched_process_fork: comm=kthreadd pid=2 child_comm=oom_reaper child_pid=12
+        kthreadd-2       [000] .N...     0.800000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/u4:1 child_pid=13
+            init-1       [000] .....     0.868000: initcall_finish: func=oom_init+0x0/0x50 ret=0
+            init-1       [000] .....     0.868000: initcall_start: func=init_user_buckets+0x0/0x20
+            init-1       [000] .....     0.868000: initcall_finish: func=init_user_buckets+0x0/0x20 ret=0
+            init-1       [000] .....     0.868000: initcall_start: func=default_bdi_init+0x0/0x30
+        kthreadd-2       [000] .....     0.868000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/u4:2 child_pid=14
+        kthreadd-2       [000] .....     0.868000: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/R-write child_pid=15
+            init-1       [000] .....     0.876000: initcall_finish: func=default_bdi_init+0x0/0x30 ret=0
+            init-1       [000] .....     0.876000: initcall_start: func=percpu_enable_async+0x0/0x10
+            init-1       [000] .....     0.876000: initcall_finish: func=percpu_enable_async+0x0/0x10 ret=0
+            init-1       [000] .....     0.876000: initcall_start: func=init_user_reserve+0x0/0x30
+            init-1       [000] .....     0.876000: initcall_finish: func=init_user_reserve+0x0/0x30 ret=0
+            init-1       [000] .....     0.876000: initcall_start: func=init_admin_reserve+0x0/0x30
+            init-1       [000] .....     0.876000: initcall_finish: func=init_admin_reserve+0x0/0x30 ret=0
+            init-1       [000] .....     0.876000: initcall_start: func=init_reserve_notifier+0x0/0x10
+            init-1       [000] .....     0.876000: initcall_finish: func=init_reserve_notifier+0x0/0x10 ret=0
+            init-1       [000] .....     0.876000: initcall_start: func=misc_init+0x0/0xa0
+            init-1       [000] .N...     0.880000: initcall_finish: func=misc_init+0x0/0xa0 ret=0
+            init-1       [000] .N...     0.880000: initcall_start: func=vsprintf_init_hashval+0x0/0x10
+            init-1       [000] .N...     0.880000: initcall_finish: func=vsprintf_init_hashval+0x0/0x10 ret=0
+            init-1       [000] .N...     0.880000: initcall_level: level=fs
+            init-1       [000] .N...     0.880000: initcall_start: func=nmi_warning_debugfs+0x0/0x30
+            init-1       [000] .N...     0.880000: initcall_finish: func=nmi_warning_debugfs+0x0/0x30 ret=0
+            init-1       [000] .N...     0.880000: initcall_start: func=hpet_late_init+0x0/0xc0
+            init-1       [000] .N...     0.880000: initcall_finish: func=hpet_late_init+0x0/0xc0 ret=-19
+            init-1       [000] .N...     0.880000: initcall_start: func=iomem_init_inode+0x0/0x90
+            init-1       [000] .N...     0.884000: initcall_finish: func=iomem_init_inode+0x0/0x90 ret=0
+            init-1       [000] .N...     0.884000: initcall_start: func=clocksource_done_booting+0x0/0x50
+            init-1       [000] .N...     0.884000: initcall_finish: func=clocksource_done_booting+0x0/0x50 ret=0
+            init-1       [000] .N...     0.884000: initcall_start: func=tracer_init_tracefs+0x0/0x70
+            init-1       [000] .N...     0.884000: initcall_finish: func=tracer_init_tracefs+0x0/0x70 ret=0
+            init-1       [000] .N...     0.884000: initcall_start: func=init_trace_printk_function_export+0x0/0x30
+            init-1       [000] .N...     0.888000: initcall_finish: func=init_trace_printk_function_export+0x0/0x30 ret=0
+            init-1       [000] .N...     0.888000: initcall_start: func=init_graph_tracefs+0x0/0x30
+            init-1       [000] .N...     0.888000: initcall_finish: func=init_graph_tracefs+0x0/0x30 ret=0
+            init-1       [000] .N...     0.888000: initcall_start: func=init_dynamic_event+0x0/0x30
+            init-1       [000] .N...     0.888000: initcall_finish: func=init_dynamic_event+0x0/0x30 ret=0
+            init-1       [000] .N...     0.888000: initcall_start: func=init_uprobe_trace+0x0/0x60
+            init-1       [000] .N...     0.888000: initcall_finish: func=init_uprobe_trace+0x0/0x60 ret=0
+            init-1       [000] .N...     0.888000: initcall_start: func=init_fs_stat_sysctls+0x0/0x30
+            init-1       [000] .N...     0.888000: initcall_finish: func=init_fs_stat_sysctls+0x0/0x30 ret=0
+            init-1       [000] .N...     0.888000: initcall_start: func=init_fs_exec_sysctls+0x0/0x30
+            init-1       [000] .N...     0.888000: initcall_finish: func=init_fs_exec_sysctls+0x0/0x30 ret=0
+            init-1       [000] .N...     0.888000: initcall_start: func=init_pipe_fs+0x0/0x70
+            init-1       [000] .N...     0.888000: initcall_finish: func=init_pipe_fs+0x0/0x70 ret=0
+            init-1       [000] .N...     0.892001: initcall_start: func=init_fs_namei_sysctls+0x0/0x30
+            init-1       [000] .N...     0.892001: initcall_finish: func=init_fs_namei_sysctls+0x0/0x30 ret=0
+            init-1       [000] .N...     0.892001: initcall_start: func=init_fs_dcache_sysctls+0x0/0x30
+            init-1       [000] .N...     0.892001: initcall_finish: func=init_fs_dcache_sysctls+0x0/0x30 ret=0
+            init-1       [000] .N...     0.892001: initcall_start: func=init_fs_namespace_sysctls+0x0/0x30
+            init-1       [000] .N...     0.892001: initcall_finish: func=init_fs_namespace_sysctls+0x0/0x30 ret=0
+            init-1       [000] .N...     0.892001: initcall_start: func=anon_inode_init+0x0/0x60
+            init-1       [000] .N...     0.892001: initcall_finish: func=anon_inode_init+0x0/0x60 ret=0
+            init-1       [000] .N...     0.892001: initcall_start: func=proc_cmdline_init+0x0/0x40
+            init-1       [000] .N...     0.892001: initcall_finish: func=proc_cmdline_init+0x0/0x40 ret=0
+            init-1       [000] .N...     0.892001: initcall_start: func=proc_consoles_init+0x0/0x30
+            init-1       [000] .N...     0.892001: initcall_finish: func=proc_consoles_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.892001: initcall_start: func=proc_cpuinfo_init+0x0/0x20
+            init-1       [000] .N...     0.892001: initcall_finish: func=proc_cpuinfo_init+0x0/0x20 ret=0
+            init-1       [000] .N...     0.896001: initcall_start: func=proc_devices_init+0x0/0x30
+            init-1       [000] .N...     0.896001: initcall_finish: func=proc_devices_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.896001: initcall_start: func=proc_interrupts_init+0x0/0x30
+            init-1       [000] .N...     0.896001: initcall_finish: func=proc_interrupts_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.896001: initcall_start: func=proc_loadavg_init+0x0/0x30
+            init-1       [000] .N...     0.896001: initcall_finish: func=proc_loadavg_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.896001: initcall_start: func=proc_meminfo_init+0x0/0x30
+            init-1       [000] .N...     0.896001: initcall_finish: func=proc_meminfo_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.896001: initcall_start: func=proc_stat_init+0x0/0x20
+            init-1       [000] .N...     0.896001: initcall_finish: func=proc_stat_init+0x0/0x20 ret=0
+            init-1       [000] .N...     0.896001: initcall_start: func=proc_uptime_init+0x0/0x30
+            init-1       [000] .N...     0.896001: initcall_finish: func=proc_uptime_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.896001: initcall_start: func=proc_version_init+0x0/0x30
+            init-1       [000] .N...     0.896001: initcall_finish: func=proc_version_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.896001: initcall_start: func=proc_softirqs_init+0x0/0x30
+            init-1       [000] .N...     0.900001: initcall_finish: func=proc_softirqs_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.900001: initcall_start: func=proc_kmsg_init+0x0/0x30
+            init-1       [000] .N...     0.900001: initcall_finish: func=proc_kmsg_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.900001: initcall_start: func=proc_page_init+0x0/0x40
+            init-1       [000] .N...     0.900001: initcall_finish: func=proc_page_init+0x0/0x40 ret=0
+            init-1       [000] .N...     0.900001: initcall_start: func=init_ramfs_fs+0x0/0x20
+            init-1       [000] .N...     0.900001: initcall_finish: func=init_ramfs_fs+0x0/0x20 ret=0
+            init-1       [000] .N...     0.900001: initcall_start: func=chr_dev_init+0x0/0x90
+        kthreadd-2       [000] .....     0.908002: sched_process_fork: comm=kthreadd pid=2 child_comm=kworker/u4:3 child_pid=16
+            init-1       [000] .....     0.924003: initcall_finish: func=chr_dev_init+0x0/0x90 ret=0
+            init-1       [000] .....     0.924003: initcall_start: func=populate_rootfs+0x0/0x40
+            init-1       [000] .N...     0.924003: initcall_finish: func=populate_rootfs+0x0/0x40 ret=0
+            init-1       [000] .N...     0.924003: initcall_start: func=pci_iommu_init+0x0/0x30
+            init-1       [000] .N...     0.924003: initcall_finish: func=pci_iommu_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.924003: initcall_level: level=device
+            init-1       [000] .N...     0.924003: initcall_start: func=amd_ibs_init+0x0/0x290
+            init-1       [000] .N...     0.924003: initcall_finish: func=amd_ibs_init+0x0/0x290 ret=-19
+            init-1       [000] .N...     0.924003: initcall_start: func=msr_init+0x0/0x60
+            init-1       [000] .N...     0.928003: initcall_finish: func=msr_init+0x0/0x60 ret=0
+            init-1       [000] .N...     0.928003: initcall_start: func=register_kernel_offset_dumper+0x0/0x20
+            init-1       [000] .N...     0.928003: initcall_finish: func=register_kernel_offset_dumper+0x0/0x20 ret=0
+            init-1       [000] .N...     0.928003: initcall_start: func=i8259A_init_ops+0x0/0x30
+            init-1       [000] .N...     0.928003: initcall_finish: func=i8259A_init_ops+0x0/0x30 ret=0
+            init-1       [000] .N...     0.928003: initcall_start: func=init_tsc_clocksource+0x0/0xc0
+            init-1       [000] .N...     0.928003: initcall_finish: func=init_tsc_clocksource+0x0/0xc0 ret=0
+            init-1       [000] .N...     0.928003: initcall_start: func=add_rtc_cmos+0x0/0x40
+            init-1       [000] .N...     0.932003: initcall_finish: func=add_rtc_cmos+0x0/0x40 ret=0
+            init-1       [000] .N...     0.932003: initcall_start: func=umwait_init+0x0/0xc0
+            init-1       [000] .N...     0.932003: initcall_finish: func=umwait_init+0x0/0xc0 ret=-19
+            init-1       [000] .N...     0.932003: initcall_start: func=ioapic_init_ops+0x0/0x20
+            init-1       [000] .N...     0.932003: initcall_finish: func=ioapic_init_ops+0x0/0x20 ret=0
+            init-1       [000] .N...     0.932003: initcall_start: func=proc_execdomains_init+0x0/0x30
+            init-1       [000] .N...     0.932003: initcall_finish: func=proc_execdomains_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.932003: initcall_start: func=ioresources_init+0x0/0x50
+            init-1       [000] .N...     0.932003: initcall_finish: func=ioresources_init+0x0/0x50 ret=0
+            init-1       [000] .N...     0.932003: initcall_start: func=proc_modules_init+0x0/0x20
+            init-1       [000] .N...     0.932003: initcall_finish: func=proc_modules_init+0x0/0x20 ret=0
+            init-1       [000] .N...     0.932003: initcall_start: func=timekeeping_init_ops+0x0/0x20
+            init-1       [000] .N...     0.936003: initcall_finish: func=timekeeping_init_ops+0x0/0x20 ret=0
+            init-1       [000] .N...     0.936003: initcall_start: func=init_clocksource_sysfs+0x0/0x30
+            init-1       [000] .N...     0.936003: initcall_finish: func=init_clocksource_sysfs+0x0/0x30 ret=0
+            init-1       [000] .N...     0.936003: initcall_start: func=init_timer_list_procfs+0x0/0x40
+            init-1       [000] .N...     0.936003: initcall_finish: func=init_timer_list_procfs+0x0/0x40 ret=0
+            init-1       [000] .N...     0.936003: initcall_start: func=alarmtimer_init+0x0/0x70
+            init-1       [000] .N...     0.936003: initcall_finish: func=alarmtimer_init+0x0/0x70 ret=0
+            init-1       [000] .N...     0.936003: initcall_start: func=clockevents_init_sysfs+0x0/0x90
+            init-1       [000] .N...     0.936003: initcall_finish: func=clockevents_init_sysfs+0x0/0x90 ret=0
+            init-1       [000] .N...     0.936003: initcall_start: func=kallsyms_init+0x0/0x30
+            init-1       [000] .N...     0.936003: initcall_finish: func=kallsyms_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.936003: initcall_start: func=utsname_sysctl_init+0x0/0x20
+            init-1       [000] .N...     0.936003: initcall_finish: func=utsname_sysctl_init+0x0/0x20 ret=0
+            init-1       [000] .N...     0.936003: initcall_start: func=init_tracepoints+0x0/0x30
+            init-1       [000] .N...     0.936003: initcall_finish: func=init_tracepoints+0x0/0x30 ret=0
+            init-1       [000] .N...     0.936003: initcall_start: func=perf_event_sysfs_init+0x0/0x70
+            init-1       [000] .N...     0.940004: initcall_finish: func=perf_event_sysfs_init+0x0/0x70 ret=0
+            init-1       [000] .N...     0.940004: initcall_start: func=kswapd_init+0x0/0x20
+        kthreadd-2       [000] .....     0.944004: sched_process_fork: comm=kthreadd pid=2 child_comm=kswapd0 child_pid=17
+            init-1       [000] .....     0.976006: initcall_finish: func=kswapd_init+0x0/0x20 ret=0
+            init-1       [000] .....     0.976006: initcall_start: func=workingset_init+0x0/0xb0
+            init-1       [000] .....     0.976006: initcall_finish: func=workingset_init+0x0/0xb0 ret=0
+            init-1       [000] .....     0.976006: initcall_start: func=proc_vmalloc_init+0x0/0x30
+            init-1       [000] .....     0.976006: initcall_finish: func=proc_vmalloc_init+0x0/0x30 ret=0
+            init-1       [000] .....     0.976006: initcall_start: func=fcntl_init+0x0/0x50
+            init-1       [000] .....     0.976006: initcall_finish: func=fcntl_init+0x0/0x50 ret=0
+            init-1       [000] .N...     0.980006: initcall_start: func=proc_filesystems_init+0x0/0x30
+            init-1       [000] .N...     0.980006: initcall_finish: func=proc_filesystems_init+0x0/0x30 ret=0
+            init-1       [000] .N...     0.980006: initcall_start: func=start_dirtytime_writeback+0x0/0x30
+            init-1       [000] .N...     0.980006: initcall_finish: func=start_dirtytime_writeback+0x0/0x30 ret=0
+            init-1       [000] .N...     0.980006: initcall_start: func=init_devpts_fs+0x0/0x40
+            init-1       [000] .N...     0.980006: initcall_finish: func=init_devpts_fs+0x0/0x40 ret=0
+            init-1       [000] .N...     0.980006: initcall_start: func=blake2s_mod_init+0x0/0x20
+            init-1       [000] .N...     0.988007: initcall_finish: func=blake2s_mod_init+0x0/0x20 ret=0
+            init-1       [000] .N...     0.988007: initcall_start: func=n_null_init+0x0/0x20
+            init-1       [000] .N...     0.992007: initcall_finish: func=n_null_init+0x0/0x20 ret=0
+            init-1       [000] .N...     0.992007: initcall_start: func=pty_init+0x0/0x300
+            init-1       [000] .....     1.092013: initcall_finish: func=pty_init+0x0/0x300 ret=0
+            init-1       [000] .....     1.092013: initcall_start: func=serial8250_init+0x0/0xf0
+            init-1       [000] .....     1.104014: initcall_finish: func=serial8250_init+0x0/0xf0 ret=0
+            init-1       [000] .....     1.104014: initcall_start: func=random_sysctls_init+0x0/0x30
+            init-1       [000] .....     1.104014: initcall_finish: func=random_sysctls_init+0x0/0x30 ret=0
+            init-1       [000] .....     1.104014: initcall_start: func=topology_sysfs_init+0x0/0x30
+            init-1       [000] .....     1.104014: initcall_finish: func=topology_sysfs_init+0x0/0x30 ret=0
+            init-1       [000] .....     1.104014: initcall_start: func=cacheinfo_sysfs_init+0x0/0x30
+            init-1       [000] .....     1.112014: initcall_finish: func=cacheinfo_sysfs_init+0x0/0x30 ret=0
+            init-1       [000] .....     1.112014: initcall_level: level=late
+            init-1       [000] .....     1.112014: initcall_start: func=kernel_do_mounts_initrd_sysctls_init+0x0/0x30
+            init-1       [000] .....     1.112014: initcall_finish: func=kernel_do_mounts_initrd_sysctls_init+0x0/0x30 ret=0
+            init-1       [000] .....     1.112014: initcall_start: func=sld_mitigate_sysctl_init+0x0/0x30
+            init-1       [000] .....     1.112014: initcall_finish: func=sld_mitigate_sysctl_init+0x0/0x30 ret=0
+            init-1       [000] .....     1.112014: initcall_start: func=microcode_init+0x0/0x190
+            init-1       [000] .....     1.112014: initcall_finish: func=microcode_init+0x0/0x190 ret=-22
+            init-1       [000] .....     1.112014: initcall_start: func=cpu_init_debugfs+0x0/0x90
+            init-1       [000] .....     1.112014: initcall_finish: func=cpu_init_debugfs+0x0/0x90 ret=0
+            init-1       [000] .....     1.112014: initcall_start: func=start_sync_check_timer+0x0/0x50
+            init-1       [000] .....     1.112014: initcall_finish: func=start_sync_check_timer+0x0/0x50 ret=0
+            init-1       [000] .....     1.112014: initcall_start: func=update_mp_table+0x0/0x4b0
+            init-1       [000] .....     1.112014: initcall_finish: func=update_mp_table+0x0/0x4b0 ret=0
+            init-1       [000] .....     1.112014: initcall_start: func=lapic_insert_resource+0x0/0x40
+            init-1       [000] .....     1.112014: initcall_finish: func=lapic_insert_resource+0x0/0x40 ret=0
+            init-1       [000] .....     1.112014: initcall_start: func=print_ICs+0x0/0xa0
+            init-1       [000] .....     1.112014: initcall_finish: func=print_ICs+0x0/0xa0 ret=0
+            init-1       [000] .....     1.112014: initcall_start: func=create_tlb_single_page_flush_ceiling+0x0/0x30
+            init-1       [000] .....     1.112014: initcall_finish: func=create_tlb_single_page_flush_ceiling+0x0/0x30 ret=0
+            init-1       [000] .....     1.112014: initcall_start: func=kernel_panic_sysctls_init+0x0/0x30
+            init-1       [000] .....     1.116015: initcall_finish: func=kernel_panic_sysctls_init+0x0/0x30 ret=0
+            init-1       [000] .....     1.116015: initcall_start: func=kernel_panic_sysfs_init+0x0/0x20
+            init-1       [000] .....     1.116015: initcall_finish: func=kernel_panic_sysfs_init+0x0/0x20 ret=0
+            init-1       [000] .....     1.116015: initcall_start: func=kernel_exit_sysctls_init+0x0/0x30
+            init-1       [000] .....     1.116015: initcall_finish: func=kernel_exit_sysctls_init+0x0/0x30 ret=0
+            init-1       [000] .....     1.116015: initcall_start: func=kernel_exit_sysfs_init+0x0/0x20
+            init-1       [000] .....     1.116015: initcall_finish: func=kernel_exit_sysfs_init+0x0/0x20 ret=0
+            init-1       [000] .....     1.116015: initcall_start: func=param_sysfs_builtin_init+0x0/0x150
+            init-1       [000] .N...     1.120015: initcall_finish: func=param_sysfs_builtin_init+0x0/0x150 ret=0
+            init-1       [000] .N...     1.120015: initcall_start: func=reboot_ksysfs_init+0x0/0x70
+            init-1       [000] .N...     1.120015: initcall_finish: func=reboot_ksysfs_init+0x0/0x70 ret=0
+            init-1       [000] .N...     1.120015: initcall_start: func=sched_core_sysctl_init+0x0/0x30
+            init-1       [000] .N...     1.120015: initcall_finish: func=sched_core_sysctl_init+0x0/0x30 ret=0
+            init-1       [000] .N...     1.120015: initcall_start: func=sched_fair_sysctl_init+0x0/0x30
+            init-1       [000] .N...     1.120015: initcall_finish: func=sched_fair_sysctl_init+0x0/0x30 ret=0
+            init-1       [000] .N...     1.120015: initcall_start: func=sched_rt_sysctl_init+0x0/0x30
+            init-1       [000] .N...     1.120015: initcall_finish: func=sched_rt_sysctl_init+0x0/0x30 ret=0
+            init-1       [000] .N...     1.124015: initcall_start: func=sched_dl_sysctl_init+0x0/0x30
+            init-1       [000] .N...     1.124015: initcall_finish: func=sched_dl_sysctl_init+0x0/0x30 ret=0
+            init-1       [000] .N...     1.124015: initcall_start: func=sched_clock_init_late+0x0/0x80
+            init-1       [000] .N...     1.124015: initcall_finish: func=sched_clock_init_late+0x0/0x80 ret=0
+            init-1       [000] .N...     1.124015: initcall_start: func=sched_init_debug+0x0/0x170
+            init-1       [000] .N...     1.124015: initcall_finish: func=sched_init_debug+0x0/0x170 ret=0
+            init-1       [000] .N...     1.124015: initcall_start: func=printk_late_init+0x0/0x130
+            init-1       [000] .N...     1.124015: initcall_finish: func=printk_late_init+0x0/0x130 ret=0
+            init-1       [000] .N...     1.124015: initcall_start: func=swiotlb_create_default_debugfs+0x0/0xa0
+            init-1       [000] .N...     1.124015: initcall_finish: func=swiotlb_create_default_debugfs+0x0/0xa0 ret=0
+            init-1       [000] .N...     1.124015: initcall_start: func=tk_debug_sleep_time_init+0x0/0x30
+            init-1       [000] .N...     1.124015: initcall_finish: func=tk_debug_sleep_time_init+0x0/0x30 ret=0
+            init-1       [000] .N...     1.124015: initcall_start: func=ftrace_sysctl_init+0x0/0x30
+            init-1       [000] .N...     1.124015: initcall_finish: func=ftrace_sysctl_init+0x0/0x30 ret=0
+            init-1       [000] .N...     1.124015: initcall_start: func=fault_around_debugfs+0x0/0x30
+            init-1       [000] .N...     1.124015: initcall_finish: func=fault_around_debugfs+0x0/0x30 ret=0
+            init-1       [000] .N...     1.124015: initcall_start: func=check_early_ioremap_leak+0x0/0x30
+            init-1       [000] .N...     1.124015: initcall_finish: func=check_early_ioremap_leak+0x0/0x30 ret=0
+            init-1       [000] .N...     1.124015: initcall_start: func=sync_state_resume_initcall+0x0/0x10
+            init-1       [000] .N...     1.124015: initcall_finish: func=sync_state_resume_initcall+0x0/0x10 ret=0
+            init-1       [000] .N...     1.124015: initcall_start: func=deferred_probe_initcall+0x0/0x80
+            init-1       [000] .....     1.128015: initcall_finish: func=deferred_probe_initcall+0x0/0x80 ret=0
+            init-1       [000] .....     1.128015: initcall_start: func=ftrace_check_sync+0x0/0x20
+            init-1       [000] .N...     1.128015: initcall_finish: func=ftrace_check_sync+0x0/0x20 ret=0
+            init-1       [000] .N...     1.128015: initcall_start: func=trace_eval_sync+0x0/0x20
+            init-1       [000] .N...     1.128015: initcall_finish: func=trace_eval_sync+0x0/0x20 ret=0
+            init-1       [000] .N...     1.128015: initcall_start: func=late_trace_init+0x0/0x90
+            init-1       [000] .N...     1.128015: initcall_finish: func=late_trace_init+0x0/0x90 ret=0
+            init-1       [000] .N...     1.268024: sched_process_exec: filename=/init pid=1 old_pid=1
+            init-1       [000] .....     1.328028: module_load: test_module 
+            init-1       [000] .....     1.340029: initcall_start: func=0xffffffffa0004000
+            init-1       [000] .....     1.344029: initcall_finish: func=0xffffffffa0004000 ret=0

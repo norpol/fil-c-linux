@@ -54,13 +54,13 @@
     "strict": {
       "pid": 0,
       "cr3": "0x19a5000",
-      "translated_blocks": 11498,
-      "distinct_pcs": 499,
+      "translated_blocks": 11502,
+      "distinct_pcs": 500,
       "by_object": {
         "entry.o": 2,
         "runtime.o": 3597,
         "workload.o": 1253,
-        "gc.o": 4733,
+        "gc.o": 4737,
         "cmdline.o": 1913
       }
     },
@@ -80,13 +80,13 @@
     "kthread": {
       "pid": 10,
       "cr3": "0x19a5000",
-      "translated_blocks": 11193,
-      "distinct_pcs": 472,
+      "translated_blocks": 11197,
+      "distinct_pcs": 473,
       "by_object": {
         "entry.o": 1,
         "runtime.o": 3293,
         "workload.o": 1253,
-        "gc.o": 4733,
+        "gc.o": 4737,
         "cmdline.o": 1913
       }
     }

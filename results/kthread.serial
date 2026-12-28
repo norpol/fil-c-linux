@@ -12,7 +12,6 @@ earlycon: uart0 at I/O port 0x3f8 (options '115200')
 printk: legacy bootconsole [uart0] enabled
 NX (Execute Disable) protection: active
 APIC: Static calls initialized
-tsc: Fast TSC calibration failed
 last_pfn = 0x1ffe0 max_arch_pfn = 0x400000000
 x86/PAT: PAT support disabled because CONFIG_X86_PAT is disabled in the kernel.
 x86/PAT: Configuration [0-7]: WB  WT  UC- UC  WB  WT  UC- UC  
@@ -69,7 +68,7 @@ APIC: Switch to symmetric I/O mode setup
 tsc: Unable to calibrate against PIT
 tsc: No reference (HPET/PMTIMER) available
 tsc: Marking TSC unstable due to could not calculate TSC khz
-Calibrating delay loop... 221.18 BogoMIPS (lpj=442368)
+Calibrating delay loop... 268.54 BogoMIPS (lpj=537088)
 Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
 Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0
 CPU: AMD QEMU TCG CPU version 2.5+ (family: 0x6, model: 0x6, stepping: 0x3)

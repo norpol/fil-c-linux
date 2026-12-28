@@ -11,7 +11,7 @@ QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
 Copyright (c) 2003-2025 Fabrice Bellard and the QEMU Project developers
 b1a2562be56e42afb3f8489d4c2a7ac472ac23098f1ef1c1e40da601f54625eb  .work/linux-6.12.tar.xz
 cfa49af8090053dfa1be69656f0ca521f5e5b4e145652f37a33688b096764292  .work/filc.tar.xz
-889e0fabe2b97c9781660db1f727f38e3ae60de8bbeeb440bee91ab309e3eebc  results/bzImage
-c4efdfbce08f057fcae2f8627c0884a8c18e858167681462bb71db83845c6b71  results/fil-boot.elf
+f57f48550ea3361365ba45322602f6d30f53099c5443776c65211fbfe5e64716  results/bzImage
+8f887ac7833161b0eeb2dfb76cd295bdb60d519bb1fd7b532948b26f7990b395  results/fil-boot.elf
 677fa95b466c7645d1b108ebf08ac792a52ee804311a83a71ee9eb7eaf2f91e3  results/initramfs.cpio.gz
 4bb4df0160f37eb98f2bcefdc2607f1c66fb1ca426bb0c3919d2e10a5946d749  results/kernel.config
