@@ -25,6 +25,45 @@ static filc_object *allocation_roots[8];
 static unsigned n_alloc;
 unsigned cycles, live, reclaimed, reused, polls, frame_roots, heap_edges;
 unsigned filc_current_marking_state;
+#ifdef FIL_SMP
+enum { BANK_SIZE = SLOTS / FIL_WORKERS };
+_Static_assert(FIL_WORKERS == 2 && BANK_SIZE == 64, "two 64-slot heap banks");
+
+/* The active bit spans an owner's first allocator entry through its compiler
+ * poll. No worker waits for its peer. Only the collector reads both records,
+ * after the Linux completion barrier. Bootstrap uses the original allocator. */
+static unsigned active_owners;
+static struct owner_stats {
+    unsigned reserved, polls, reused, rounds;
+    bool overlapped;
+} __attribute__((aligned(64))) banks[FIL_WORKERS];
+
+static unsigned owner_id(thread *t)
+{
+    unsigned id = t->tid - FIL_CPUS;
+    require(id < FIL_WORKERS && t == &lanes[FIL_CPUS + id]);
+    return id;
+}
+
+unsigned finish_allocation_round(void)
+{
+    unsigned overlap = 0;
+    require(!__atomic_load_n(&active_owners, __ATOMIC_ACQUIRE));
+    for (unsigned i = 0; i < FIL_WORKERS; i++) {
+        struct owner_stats *s = &banks[i];
+        require(s->reserved == 2 && s->polls == 1);
+        if (s->rounds)
+            require(s->reused == 2);
+        overlap += s->overlapped;
+        s->reserved = s->polls = s->reused = 0;
+        s->overlapped = false;
+        s->rounds++;
+    }
+    require(overlap <= 1);
+    return overlap;
+}
+#endif
+
 static struct slot *lookup(filc_object *o)
 {
     uintptr_t off = (uintptr_t)o - (uintptr_t)heap;
@@ -36,12 +75,33 @@ static struct slot *lookup(filc_object *o)
 
 static filc_object *reserve_slot(void)
 {
-    for (unsigned i = 0; i < SLOTS; i++) {
+    unsigned first = 0, limit = SLOTS;
+    unsigned *reuse_counter = &reused;
+#ifdef FIL_SMP
+    thread *t = &mutator;
+    if (t != &early_thread) {
+        unsigned id = owner_id(t);
+        struct owner_stats *b = &banks[id];
+        first = id * BANK_SIZE;
+        limit = first + BANK_SIZE;
+        reuse_counter = &b->reused;
+        require(b->reserved < 2 && !b->polls && !filc_current_marking_state);
+        if (!b->reserved++) {
+            unsigned prior = __atomic_fetch_or(&active_owners, 1u << id, __ATOMIC_ACQ_REL);
+            require(!(prior & (1u << id)));
+            b->overlapped = prior != 0;
+            /* Check that the previous sweep freed this entire bank. */
+            for (unsigned i = first; i < limit; i++)
+                require(!heap[i].allocated && !heap[i].marked);
+        }
+    }
+#endif
+    for (unsigned i = first; i < limit; i++) {
         struct slot *s = &heap[i];
         if (s->allocated)
             continue;
         if (s->used)
-            reused++;
+            (*reuse_counter)++;
         s->allocated = s->used = true;
         for (unsigned j = 0; j < COUNT(s->aux); j++)
             s->aux[j] = NULL;
@@ -56,6 +116,12 @@ void *verse_local_allocator_allocate(void *allocator)
 {
     uintptr_t off = (uintptr_t)allocator - (uintptr_t)mutator.allocators;
     require(off < sizeof mutator.allocators && !(off % 208) && off >= 208);
+#ifdef FIL_SMP
+    /* The two-node workload uses Fil-C's 32-byte object class. Never
+     * silently accept a new size class whose writes could exceed a slot. */
+    if (&mutator != &early_thread)
+        require(off == 2 * sizeof mutator.allocators[0]);
+#endif
     mutator.state |= REQUESTED;
     return reserve_slot();
 }
@@ -78,6 +144,9 @@ void abandon_uninitialized(void)
 bool filc_global_initialization_start(thread *t, const origin *site, flight *cache, filc_object *o)
 {
     require(t == &mutator && (flags(o) & GLOBAL) && size_of(o) <= MAX_GLOBAL);
+#ifdef FIL_SMP
+    require(t == &early_thread);
+#endif
     if (site && t->top)
         t->top->site = site;
     if (cache->lower)
@@ -100,6 +169,9 @@ void **filc_object_ensure_aux_ptr_outline(thread *t, filc_object *o)
         return aux_of(o);
     void **aux = NULL;
     if (flags(o) & GLOBAL) {
+#ifdef FIL_SMP
+        require(t == &early_thread);
+#endif
         for (unsigned i = 0; i < n_global; i++)
             if (globals[i] == o)
                 aux = global_aux[i];
@@ -178,28 +250,84 @@ static inline void filc_mark_stack_push(filc_mark_stack *stack, filc_object *o)
 }
 #include "marker.h"
 
-static void scan_frames(filc_mark_stack *stack, thread *owner)
+#ifdef FIL_SMP
+static void checked_range(const void *p, size_t bytes, uintptr_t low, uintptr_t high)
 {
+    uintptr_t addr = (uintptr_t)p;
+    require(!(addr & 7) && addr >= low && addr <= high && bytes <= high - addr);
+}
+#endif
+
+static unsigned scan_frames(filc_mark_stack *stack, thread *owner)
+{
+    unsigned visited = 0;
+#ifdef FIL_SMP
+    uintptr_t low = 0, high = 0, next = 0;
+    if (owner != &early_thread && owner->top) {
+        unsigned id = owner_id(owner);
+        uintptr_t top = FIL_STACK_TOP(FIL_CPUS + id);
+        uintptr_t saved = fil_saved[id];
+        /* Six callee-saved registers and the poll return PC are below
+         * the live C stack. The upper 24 bytes belong to fil_smp_call. */
+        require((saved & 15) == 8);
+        high = top - 24;
+        checked_range((void *)saved, 56, top - FIL_STRIDE + 4096, high);
+        next = low = saved + 56;
+    }
+#endif
     for (frame *f = owner->top; f; f = f->parent) {
+#ifdef FIL_SMP
+        if (high) {
+            checked_range(f, sizeof(*f), next, high);
+            checked_range(f->site, sizeof(origin), 0x40010000, 0x40100000);
+        }
+#endif
         require(f->site && f->site->base);
         const node *n = f->site->base;
-        while (n->count == UINT32_MAX)
+        for (unsigned depth = 0;; depth++) {
+            require(depth < 64);
+#ifdef FIL_SMP
+            if (high)
+                checked_range(n, sizeof(function_origin), 0x40010000, 0x40100000);
+#endif
+            if (n->count != UINT32_MAX)
+                break;
             n = ((const inline_frame *)n)->parent.base;
+        }
         const function_origin *fo = (const function_origin *)n;
         require(!fo->jumps && fo->auxes <= n->count && n->count < 256);
+#ifdef FIL_SMP
+        if (high) {
+            size_t bytes = sizeof(*f) + sizeof(void *) * n->count;
+            checked_range(f, bytes, next, high);
+            next = (uintptr_t)f + bytes;
+        }
+#endif
         for (unsigned i = 0; i < n->count; i++) {
             if (!f->lower[i])
                 continue;
             if (i < n->count - fo->auxes) {
+                visited++;
                 frame_roots += fugc_mark(stack, object(f->lower[i]));
             } else {
                 stack_aux *aux = f->lower[i];
+#ifdef FIL_SMP
+                if (high)
+                    checked_range(aux, sizeof(*aux), low, high);
+#endif
                 require(aux->count < 256);
-                for (unsigned j = 0; j < aux->count; j++)
+#ifdef FIL_SMP
+                if (high)
+                    checked_range(aux, sizeof(*aux) + sizeof(void *) * aux->count, low, high);
+#endif
+                for (unsigned j = 0; j < aux->count; j++) {
+                    visited += aux->lower[j] != NULL;
                     frame_roots += fugc_mark(stack, object(aux->lower[j]));
+                }
             }
         }
     }
+    return visited;
 }
 
 /* Globals are immortal, but their outgoing auxiliary pointers are roots.
@@ -208,6 +336,9 @@ __attribute__((noinline)) void collect(void)
 {
     filc_mark_stack stack = {.count = 0};
     require(!filc_current_marking_state);
+#ifdef FIL_SMP
+    require(!__atomic_load_n(&active_owners, __ATOMIC_ACQUIRE));
+#endif
     filc_current_marking_state = 1;
     for (unsigned i = 0; i < n_global; i++)
         filc_mark_stack_push(&stack, globals[i]);
@@ -219,10 +350,10 @@ __attribute__((noinline)) void collect(void)
     scan_frames(&stack, &early_thread);
     for (unsigned i = 0; i < FIL_WORKERS; i++) {
         thread *owner = &lanes[FIL_CPUS + i];
-        unsigned old = frame_roots;
-        scan_frames(&stack, owner);
+        /* Shared roots count as visits even if already marked by a peer. */
+        unsigned visited = scan_frames(&stack, owner);
         if (owner->top)
-            require(frame_roots > old);
+            require(visited);
     }
 #else
     scan_frames(&stack, &mutator);
@@ -262,16 +393,20 @@ void filc_pollcheck_slow(thread *t, const origin *site)
     require(t == &mutator && t->top && t->state == (ENTERED | REQUESTED));
     t->top->site = site;
     t->state = ENTERED;
-    polls++;
 #ifdef FIL_SMP
     if (t != &early_thread) {
         extern void fil_pause(unsigned);
-        unsigned id = t - &lanes[FIL_CPUS];
-        require(id < FIL_WORKERS);
+        unsigned id = owner_id(t);
+        struct owner_stats *b = &banks[id];
+        require(b->reserved == 2 && !b->polls);
+        b->polls++;
+        unsigned prior = __atomic_fetch_and(&active_owners, ~(1u << id), __ATOMIC_ACQ_REL);
+        require(prior & (1u << id));
         fil_pause(id);
         require(t == &mutator && t->state == ENTERED);
         return;
     }
 #endif
+    polls++;
     collect();
 }

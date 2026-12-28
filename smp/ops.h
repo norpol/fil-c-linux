@@ -10,6 +10,8 @@
 #define FIL_PUBLISHED 9
 #define FIL_SWEEP 10
 #define FIL_PARKED 2
+/* FIL_SWEEP returns the number reclaimed plus this measured flag. */
+#define FIL_SWEEP_CONCURRENT 0x100
 #define FIL_MAILBOX 0x100000
 #define FIL_STACKS 0x40140000
 #define FIL_STRIDE 0x10000

@@ -6,8 +6,10 @@ struct link {
     struct link *peer;
     unsigned stamp;
 };
-static struct link *exchange[FIL_WORKERS];
-static volatile unsigned ticks[FIL_WORKERS];
+/* Export the getters so the boot CPU can resolve both objects and install
+ * the pointer array's auxiliary storage before allowing parallel entry. */
+struct link *fil_exchange[FIL_WORKERS];
+volatile unsigned fil_ticks[FIL_WORKERS];
 
 int fil_heartbeat(unsigned cpu)
 {
@@ -24,18 +26,18 @@ int fil_publish(unsigned id)
     b->stamp = 701 + id;
     /* The allocation requests a compiler poll. No global root exists yet. */
     for (unsigned i = 0; i < 50; i++)
-        ticks[id]++;
-    if (exchange[id] || a->peer->peer != a || b->stamp != 701 + id)
+        fil_ticks[id]++;
+    if (fil_exchange[id] || a->peer->peer != a || b->stamp != 701 + id)
         return 0;
-    exchange[id] = a;
+    fil_exchange[id] = a;
     return 1;
 }
 
 int fil_consume(unsigned id)
 {
     unsigned other = id ^ 1;
-    struct link *a = exchange[other];
+    struct link *a = fil_exchange[other];
     int ok = a->stamp == 101 + other && a->peer->stamp == 701 + other && a->peer->peer == a;
-    exchange[other] = 0;
+    fil_exchange[other] = 0;
     return ok;
 }

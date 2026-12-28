@@ -1,11 +1,14 @@
 /* SPDX-License-Identifier: BSD-2-Clause */
 extern flight pizlonated_requests(thread *, const origin *);
+extern flight pizlonated_fil_exchange(thread *, const origin *);
+extern flight pizlonated_fil_ticks(thread *, const origin *);
 extern flight pizlonated_fil_heartbeat(thread *, const origin *);
 extern flight pizlonated_fil_publish(thread *, const origin *);
 extern flight pizlonated_fil_consume(thread *, const origin *);
 uintptr_t fil_saved[FIL_WORKERS];
 static struct fil_request *requests_base;
-static unsigned swept, scanned, allocated_rounds, boot_reclaimed;
+static unsigned swept;
+static unsigned next_phase = FIL_SCAN;
 
 void smp_prime(void)
 {
@@ -15,13 +18,19 @@ void smp_prime(void)
     require(array.ptr == array.lower && array.ptr &&
             size_of(object(array.lower)) == sizeof(struct fil_request) * FIL_CPUS);
     requests_base = array.ptr;
+    flight exchange = pizlonated_fil_exchange(&early_thread, NULL);
+    flight ticks = pizlonated_fil_ticks(&early_thread, NULL);
+    require(exchange.ptr && exchange.ptr == exchange.lower &&
+            size_of(object(exchange.lower)) == sizeof(void *) * FIL_WORKERS);
+    require(ticks.ptr && ticks.ptr == ticks.lower &&
+            size_of(object(ticks.lower)) == sizeof(unsigned) * FIL_WORKERS);
+    require(filc_object_ensure_aux_ptr_outline(&early_thread, object(exchange.lower)));
     for (unsigned i = 0; i < LANES; i++) {
         lanes[i].tid = i;
         lanes[i].state = ENTERED;
         lanes[i].stack_limit = (void *)(uintptr_t)(FIL_STACKS + FIL_STRIDE * i + 4096);
     }
-    boot_reclaimed = swept = reclaimed;
-    scanned = frame_roots;
+    swept = reclaimed;
 }
 
 static unsigned invoke_id(thread *t, getter get, unsigned id)
@@ -37,7 +46,8 @@ static unsigned invoke_id(thread *t, getter get, unsigned id)
     return t->cc[0];
 }
 
-/* Heap and global pointer mutation occurs only between coordinator grants.
+/* Each owner reserves slots only in its own bank. Completions separate
+ * allocation, publication and consumption from all three collection phases.
  * Hard IRQ and NAPI callers have independent, non-allocating scalar lanes. */
 unsigned smp_dispatch(unsigned cpu, unsigned op)
 {
@@ -66,24 +76,25 @@ unsigned smp_dispatch(unsigned cpu, unsigned op)
         return invoke_id(t, op == FIL_ALLOCATE ? pizlonated_fil_publish : pizlonated_fil_consume,
                          cpu);
     }
-    require(t == &lanes[FIL_CPUS + FIL_WORKERS] && cpu == FIL_WORKERS);
+    require(t == &lanes[FIL_CPUS + FIL_WORKERS] && cpu == FIL_WORKERS && op == next_phase);
     for (unsigned i = 0; i < FIL_WORKERS; i++) {
         require(!!lanes[FIL_CPUS + i].top == (op == FIL_SCAN));
         require(!!fil_saved[i] == (op == FIL_SCAN));
     }
     collect();
     if (op == FIL_SCAN) {
-        require(live == 4 && frame_roots >= scanned + 2 && reclaimed == swept);
-        scanned = frame_roots;
+        require(live == 4 && reclaimed == swept);
+        next_phase = FIL_PUBLISHED;
         return live;
     }
     if (op == FIL_PUBLISHED) {
         require(live == 4 && reclaimed == swept);
+        next_phase = FIL_SWEEP;
         return live;
     }
     require(op == FIL_SWEEP && !live && reclaimed == swept + 4);
+    unsigned retired = reclaimed - swept;
     swept = reclaimed;
-    allocated_rounds++;
-    require(reused >= 4 * (allocated_rounds - 1));
-    return reclaimed - boot_reclaimed;
+    next_phase = FIL_SCAN;
+    return retired | (finish_allocation_round() ? FIL_SWEEP_CONCURRENT : 0);
 }

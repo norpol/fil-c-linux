@@ -11,8 +11,26 @@ fil_dispatch:
     jae fault_other
     mov %edi,%edi
     mov fil_saved(,%rdi,8),%rax
-    test %rax,%rax
-    jz fault_other
+    /* Validate the incoming bridge stack, then the suspended stack.
+     * The saved SP points at six registers followed by the poll return. */
+    imul $FIL_STRIDE,%edi,%ecx
+    lea FIL_STACK_TOP(FIL_CPUS)-24(%rcx),%rdx
+    cmp %rdx,%rsp
+    jne fault_other
+    lea 24-FIL_STRIDE+4096(%rdx),%rcx
+    cmp %rcx,%rax
+    jb fault_other
+    lea -56(%rdx),%rcx
+    cmp %rcx,%rax
+    ja fault_other
+    mov %eax,%ecx
+    and $15,%ecx
+    cmp $8,%ecx
+    jne fault_other
+    cmpq $0x40000000,48(%rax)
+    jb fault_other
+    cmpq $0x40010000,48(%rax)
+    jae fault_other
     movq $0,fil_saved(,%rdi,8)
     mov %rax,%rsp
     pop %r15
@@ -34,6 +52,10 @@ fil_pause:
     push %r14
     push %r15
     mov %edi,%edi
+    cmp $FIL_WORKERS,%edi
+    jae fault_other
+    cmpq $0,fil_saved(,%rdi,8)
+    jne fault_other
     mov %rsp,fil_saved(,%rdi,8)
     imul $FIL_STRIDE,%edi,%edi
     lea FIL_STACK_TOP(FIL_CPUS)-24(%rdi),%rsp

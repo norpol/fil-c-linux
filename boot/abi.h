@@ -97,6 +97,9 @@ static inline void **aux_of(filc_object *o)
 #include "ops.h"
 #define LANES (FIL_CPUS + FIL_WORKERS + 1)
 extern thread lanes[LANES], early_thread;
+extern uintptr_t fil_saved[FIL_WORKERS];
+void **filc_object_ensure_aux_ptr_outline(thread *, filc_object *);
+unsigned finish_allocation_round(void);
 static inline thread *on_stack(void)
 {
     uintptr_t sp;
