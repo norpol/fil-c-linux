@@ -1,6 +1,6 @@
 # Fil-C Linux kernel lab
 
-[Parallel experiment](PARALLEL.md) · [Three verified runs](results/parallel/verification.json) · [Serial control](SMP.md) · [Kernel entry and GC](smp/kernel.inc) · [Fil-C workload](smp/work.c)
+[Project website](https://norpol.github.io/fil-c-linux/) · [Parallel experiment](PARALLEL.md) · [Three verified runs](results/parallel/verification.json) · [Serial control](SMP.md) · [Kernel entry and GC](smp/kernel.inc) · [Fil-C workload](smp/work.c)
 
 Linux 6.12 starts a freestanding Fil-C runtime at CPL 0 before `start_kernel`. Two pinned kernel threads allocate into separate parts of a shared heap. A third thread collects their live objects at compiler safepoints. Selected ext4 and virtio-net decisions enter Fil-C on separate, allocation-free paths. Linux owns scheduling, drivers and userspace.
 
@@ -13,6 +13,17 @@ make smp                 # same images, serial allocation control
 ```
 
 See [PARALLEL.md](PARALLEL.md) for the trace format, NixOS runner, build instructions and limits. Git contains source, recipes and normalized evidence. Generated kernels, initramfs files, full TCG logs and build caches stay out of version control. The original experiments below use separate build profiles.
+
+## Project website
+
+The [live site](https://norpol.github.io/fil-c-linux/) uses the files in [docs](docs) on `main`. GitHub Pages serves a copy from the root of `gh-pages`. To publish a new snapshot after committing site changes to `main`, run the following from the repository root. The push is a fast-forward and leaves the working tree unchanged.
+
+```sh
+git fetch origin main gh-pages
+source=$(git rev-parse origin/main)
+site=$(git commit-tree "$source:docs" -p origin/gh-pages -m "Publish docs from $source")
+git push origin "$site:refs/heads/gh-pages"
+```
 
 ## Single-CPU experiments
 
