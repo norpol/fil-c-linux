@@ -9,7 +9,7 @@ in builtins.derivation {
   system = "x86_64-linux";
   builder = "/bin/bash";
   PATH = "/usr/local/bin:/usr/bin:/bin";
-  project = import ./source.nix;
+  project = import ./source.nix {};
   linuxArchive = input ../.work/linux-6.12.tar.xz;
   filArchive = input ../.work/filc.tar.xz;
   packages = input ../.work/local;

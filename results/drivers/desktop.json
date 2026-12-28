@@ -6,7 +6,8 @@
     "hostKernelUnchanged": true,
     "networkManager": true,
     "nixos": "25.11.12484.b6018f87da91",
+    "parallel": false,
     "rootFs": "ext4",
     "scope": "NixOS configuration evaluation only",
-    "systemDerivation": "vjr5vi4966cfl8l7dwzpr0i4laip5mwy-nixos-system-nixos-25.11.12484.b6018f87da91.drv"
+    "systemDerivation": "k9xm8nsk3zkd9ij3samj5411gjx26599-nixos-system-nixos-25.11.12484.b6018f87da91.drv"
 }

@@ -1,10 +1,11 @@
 # Evaluation fixture only. Never activate this example hardware configuration.
-{ nixpkgs ? <nixpkgs> }:
+{ nixpkgs ? <nixpkgs>, parallel ? false }:
 let
   evaluate = enable: (import (nixpkgs + "/nixos/lib/eval-config.nix") {
     system = "x86_64-linux";
     modules = [ ./drivers/nixos.nix {
       programs.filinuxLab.enable = enable;
+      programs.filinuxLab.parallel = parallel;
       services.desktopManager.gnome.enable = true;
       services.displayManager.gdm.enable = true;
       networking.networkmanager.enable = true;
@@ -30,5 +31,6 @@ assert (kernel stock).drvPath == (kernel lab).drvPath;
   hostKernel = (kernel lab).version;
   hostKernelUnchanged = true;
   guestRunnerSelected = true;
+  inherit parallel;
   systemDerivation = builtins.baseNameOf lab.system.build.toplevel.drvPath;
 }
