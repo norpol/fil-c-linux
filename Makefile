@@ -47,11 +47,13 @@ smp-test:
 smp: smp-build
 	$(MAKE) smp-test
 
-.PHONY: smp-nix smp-audit
-smp-nix: fetch
-	@mkdir -p .work/local results/smp
+.PHONY: smp-nix-build smp-nix smp-audit
+smp-nix-build: fetch
+	@mkdir -p .work/local
 	bash drivers/local.sh --arg smp true > .work/smp-nix-out
-	bash -ec 'source tools/env.sh; python3 smp/run_smp.py --images "$(cat .work/smp-nix-out)" --out .work/smp-nix-test'
+smp-nix: smp-nix-build
+	@mkdir -p results/smp
+	bash -ec 'source tools/env.sh; python3 smp/run_smp.py --images "$$(cat .work/smp-nix-out)" --out .work/smp-nix-test'
 	cp .work/smp-nix-test/verification.json results/smp/nix-run.json
 smp-audit:
 	python3 smp/test_audit.py -v
@@ -65,8 +67,7 @@ smp-parallel-test:
 smp-parallel-audit:
 	python3 tests/test_gc.py -v
 	python3 smp/test_parallel.py -v
-smp-parallel-nix: fetch
-	@mkdir -p .work/local results/parallel
-	bash drivers/local.sh --arg smp true > .work/smp-nix-out
+smp-parallel-nix: smp-nix-build
+	@mkdir -p results/parallel
 	bash -ec 'source tools/env.sh; python3 smp/run_smp.py --parallel --images "$$(cat .work/smp-nix-out)" --out .work/parallel-nix-test'
 	cp .work/parallel-nix-test/verification.json results/parallel/nix-run.json
