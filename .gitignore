@@ -9,3 +9,6 @@ results/**/*.elf
 results/**/*.cpio.gz
 results/**/*.tcg
 results/**/payload.map
+results/.drivers-*/
+results/.smp-*/
+results/.parallel-*/

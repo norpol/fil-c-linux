@@ -1,14 +1,6 @@
-Linux 6.12, x86-64, multi-threaded QEMU TCG, four vCPUs per guest
-Fil-C release archive v0.682 (the compiler reports 0.681)
-gcc (Debian 14.2.0-19) 14.2.0
-Direct and Debian host-assisted Nix builds matched for the following files.
-cc6fe8adbdc25b26c35a50201c01e649caa5aa5ef8ba3b3f7b54fe33f7781b1f  bzImage
-c04592c039307b2d18a7ad627bab0da45abf2c5b4883c2ada9f089b6d656e6f1  initramfs.cpio.gz
-e2f3cd5111becb72a8012e190a9d41f5f146643d853e0fd4414866a0cd31504d  fil-boot.elf
+358754d2b4f67ae1a020c3e4a33df604cc9789e8001a23c12c689a767cfccec1  bzImage
+a1bc17df5475a6642ec30cb801c26d88e6987a4eea26e851b6561e42d4115498  initramfs.cpio.gz
 30d36727af6711ee450f9e09568d5c86b51838e9ffc5b34276344fd5ddb43cd4  kernel.config
-f140559a6b1274675f2c0151d1495b637416ee00e16b097eca3f7ea1ad438d6a  kernel.symbols
-ab94690fc7d944abf5d3adcaa5918cf387ecba93145e31da137a1787bc44671e  fil.symbols
-Host-assisted Nix derivation output
-vrkdahniwivs9s88gjmag173h8w8yiar-filinux-smp-6.12
-Standard Nix package evaluated only with nixpkgs b6018f87da91d19d0ab4cf979885689b469cdd41
-qkm4rp0rv2wb1v3glyz1vy71v9c4jggh-filinux-smp-6.12.drv
+b695aa1d93551c87c717d7cf429eb1e56452bd41620e11c0b74826334e91bdcf  fil-boot.elf
+af76aa0bbe92202de3a346a025e68fdca44654217bbc5b81022367c668deb175  kernel.symbols
+b2cafd9d72989763a08e7a070e9e18908f73339a6294bce07e5ef709d7d2f965  fil.symbols
