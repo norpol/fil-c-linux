@@ -1,7 +1,0 @@
-ffffffff810331e0 T fil_io_call
-ffffffff81034000 T fil_switch
-ffffffff81034024 T fil_borrow
-ffffffff811ba7a0 t ext4_fill_super
-ffffffff8127f770 t virtnet_poll
-ffffffff81b55660 T start_kernel
-ffffffff81b68a10 T fil_early

@@ -1,9 +1,0 @@
-x86_64_start_reservations
-Fil-C CPL=0 boot runtime ready; cycles=3 reclaimed=2
-returned from Fil-C before start_kernel
-native start_kernel
-Fil-C ext4 bytes=1024 result=0
-Fil-C ext4 bytes=1024 result=4096
-Fil-C ext4 bytes=1024 result=4096
-Fil-C virtio-rx bytes=42 result=2054
-Fil-C virtio-rx bytes=75 result=2048

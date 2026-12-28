@@ -1,7 +1,0 @@
-ffffffff8103ba00 t fil_ipi
-ffffffff8103bbd0 t fil_owner_loop
-ffffffff8103bd50 t fil_coordinator
-ffffffff8103d095 T fil_smp_call
-ffffffff811f4a80 t ext4_fill_super
-ffffffff81302870 t virtnet_poll
-ffffffff81d63660 T start_kernel

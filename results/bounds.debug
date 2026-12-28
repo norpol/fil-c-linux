@@ -1,6 +1,0 @@
-x86_64_start_reservations
-handoff
-CPL=0 CR3=0x00000000019a5000 pid=0
-PASS Linux cmdline_find_option last=filc
-Fil-C access rejected at deliberate_bounds_error size=1 offset=32
-PASS bounds

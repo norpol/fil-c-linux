@@ -1,9 +1,0 @@
-order	pc	entry
-1	0xffffffff81b68a10	fil_early
-2	0xffffffff81b55660	start_kernel
-3	0xffffffff811ba7a0	ext4_fill_super
-4	0xffffffff811ba7a0	ext4_fill_super
-5	0xffffffff811ba7a0	ext4_fill_super
-6	0xffffffff8127f770	virtnet_poll
-7	0xffffffff8127f770	virtnet_poll
-8	0xffffffff8127f770	virtnet_poll
