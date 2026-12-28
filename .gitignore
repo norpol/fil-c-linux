@@ -1,0 +1,11 @@
+.work/
+__pycache__/
+
+result
+result-lab
+filinux-results/
+results/**/bzImage
+results/**/*.elf
+results/**/*.cpio.gz
+results/**/*.tcg
+results/**/payload.map
