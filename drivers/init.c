@@ -25,6 +25,7 @@
 static const char proof[] = "Fil-C ext4 to virtio-net via UDP\n";
 static const char blocked[] = "DROP this datagram";
 static const char *path = "/mnt/proof.txt";
+enum { FILE_BYTES = 128 };
 
 static void finish(void)
 {
@@ -77,20 +78,23 @@ static void disk_setup(void)
     }
 }
 
-static void disk_cycle(char *buf)
+static void disk_cycle(char *buf, const char *expected)
 {
+    size_t len = strlen(expected);
+    CHECK(len < FILE_BYTES);
     CHECK(!mount("/dev/vda", "/mnt", "ext4", 0, NULL));
     int fd = open(path, O_WRONLY | O_CREAT | O_TRUNC, 0644);
     CHECK(fd >= 0);
-    CHECK(write(fd, proof, sizeof(proof) - 1) == sizeof(proof) - 1);
+    CHECK(write(fd, expected, len) == (ssize_t)len);
     CHECK(!fsync(fd));
     CHECK(!close(fd));
     CHECK(!umount("/mnt"));
     CHECK(!mount("/dev/vda", "/mnt", "ext4", MS_RDONLY, NULL));
     fd = open(path, O_RDONLY);
     CHECK(fd >= 0);
-    CHECK(read(fd, buf, sizeof(proof)) == sizeof(proof) - 1);
-    CHECK(!memcmp(buf, proof, sizeof(proof) - 1));
+    CHECK(read(fd, buf, len + 1) == (ssize_t)len);
+    CHECK(!memcmp(buf, expected, len));
+    buf[len] = 0;
     CHECK(!close(fd));
     CHECK(!umount("/mnt"));
     puts("EXT4 vda write fsync remount read OK");
@@ -105,11 +109,11 @@ int main(int argc, char **argv)
     CHECK(argc == 2);
     int server = !strcmp(argv[1], "server");
     CHECK(server || !strcmp(argv[1], "client"));
-    char buf[128];
-    if (!server)
+    char buf[FILE_BYTES];
+    if (!server) {
         disk_setup();
-    if (!server)
-        disk_cycle(buf);
+        disk_cycle(buf, proof);
+    }
     int fd = lan(server);
     if (server) {
         puts("SERVER ready");
