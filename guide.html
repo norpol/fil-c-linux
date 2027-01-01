@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Code walkthrough · Fil-C Linux</title>
+  <meta name="description" content="Follow the Fil-C Linux experiment line by line with diagrams, Python examples and saved QEMU output.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide/guide.css">
+  <script defer src="guide/lessons.js"></script>
+  <script defer src="guide/art.js"></script>
+  <script defer src="guide/guide.js"></script>
+</head>
+<body>
+  <a class="skip" href="#lesson">Skip to lesson</a>
+  <header>
+    <div class="top wrap">
+      <a class="brand" href="index.html"><img src="mark.svg" width="32" height="32" alt="">Fil-C Linux</a>
+      <span class="product">Code walkthrough</span>
+      <button id="terms"><span data-icon="book"></span>Glossary</button>
+      <a class="repo" href="https://github.com/norpol/fil-c-linux" target="_blank" rel="noopener"><span data-icon="git"></span>GitHub<span data-icon="external"></span></a>
+    </div>
+  </header>
+  <noscript>Enable JavaScript to step through the code. The guide runs offline.</noscript>
+  <div class="wrap layout">
+    <aside aria-label="Course navigation">
+      <div class="sticky">
+        <div class="nav-title"><span class="eyebrow">Chapters</span><span id="counter"></span></div>
+        <nav id="chapters" aria-label="Chapters"></nav>
+        <label class="picker">Chapter <select id="picker"></select></label>
+        <div class="tips">
+          <h2>Reading the guide</h2>
+          <p>Pick a diagram step to highlight its C lines and the same idea in Python.</p>
+          <p><kbd>←</kbd> <kbd>→</kbd> Move between steps</p>
+        </div>
+      </div>
+    </aside>
+    <main id="lesson" tabindex="-1">
+      <div class="chapter-heading">
+        <p class="eyebrow" id="chapter-id"></p>
+        <h1 id="title"></h1>
+        <p id="lead"></p>
+      </div>
+      <section class="trace" aria-label="Step through the code">
+        <div id="diagram" role="group" aria-label="Diagram steps"></div>
+        <div class="explanation">
+          <div class="step-top">
+            <h2 id="step-title"></h2>
+            <div class="controls">
+              <button id="prev" class="square" title="Previous step" aria-label="Previous step"><span data-icon="left"></span></button>
+              <button id="next" class="primary"><span id="next-text">Next step</span><span data-icon="right"></span></button>
+            </div>
+          </div>
+          <p id="note" aria-live="polite"></p>
+        </div>
+      </section>
+      <section class="comparison" aria-label="Code comparison">
+        <div class="editor">
+          <div class="bar">
+            <span data-icon="c"></span><a id="source" target="_blank" rel="noopener"></a>
+            <span class="side" id="range"></span>
+          </div>
+          <div id="c" class="lines" aria-label="Repository code"></div>
+          <div id="patch-note" hidden>
+            <strong>Where is this in Linux?</strong>
+            <p>The build inserts line 25 in <code>arch/x86/kernel/head64.c</code>, just above the existing call on line 26.</p>
+            <a id="build-path" target="_blank" rel="noopener">tools/patch.sh · L10–16 <span data-icon="external"></span></a>
+          </div>
+        </div>
+        <div class="editor">
+          <div class="bar">
+            <span data-icon="python"></span>Python example
+            <button id="copy" class="side" title="Copy example"><span data-icon="copy"></span><span id="copy-text">Copy</span></button>
+            <a id="save" aria-label="Download Python example" title="Download Python example"><span data-icon="save"></span></a>
+          </div>
+          <div id="python" class="lines" aria-label="Python example"></div>
+        </div>
+      </section>
+      <section class="lab" aria-labelledby="experiment">
+        <p class="eyebrow">Try it</p>
+        <h2 id="experiment"></h2>
+        <div id="choices" role="group" aria-labelledby="experiment"></div>
+        <div class="result">
+          <div>
+            <p class="eyebrow">Python output</p>
+            <pre id="output" aria-live="polite"></pre>
+          </div>
+          <div>
+            <div id="visual"></div>
+            <p id="why"></p>
+          </div>
+        </div>
+        <p class="context">These examples model the idea in Python 3. Outputs were recorded with Python when this guide was built. Changing a preset updates the example above.</p>
+      </section>
+      <details id="proof">
+        <summary><span data-icon="terminal"></span>See the recorded QEMU result<span data-icon="down"></span></summary>
+        <p id="takeaway"></p>
+        <a id="log-path" target="_blank" rel="noopener"></a>
+        <pre id="log"></pre>
+      </details>
+      <section class="quiz">
+        <p class="eyebrow">Check your understanding</p>
+        <h2 id="question"></h2>
+        <div id="answers" role="group" aria-labelledby="question"></div>
+        <p id="feedback" aria-live="polite"></p>
+      </section>
+      <footer>
+        <a href="index.html"><span data-icon="left"></span>Project overview</a>
+        <a id="continue"></a>
+      </footer>
+    </main>
+  </div>
+  <dialog id="glossary" aria-labelledby="dictionary">
+    <form method="dialog"><h2 id="dictionary">Glossary</h2><button class="square" aria-label="Close glossary" autofocus><span data-icon="close"></span></button></form>
+    <dl id="definitions"></dl>
+  </dialog>
+</body>
+</html>
