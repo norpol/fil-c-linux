@@ -16,6 +16,10 @@ See [PARALLEL.md](PARALLEL.md) for the trace format, NixOS runner, build instruc
 
 ## Project website
 
+**New to the code?** Start the [interactive walkthrough](https://norpol.github.io/fil-c-linux/guide.html). Select a diagram step to compare the highlighted C with a small Python example. Try a different input, download the example or expand the saved QEMU log. To use the guide offline, open `docs/guide.html` in a browser. Source links open the corresponding lines on GitHub.
+
+Run `python3 tools/guide.py --check` to test the Python examples and compare the guide with the source files. After changing a lesson or excerpt, update the line ranges and source revision in [tools/guide.py](tools/guide.py) as needed, then run `python3 tools/guide.py` to regenerate the static data.
+
 The [live site](https://norpol.github.io/fil-c-linux/) uses the files in [docs](docs) on `main`. GitHub Pages serves a copy from the root of `gh-pages`. To publish a new snapshot after committing site changes to `main`, run the following from the repository root. The push is a fast-forward and leaves the working tree unchanged.
 
 ```sh
